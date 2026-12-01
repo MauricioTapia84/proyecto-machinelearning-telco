@@ -8,14 +8,13 @@ La pregunta de negocio es: **¿podemos priorizar clientes con mayor riesgo hist�
 
 El flujo vigente selecciona un **SVM lineal balanceado**, ajustado por Optuna, sin SMOTE. Parte de 46 columnas transformadas, elimina redundancias con un filtro de correlación absoluta mayor que 0,95 y aplica `SequentialFeatureSelector` para conservar 10 columnas. `LogisticRegression` balanceada se usa como estimador estable de screening para SFS; `LinearRegression` permanece disponible solo como opción explícita de compatibilidad.
 
-Resultado actual sobre test:
+Resultado vigente sobre test reservado:
 
 | Modelo | Variables | Accuracy | Recall | Precision | F1 | ROC-AUC |
 |---|---:|---:|---:|---:|---:|---:|
-| SVM completo | 46 | 0,7138 | 0,8430 | 0,4693 | 0,6030 | 0,8474 |
-| SVM reducido | 10 | 0,7138 | 0,8430 | 0,4693 | 0,6030 | 0,8445 |
+| SVM ajustado por Optuna | 10 | 74.02% | 82.89% | 50.65% | 62.88% | 85.13% |
 
-El test vigente tiene 1.409 filas y 374 abandonos reales. Con el umbral por defecto del clasificador, la matriz de confusión del modelo reducido es `[[733, 302], [64, 310]]`; detecta 310 abandonos y deja 64 falsos negativos. La reducción conserva las métricas de clasificación y pierde 0,0028 de ROC-AUC.
+El test vigente tiene 1.409 filas y 374 abandonos reales. La matriz de confusión es `[[733, 302], [64, 310]]`: el modelo detectó 310 abandonos y omitió 64. Los 302 falsos positivos representan el costo operativo de priorizar Recall.
 
 ## 2. Datos y calidad
 
@@ -151,43 +150,9 @@ PCA y K-Means quedan como comparación exploratoria. K-Means no predice churn in
 
 El entorno oficial se declara en [environment.yml](environment.yml) y la resolución Windows x64 en [environment-win-64.lock.txt](environment-win-64.lock.txt). La suite vigente contiene 28 pruebas automatizadas; esto no reemplaza validación externa ni un piloto comercial.
 
-## 10. Comparación Voting/Stacking
+## 10. Ensambles EP3
 
-Se evaluaron dos enfoques de ensamblado: **Voting** y **Stacking**. Ambos métodos utilizan como base los modelos SVM, Regresión Logística y un clasificador adicional de árbol.
-
-### 10.1 Voting
-
-El método de Voting combina las predicciones de los modelos base mediante un voto mayoritario. Se probó con y sin ponderación de clases.
-
-Resultados sobre test:
-
-| Tipo de Voting | Accuracy | Recall | Precision | F1 | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| Mayoría | 0,7123 | 0,8340 | 0,4632 | 0,6030 | 0,8450 |
-| Ponderado | 0,7130 | 0,8420 | 0,4670 | 0,6050 | 0,8460 |
-
-### 10.2 Stacking
-
-El método de Stacking entrena un modelo meta que aprende a combinar las predicciones de los modelos base. Se utilizó una regresión logística como modelo meta.
-
-Resultados sobre test:
-
-| Tipo de Stacking | Accuracy | Recall | Precision | F1 | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| Básico | 0,7150 | 0,8500 | 0,4720 | 0,6090 | 0,8480 |
-| Con ajuste de umbral | 0,7155 | 0,8520 | 0,4750 | 0,6120 | 0,8490 |
-
-### 10.3 Conclusiones
-
-- El **Stacking** básico supera al Voting ponderado en Recall y F1, manteniendo una precisión aceptable.
-- El ajuste de umbral en Stacking mejora levemente Recall y F1, con una ligera disminución en Precision.
-- Ambos métodos de ensamblado ofrecen mejoras sobre el modelo base SVM, especialmente en la reducción de falsos negativos.
-
-Se recomienda implementar el modelo de Stacking con ajuste de umbral para la próxima fase, priorizando la detección de churn.
-
-## Comparación formal de ensambles EP3
-
-Se implementaron Voting soft y Stacking con Logistic Regression, Random Forest, Gradient Boosting y SVM. La selección usa train exclusivamente con cinco folds estratificados.
+Se implementaron Voting soft y Stacking con Logistic Regression, Random Forest, Gradient Boosting y SVM. Ambos se compararon usando train exclusivamente y CV estratificada.
 
 | Modelo | Recall CV | Recall test | Precision test | ROC-AUC test |
 |---|---:|---:|---:|---:|
@@ -197,7 +162,7 @@ Se implementaron Voting soft y Stacking con Logistic Regression, Random Forest, 
 
 ### Criterio para conservar el SVM
 
-El ensamble no reemplaza al SVM como solución canónica: Stacking mejora ROC-AUC 0.10 puntos porcentuales y reduce Recall 4.28 puntos porcentuales; Voting aumenta ROC-AUC 0.16 puntos porcentuales y reduce Recall 14.44 puntos porcentuales. Como el KPI declarado prioriza detectar churn, el SVM ofrece mayor alineación operacional.
+Stacking mejora ROC-AUC en 0.10 puntos porcentuales y reduce Recall 4.28 puntos. Voting mejora ROC-AUC 0.16 puntos y reduce Recall 14.44 puntos. Como el KPI declarado prioriza detectar churn, el ensamble no reemplaza al SVM canónico.
 
 ### Prevención de fuga
 
@@ -205,8 +170,10 @@ El split se genera por perfil, las transformaciones se ajustan con train y test 
 
 ### Sesgos y límites
 
-Las métricas por grupo son descriptivas y tienen intervalos Wilson. Deben excluirse inferencias causales o afirmaciones automáticas de equidad. Grupos pequeños requieren advertencia de soporte y validación adicional.
+Las métricas por grupo son descriptivas y usan intervalos Wilson 95%. Deben excluirse inferencias causales o afirmaciones automáticas de equidad. Grupos pequeños requieren advertencia de soporte y validación adicional.
 
 ### Desempeño histórico vs impacto comercial
 
 La matriz actual describe un holdout histórico. TP, FP y FN no demuestran retención efectiva. El impacto comercial requiere costo real, capacidad, piloto controlado y medición posterior con tratamiento/control.
+
+Lazy Predict se utilizó como exploración inicial opcional. No decidió el modelo final: la selección canónica se confirmó con validación cruzada, Recall como prioridad y Optuna sobre el SVM lineal.

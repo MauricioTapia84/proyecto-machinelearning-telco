@@ -1,0 +1,259 @@
+SLIDES=21
+
+===== SLIDE 1 =====
+
+Predicción de Fuga de Clientes: Selección y Evaluación del Modelo
+
+Docente: Victor Trigo 
+Octubre 2026
+
+SHAPES=Group 2, TextBox 5, Group 6, TextBox 9, Freeform 10, AutoShape 11, Group 12, Group 15
+
+===== SLIDE 2 =====
+
+Contexto y KPIs del Negocio
+
+Contexto: Dataset Telco (IBM), 7.043 registros, 26.54% tasa de churn histórica.
+Problema: Identificar clientes con mayor riesgo de abandono para priorizar su revisión.
+Objetivo: apoyar la priorización de clientes para revisión.
+
+Principal: Recall (detección de abandonos).
+Complementarios: ROC-AUC, Precision y falsos positivos.
+
+KPIs del modelo
+
+SHAPES=TextBox 2, TextBox 3, TextBox 4, TextBox 5
+
+===== SLIDE 3 =====
+
+Datos y Calidad de la Información
+
+¿Qué información debemos validar antes de construir el modelo?
+
+Churn: variable objetivo binaria (Yes/No).
+TotalCharges: llegó como texto; se convirtió a numérico.
+11 espacios vacíos asociados a clientes con tenure = 0.
+Se excluyó customerID como predictor.
+Se identificaron 22 perfiles repetidos al ignorar customerID; la sensibilidad se evaluó solo en train. Esto no implica que sean la misma persona.
+
+SHAPES=Group 2, Group 4, Group 7, Group 10, Group 13, Group 16, TextBox 19, TextBox 20, TextBox 21
+
+===== SLIDE 4 =====
+
+Metodología CRISP-DM
+
+SHAPES=Object 2, TextBox 3, Group 4
+
+===== SLIDE 5 =====
+
+Hallazgos del Análisis Exploratorio (EDA)
+
+Mayor churn en contratos mes a mes y baja antigüedad.
+
+1. Antigüedad y Tipo de Contrato
+
+2. Correlación tenure – TotalCharges
+
+Correlación en las variables originales: 0,826. Representa asociación, no causalidad.
+Resultado esperado: 
+El total facturado acumulado crece a mayor permanencia en la compañía.
+
+Las relaciones observadas representan patrones asociativos en datos históricos, no prueban que una variable cause el abandono.
+
+3. Carácter Asociativo (No Causal)
+
+SHAPES=Group 2, Group 4, Group 7, Group 10, Freeform 13, Freeform 14, TextBox 15, TextBox 16, TextBox 17, TextBox 18, TextBox 19, TextBox 20, TextBox 21
+
+===== SLIDE 6 =====
+
+Cargos totales y abandono
+
+SHAPES=Freeform 2, TextBox 3
+
+===== SLIDE 7 =====
+
+SHAPES=Freeform 2
+
+===== SLIDE 8 =====
+
+Estrategia de Validación y Control de Fuga
+
+• Separación Train/Test
+Train se usa para seleccionar variables, comparar modelos y ajustar hiperparámetros. Test queda reservado para la evaluación final. 
+Train: 5.617 filas · Test: 1.409 filas
+• Preprocesamiento Seguro:
+Transformaciones ajustadas dentro de cada fold de entrenamiento.
+• Validación cruzada
+ 5 folds estratificados.
+• Reducción de Variables
+De 19 predictores a 10 variables transformadas mediante filtro de correlación y SequentialFeatureSelector (SFS).
+
+Cuatro grupos sirven para entrenar y uno para validar.
+
+SHAPES=Group 2, Group 4, Group 7, Group 10, Group 13, Group 16, Group 19, Group 22, Group 25, Group 28, Group 31, Group 34, Group 37, Group 40, Group 43, Group 46, Group 49, Group 52, Group 55, Group 58, Group 61, Group 64, Group 67, Group 70, Group 73, Group 76, Group 79, Group 82, TextBox 85, TextBox 86, TextBox 87
+
+===== SLIDE 9 =====
+
+Objetivo: Descubrir patrones o segmentos naturales en los datos.
+Resultado: PCA y K-Means muestran segmentos descriptivos asociados a patrones de riesgo. No prueban causalidad ni deben utilizarse como decisión operativa
+Conclusión: K-Means valida que los modelos supervisados capturan las mismas fronteras de decisión. Queda como comparación exploratoria, no operativa.
+
+Aprendizaje No Supervisado (PCA + K-Means)
+
+SVM lineal balanceado, optimizado con Optuna y validación cruzada de 5 folds.
+
+SHAPES=Group 2, Group 4, Freeform 7, TextBox 8, TextBox 9, TextBox 10
+
+===== SLIDE 10 =====
+
+DummyClassifier (baseline mínimo).
+Regresión Logística (screening lineal).
+Random Forest (árboles).
+Gradient Boosting (árboles secuenciales, competidor fuerte).
+SVM (máquina de vectores de soporte, candidato final).
+
+Espacio de Búsqueda: Algoritmos Competidores
+
+Modelos Evaluados
+
+SHAPES=Group 2, Group 4, TextBox 7, TextBox 8, TextBox 9
+
+===== SLIDE 11 =====
+
+Optuna realizó una búsqueda bayesiana acotada sobre C. GridSearch no fue elegido porque el objetivo era reproducibilidad y menor costo computacional, pero no afirmamos que Optuna haya elegido automáticamente la solución comercial.
+Optuna ajustó principalmente C del SVM lineal.
+Kernel lineal, pesos balanceados y ausencia de SMOTE quedaron fijos.
+Se utilizó CV sobre train.
+Test no participó.
+
+Optimización con Optuna
+
+SHAPES=Group 2, TextBox 5, TextBox 6
+
+===== SLIDE 12 =====
+
+Modelos Evaluados y Criterio de Selección
+
+Métricas Clave:
+Gradient Boosting test ROC-AUC: 85.64%.
+Random Forest test ROC-AUC: 85.29%.
+Regresión Logística test ROC-AUC: 85.51%.
+SVM test ROC-AUC: 83.77% antes de Optuna.
+
+Lectura: Todos los modelos tienen AUC competitivo. La decisión final no se basa solo en AUC, sino en el Recall.
+
+SHAPES=Freeform 2, TextBox 3, TextBox 4, TextBox 5
+
+===== SLIDE 13 =====
+
+Técnicas de ensamble evaluadas
+
+Stacking y Voting tienen mejor ROC-AUC, pero reducen Recall. Por ello no reemplazan al SVM: detectan menos abandonos bajo el criterio principal definido por el negocio.
+El ensamble no se adopta automáticamente por ser más complejo. Su uso requeriría validar la caída de Recall y aprobar su tradeoff operativo.
+
+Aplicamos dos ensambles con Logistic Regression, Random Forest, Gradient Boosting y SVM:
+Voting soft: combina probabilidades mediante voto ponderado.
+Stacking: utiliza las predicciones base y una Logistic Regression como meta-modelo.
+Ambos ensambles se evaluaron mediante validación cruzada sobre train y test fue reservado.
+
+SHAPES=Freeform 2, Freeform 3, TextBox 4, TextBox 5, TextBox 6
+
+===== SLIDE 14 =====
+
+Resultados en el conjunto de test reservado
+
+Balance precisión/recall
+
+310 de 374 abandonos detectados
+64 falsos negativos
+302 falsos positivos
+
+El modelo detecta 310 de 374 abandonos reales, pero genera 302 falsos positivos. El resultado describe la capacidad de priorización en este split y no demuestra retención efectiva ni impacto económico.
+
+Predicciones correctas
+
+Abandonos detectados
+
+Alertas correctas (abandonaron)
+
+Discriminacion entre clases
+
+SHAPES=Group 2, Group 5, Freeform 8, TextBox 9, Group 10, Group 13, TextBox 16, Group 17, TextBox 20, Freeform 21, TextBox 22, TextBox 23, TextBox 24, TextBox 25, TextBox 26
+
+===== SLIDE 15 =====
+
+Resultados en el conjunto de test reservado
+
+El costo de priorizar esta detección son 302 falsos positivos.
+
+El modelo detecta 310 de 374 abandonos reales, equivalente a un Recall de 82.89%. 
+
+vn          fp
+fn        vp
+
+SHAPES=Freeform 2, Freeform 3, TextBox 4, TextBox 5, TextBox 6, TextBox 7
+
+===== SLIDE 16 =====
+
+Análisis Descriptivo por Grupos (Test Actual)
+
+Estas diferencias son descriptivas del test actual. No certifican equidad ni justifican políticas comerciales diferenciadas.
+
+SHAPES=Group 2, Object 4, TextBox 5, TextBox 6, Freeform 7
+
+===== SLIDE 17 =====
+
+Interfaz web predictiva
+
+SHAPES=Freeform 2, TextBox 3
+
+===== SLIDE 18 =====
+
+Límites Operativos y Análisis Económico Pendiente
+
+La evaluación económica queda pendiente hasta definir costos reales, capacidad de contacto del equipo, umbral operativo y una prueba controlada.
+
+Score no calibrado: El modelo entrega un score de priorización histórica, no una probabilidad calibrada de abandono.
+Umbral no aprobado: No existe un umbral comercial definido ni aprobado por el negocio para la toma de decisiones automáticas.
+Sin impacto causal: No se ha medido el impacto causal de la intervención; el modelo solo detecta patrones asociativos.
+Costo de falsos positivos: Los 302 falsos positivos representan un costo operativo (tiempo de revisión) que aún debe ser cuantificado.
+
+SHAPES=Group 2, TextBox 4, TextBox 5, Freeform 6, TextBox 7
+
+===== SLIDE 19 =====
+
+Conclusión, Límites y Próximos Pasos
+
+Modelo: SVM lineal balanceado, reducido a 10 variables transformadas.
+Función: Genera un score de priorización histórica de riesgo de fuga.
+Desempeño en test: Detecta 306 de 363 abandonos reales (Recall: 0.8430).
+
+El modelo es un candidato para priorizar revisiones humanas.
+No es una política automática de retención ni un sistema de decisión autónomo.
+
+Implementar un piloto controlado de priorización.
+Utilizar el score para seleccionar un grupo de clientes (tratamiento) y compararlo con un grupo de control.
+Determinar si la intervención mejora realmente la permanencia antes de escalar.
+
+El modelo es un candidato para priorizar revisiones; todavía no es una política automática de retención.
+
+SHAPES=TextBox 2, Group 3, Group 5, Group 8, Group 11, TextBox 14, TextBox 15, TextBox 16, TextBox 17, Freeform 18, TextBox 19
+
+===== SLIDE 20 =====
+
+¿Por qué no usaron SMOTE?
+Usamos class_weight='balanced' en el SVM para manejar el desbalanceo sin generar datos sintéticos, evitando el riesgo de sobreajuste y manteniendo la interpretabilidad.
+¿Por qué Optuna y no GridSearchCV?
+Optuna realiza búsqueda bayesiana, lo que es más eficiente en espacios de hiperparámetros grandes (especialmente para Gradient Boosting) y permite podar trials con bajo rendimiento, ahorrando tiempo computacional.
+¿Por qué seleccionaron SVM sobre Gradient Boosting?
+Aunque Gradient Boosting tuvo un AUC ligeramente superior en CV (0.845 vs 0.838), nuestro KPI principal es el Recall. El SVM balanceado logró un mejor Recall en validación y es más simple de interpretar, alineándose mejor con el objetivo de negocio.
+¿Cómo controlaron la fuga de datos?
+Todo el preprocesamiento (escalado, codificación, selección de variables) se ajustó dentro de cada fold de validación cruzada. El conjunto de test se mantuvo reservado hasta la evaluación final.
+
+SHAPES=TextBox 2
+
+===== SLIDE 21 =====
+
+Gracias por su atención
+
+SHAPES=Freeform 2, TextBox 3

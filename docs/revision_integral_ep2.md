@@ -1,4 +1,6 @@
-# Revisión integral de coherencia · EP2
+# Revisión integral histórica · EP2
+
+Este documento conserva la trazabilidad de EP2. Para métricas, ensambles y resultados vigentes de EP3, consultar [README.md](../README.md), [guia_defensa_ep3.md](./guia_defensa_ep3.md) y [checklist.md](./checklist.md).
 
 ## Dictamen
 

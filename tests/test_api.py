@@ -38,6 +38,10 @@ def test_root_dashboard_has_no_customer_id_field() -> None:
     assert 'data-example="at-risk"' in html
     assert 'data-example="new"' in html
     assert 'data-example="premium"' in html
+    assert 'name="viewport"' in html
+    assert 'overflow-x: hidden' in html
+    assert '@media (max-width: 360px)' in html
+    assert 'font-size: 16px' in html
 
 
 def test_predict_endpoint() -> None:

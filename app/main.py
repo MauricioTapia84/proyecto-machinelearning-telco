@@ -228,6 +228,7 @@ def root() -> HTMLResponse:
         <head>
             <meta charset="utf-8" />
             <title>Telco Churn Risk</title>
+            <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
             <style>
                 :root {
                     --bg: #eef3f9;
@@ -244,19 +245,27 @@ def root() -> HTMLResponse:
                     --border: #dde5ef;
                 }
                 * { box-sizing: border-box; }
+                html, body { max-width: 100%; overflow-x: hidden; }
                 body {
                     margin: 0;
                     min-height: 100vh;
+                    min-height: 100dvh;
                     font-family: Inter, "Segoe UI", Arial, sans-serif;
                     background: var(--bg);
                     color: var(--text);
                 }
                 .shell {
                     min-height: 100vh;
+                    min-height: 100dvh;
                     display: grid;
                     grid-template-columns: 168px minmax(0, 1fr);
                 }
                 aside {
+                    position: sticky;
+                    z-index: 20;
+                    top: 0;
+                    height: 100vh;
+                    height: 100dvh;
                     background: #15304f;
                     color: white;
                     padding: 20px 12px;
@@ -289,6 +298,9 @@ def root() -> HTMLResponse:
                     font-size: 0.92rem;
                 }
                 main {
+                    width: 100%;
+                    max-width: 1680px;
+                    justify-self: center;
                     min-width: 0;
                     padding: 22px 24px 32px;
                 }
@@ -534,40 +546,58 @@ def root() -> HTMLResponse:
                     .layout { grid-template-columns: minmax(320px, 0.95fr) minmax(380px, 1.05fr); }
                     .example-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
                 }
+                @media (max-width: 1050px) and (min-width: 761px) {
+                    .layout { grid-template-columns: minmax(300px, 0.85fr) minmax(420px, 1.15fr); }
+                    .story-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+                    .story-step span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+                    .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+                    .hero-card { grid-template-columns: 150px minmax(0, 1fr); }
+                }
                 @media (max-width: 1050px) {
                     .layout { grid-template-columns: 1fr; }
                     .shell { grid-template-columns:68px minmax(0,1fr); }
-                    aside { padding:14px 8px; }
-                    .brand { justify-content:center; margin-bottom:18px; }
-                    .brand span:last-child { display:none; }
-                    .nav-item { justify-content:center; padding:10px 6px; }
-                    .nav-item span:last-child { display:none; }
-                    main { padding:20px 18px 28px; }
-                    .metric-grid { grid-template-columns:1fr 0.75fr; }
+                    aside {
+                        position: sticky;
+                        z-index: 20;
+                        top: 0;
+                        height: 56px;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        padding: 8px 14px;
+                    }
+                    .brand { justify-content: center; margin-bottom: 18px; }
+                    .brand span:last-child { display: none; }
+                    .nav-item { justify-content: center; padding: 10px 6px; }
+                    .nav-item span:last-child { display: none; }
+                    main { max-width: 100%; padding: 16px 12px 24px; }
+                    .metric-grid { grid-template-columns: 1fr 0.75fr; }
+                }
+                @media (max-width: 900px) {
+                    .story-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+                    .story-step { min-height: 82px; }
+                    .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+                    .example-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
                 }
                 @media (max-width: 760px) {
                     .shell { display:block; }
                     aside {
-                        height:56px;
-                        display:flex;
-                        align-items:center;
-                        padding:8px 14px;
+                        position: sticky;
+                        z-index: 20;
+                        top: 0;
+                        height: 56px;
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        padding: 8px 14px;
                     }
-                    .brand { margin:0; }
-                    .brand span:last-child { display:inline; }
-                    .nav-item { display:none; }
-                    main { padding:16px 12px 24px; }
-                    .topbar { align-items:flex-start; }
-                    .live { display:none; }
-                    .story-steps { grid-template-columns:1fr; }
-                    .layout { gap:14px; }
+                    main { max-width: 100%; padding: 16px 12px 24px; }
                     form { grid-template-columns:1fr 1fr; }
-                    .kpi-grid { grid-template-columns:1fr 1fr; }
-                    .metric-grid { grid-template-columns:1fr; }
-                    .hero-card { grid-template-columns:145px minmax(0,1fr); }
-                    .example-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
-                    .panel-header { padding:16px; }
-                    .form-body { padding:16px; }
+                    .layout { grid-template-columns:1fr; }
+                    .topbar { position:relative; }
+                    .story-steps { grid-template-columns:1fr; }
+                    input, select, button, .example-button { min-height: 44px; }
+                    input, select { height: 44px; font-size: 16px; }
                 }
                 @media (max-width: 520px) {
                     main { padding:12px 8px 18px; }
@@ -586,9 +616,25 @@ def root() -> HTMLResponse:
                     .example-grid { grid-template-columns:1fr; }
                     .example-button { min-height:58px; }
                     .story-step { min-height:62px; }
-                    .kpi { min-height:108px; }
+                    .kpi { min-height: 108px; }
                 }
-                .results-window { margin-top:16px; }
+                @media (max-width: 360px) {
+                    main { padding-inline: 6px; }
+                    .panel-header { padding-inline: 12px; }
+                    .form-body, .metrics-panel, .method-panel { padding-inline: 12px; }
+                    .confusion-grid { grid-template-columns: 1fr; }
+                    .gauge { width: 116px; height: 116px; }
+                    .gauge-inner { width: 84px; height: 84px; }
+                    .results-window { padding: 14px 10px; }
+                    .confusion-grid { grid-template-columns: 1fr; }
+                    .confusion-cell { min-height: 92px; }
+                }
+                .results-window {
+                    width: 100%;
+                    min-height: 300px;
+                    margin-top: 0;
+                    padding: 18px 20px;
+                }
                 .confusion-grid {
                     display:grid;
                     grid-template-columns:repeat(4,minmax(0,1fr));
@@ -596,17 +642,26 @@ def root() -> HTMLResponse:
                 }
                 .confusion-cell {
                     min-width:0;
-                    padding:12px;
-                    border-radius:10px;
+                    min-height:112px;
+                    padding:16px;
+                    border-radius:12px;
                     background:var(--surface-soft);
                     border:1px solid var(--border);
+                    display:flex;
+                    flex-direction:column;
+                    justify-content:center;
                 }
-                .confusion-cell strong { display:block; font-size:1.15rem; }
-                .confusion-cell span { display:block; margin-top:4px; color:var(--muted); font-size:.72rem; line-height:1.35; }
+                .confusion-cell strong { display:block; font-size:1.45rem; }
+                .confusion-cell span { display:block; margin-top:6px; color:var(--muted); font-size:.78rem; line-height:1.45; }
                 .subgroup-list { display:grid; gap:10px; }
                 .subgroup-row { display:grid; gap:5px; }
                 .subgroup-line { display:flex; justify-content:space-between; gap:8px; font-size:.78rem; }
                 @media (max-width:520px) { .confusion-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+                :focus-visible { outline: 3px solid rgba(31,102,209,0.35); outline-offset: 2px; }
+                @media (prefers-reduced-motion: reduce) {
+                    * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+                }
             </style>
         </head>
         <body>
@@ -707,6 +762,25 @@ def root() -> HTMLResponse:
                                 </div>
                             </div>
 
+                            <section class="panel results-window">
+                                <div class="panel-header" style="padding:0 0 14px">
+                                    <h2>Resultados verificados del modelo</h2>
+                                    <span style="color:var(--muted);font-size:.72rem">Test reservado: 1.409 clientes</span>
+                                </div>
+                                <div class="confusion-grid">
+                                    <div class="confusion-cell"><strong id="countTP">310</strong><span>Verdaderos positivos<br>abandono detectado</span></div>
+                                    <div class="confusion-cell"><strong id="countFP">302</strong><span>Falsos positivos<br>permanencia señalada</span></div>
+                                    <div class="confusion-cell"><strong id="countFN">64</strong><span>Falsos negativos<br>abandono omitido</span></div>
+                                    <div class="confusion-cell"><strong id="countTN">733</strong><span>Verdaderos negativos<br>permanencia detectada</span></div>
+                                </div>
+                                <div class="subgroup-list" style="margin-top:16px">
+                                    <div class="subgroup-row"><div class="subgroup-line"><span>Contrato mes a mes: falsos positivos</span><strong>80.2%</strong></div><div class="bar-track"><div class="bar-fill" style="width:80.2%"></div></div></div>
+                                    <div class="subgroup-row"><div class="subgroup-line"><span>Fibra óptica: falsos positivos</span><strong>56.9%</strong></div><div class="bar-track"><div class="bar-fill" style="width:56.9%"></div></div></div>
+                                    <div class="subgroup-row"><div class="subgroup-line"><span>Antigüedad 49+ meses: falsos positivos</span><strong>9.9%</strong></div><div class="bar-track"><div class="bar-fill" style="width:9.9%;background:var(--success)"></div></div></div>
+                                </div>
+                                <p class="guide-copy">El modelo detectó 310 de 374 abandonos reales al umbral por defecto del clasificador, con 302 falsas alertas sobre permanencia. El cuantil 75 de scores OOF produjo 362 seleccionados en test, con 229 TP y 133 FP. Sigue siendo provisional y requiere validación externa.</p>
+                            </section>
+
                             <div class="metric-grid">
                                 <div class="panel metrics-panel">
                                     <div class="panel-header" style="padding:0 0 14px">
@@ -724,34 +798,6 @@ def root() -> HTMLResponse:
                                     <p id="methodText">La decisión final debe validar capacidad, costo y supervisión humana.</p>
                                 </div>
                             </div>
-                        </section>
-
-                        <section class="panel results-window">
-                            <div class="panel-header" style="padding:0 0 14px">
-                                <h2>Resultados verificados del modelo</h2>
-                                <span style="color:var(--muted);font-size:.72rem">Test reservado: 1.409 clientes</span>
-                            </div>
-                            <div class="confusion-grid">
-                                <div class="confusion-cell"><strong id="countTP">310</strong><span>Verdaderos positivos<br>abandono detectado</span></div>
-                                <div class="confusion-cell"><strong id="countFP">302</strong><span>Falsos positivos<br>permanencia señalada</span></div>
-                                <div class="confusion-cell"><strong id="countFN">64</strong><span>Falsos negativos<br>abandono omitido</span></div>
-                                <div class="confusion-cell"><strong id="countTN">733</strong><span>Verdaderos negativos<br>permanencia detectada</span></div>
-                            </div>
-                            <div class="subgroup-list" style="margin-top:16px">
-                                <div class="subgroup-row">
-                                    <div class="subgroup-line"><span>Contrato mes a mes: falsos positivos</span><strong>80.2%</strong></div>
-                                    <div class="bar-track"><div class="bar-fill" style="width:80.2%"></div></div>
-                                </div>
-                                <div class="subgroup-row">
-                                    <div class="subgroup-line"><span>Fibra óptica: falsos positivos</span><strong>56.9%</strong></div>
-                                    <div class="bar-track"><div class="bar-fill" style="width:56.9%"></div></div>
-                                </div>
-                                <div class="subgroup-row">
-                                    <div class="subgroup-line"><span>Antigüedad 49+ meses: falsos positivos</span><strong>9.9%</strong></div>
-                                    <div class="bar-track"><div class="bar-fill" style="width:9.9%;background:var(--success)"></div></div>
-                                </div>
-                            </div>
-                            <p class="guide-copy">El modelo detectó 310 de 374 abandonos reales al umbral por defecto del clasificador, con 302 falsas alertas sobre permanencia. El cuantil 75 de scores OOF produjo 362 seleccionados en test, con 229 TP y 133 FP. Sigue siendo provisional y requiere validación externa.</p>
                         </section>
                     </div>
                 </main>

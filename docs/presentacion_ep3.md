@@ -18,9 +18,11 @@ Dataset público de 7.043 registros, 19 variables originales y 26.54% de churn. 
 
 CRISP-DM, **split por perfil, transformaciones ajustadas solo con train, SFS, CV, Optuna y ensambles sobre train. Test reservado se carga después del ajuste final. Reconocer que el EDA completo limita la ceguera absoluta frente a decisiones humanas.** Sin SMOTE; pesos balanceados en SVM.
 
-## 4. Modelos supervisados
+## 4. Lazy Predict y modelos supervisados
 
-Dummy, Regresión Logística, Random Forest, Gradient Boosting y SVM. Comparación con validación cruzada estratificada.
+Lazy Predict se utilizó solo como exploración inicial para comparar familias de modelos. No decidió el ganador.
+
+La selección confirmatoria comparó Dummy, Regresión Logística, Random Forest, Gradient Boosting y SVM con validación cruzada estratificada sobre train. El modelo final fue el SVM lineal balanceado ajustado por Optuna.
 
 ## 5. Optimización
 

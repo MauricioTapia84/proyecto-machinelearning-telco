@@ -17,7 +17,7 @@ El flujo canónico parte de `data/processed/`, usa solo train para selección y 
 - [README.md](../README.md): objetivo, metodología, transformaciones y resultados.
 - [guia_defensa_ep3.md](./guia_defensa_ep3.md): explicación técnica EP3 y preguntas de defensa.
 - [presentacion_ep3.md](./presentacion_ep3.md): guion EP3 de 10 minutos.
-- [revision_integral_ep2.md](./revision_integral_ep2.md): matriz de coherencia entre etapas.
+- [revision_integral_ep2.md](./revision_integral_ep2.md): referencia histórica de coherencia entre etapas EP2.
 - [checklist.md](./checklist.md): revisión de requisitos y pendientes.
 - [estructura_proyecto.md](./estructura_proyecto.md): responsabilidades y flujo de carpetas.
 - [processed_data.py](../src/processed_data.py): creación de train/test procesados.

@@ -125,81 +125,29 @@ Comparación entrenamiento con 5 folds:
 
 El pipeline canónico conserva el score SVM y usa una aproximación sigmoid. La calibración isotónica existe como artefacto separado, no reemplaza el baseline hasta validar estabilidad y tradeoff Recall/Precision fuera del test.
 
-## Pendientes reales del proyecto
+## Pendientes reales
 
-### Prioridad crítica
+### Bloqueos externos
 
-1. **Cerrar la sincronización notebook/artefacto**
-   - Ejecutar el notebook completo desde cero con `telco-ml`.
-   - Confirmar que su SFS, Optuna, test y umbral coincidan exactamente con `src/train.py` y el artefacto.
-   - Documentar el `C` vigente y retirar cifras históricas contradictorias.
+1. Validar el umbral en una cohorte temporal o externa.
+2. Ejecutar un piloto controlado y medir retención real.
+3. Aprobar el threshold comercialmente con capacidad y costos reales.
+4. Adoptar isotónica solo después de validar estabilidad externa.
 
-2. **Validar el umbral operativo externamente**
-   - Probar la política con una cohorte temporal o externa.
-   - Aprobar Recall, precision, falsos positivos y capacidad antes de convertir el candidato en política definitiva.
-   - Medir costos reales de contacto, pérdida por churn y eficacia de retención.
+### Trabajo técnico completado
 
-3. **Decisión formal sobre probabilidades: mantener sigmoid y advertir explícitamente**
-   - La salida canónica conserva `probability_method='sigmoid_approximation'`.
-   - `probability_calibrated=False` no admite presentar el porcentaje como calibrado.
-   - El artefacto isotónico es opcional y no reemplaza el baseline sin validación externa.
+- Notebook único ejecutado y sincronizado.
+- CI con linting, carga HTTP y Docker completo.
+- Artefacto v2 con SHA-256.
+- Backups y rollback probados.
+- Autenticación opcional y logs estructurados.
+- Equidad con intervalos Wilson y advertencias de soporte.
 
-4. **Formalizar el contrato de producción**
-   - ☑ Artefacto v2, fecha, esquema y SHA-256 disponibles.
-   - Añadir autenticación si el servicio deja localhost.
-   - Registrar logs estructurados de solicitud, versión de artefacto y resultado sin datos sensibles.
-   - Añadir políticas explícitas de errores, timeouts y alertas.
+### Recomendaciones
 
-5. **Completar automatización de calidad**
-   - No existe CI configurada en `.github/workflows/`.
-   - Añadir `pytest`, ejecución mínima canónica y validación Docker Compose.
-   - Añadir linting/formato y carga HTTP opcional.
-
-### Prioridad académica
-
-6. **Organizar el notebook académico**
-   - Bloque 1: configuración y contexto.
-   - Bloque 2: carga, split y test congelado.
-   - Bloque 3: EDA y limpieza.
-   - Bloque 4: feature engineering y SFS.
-   - Bloque 5: PCA/K-Means y límites.
-   - Bloque 6: Lazy Predict y línea base.
-   - Bloque 7: Random Search, Grid Search y Optuna.
-   - Bloque 8: test final y umbral.
-   - Bloque 9: conclusiones, límites y despliegue.
-
-7. **Limpiar el notebook activo**
-   - Mantener una sola celda Lazy Predict opcional.
-   - Eliminar importaciones y secciones redundantes.
-   - Reemplazar cifras impresas históricas por cifras del último artefacto vigente.
-   - Corregir textos y caracteres dañados por codificación.
-
-8. **Alinear documentación académica**
-   - Unificar nombres de notebook y métricas en README, CHANGELOG, guía y presentación.
-   - Sustituir referencias históricas a `LinearRegression` como screening canónico.
-   - Documentar cuantil 75 y validación externa pendiente del umbral.
-
-### Prioridad operativa
-
-9. **Añadir versionado y monitorización del modelo**
-   - Mantener hash o versión del artefacto.
-   - Registrar deriva de variables y desempeño por periodo.
-   - Definir umbral de alerta y protocolo de reentrenamiento.
-
-10. **Validar equidad con soporte suficiente**
-    - Revisar grupos con tamaño y soporte suficientes.
-    - Presentar intervalos sin afirmar causalidad o injusticia automática.
-    - Definir criterios para mitigación supervisada.
-
-11. **Medir impacto real**
-    - Ejecutar piloto controlado.
-    - Medir tasa real de retención y costo neto.
-    - No presentar métricas históricas como evidencia causal de retención.
-
-12. **Completar operación local reproducible**
-    - Documentar arranque Conda y Docker.
-    - Agregar pruebas reales de `/health` y `/predict`.
-    - Documentar backup, rollback y reinicio.
+- Mantener el panel de estado del artefacto visible.
+- Automatizar limpieza de notebooks, cachés y artefactos.
+- Definir el protocolo formal de reentrenamiento y aprobación.
 
 ## Trabajo no bloqueante pero recomendable
 

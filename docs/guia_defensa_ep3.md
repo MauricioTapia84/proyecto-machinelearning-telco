@@ -79,3 +79,9 @@ En el test vigente el SVM detectó 310 de 374, Recall 82.89%. El costo de esa de
 El resultado histórico significa que el modelo ordenó 374 abandonos reales del test y detectó 310 bajo el punto operativo por defecto. Esto permite evaluar clasificación, pero no demuestra que una campaña conserve clientes ni que genere ahorro.
 
 El impacto comercial exige: costes reales de contacto, valor esperado del cliente, capacidad del equipo, tasa real de retención, diseño controlado y observación posterior. Un piloto debe comparar tratamiento y control y reportar intervalos de confianza y costo neto.
+
+## Lazy Predict y selección final
+
+Lazy Predict fue una comparación exploratoria inicial. No decidió ni reemplazó el modelo canónico.
+
+La selección final se realizó mediante validación cruzada estratificada sobre train, con el SVM ajustado por Optuna como candidato final y test reservado.
