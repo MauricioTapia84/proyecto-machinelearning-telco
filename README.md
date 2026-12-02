@@ -177,3 +177,61 @@ Las métricas por grupo son descriptivas y usan intervalos Wilson 95%. Deben exc
 La matriz actual describe un holdout histórico. TP, FP y FN no demuestran retención efectiva. El impacto comercial requiere costo real, capacidad, piloto controlado y medición posterior con tratamiento/control.
 
 Lazy Predict se utilizó como exploración inicial opcional. No decidió el modelo final: la selección canónica se confirmó con validación cruzada, Recall como prioridad y Optuna sobre el SVM lineal.
+
+### Título sugerido de portada
+
+**Reducir hasta 82.89% del abandono detectable mediante priorización con Machine Learning**
+
+Este título describe un potencial histórico máximo, no una reducción comprobada. Según la matriz vigente, el modelo detectó 310 de 374 abandonos reales. Si todos esos 310 clientes fueran identificados y retenidos completamente, podrían evitarse 310 abandonos: una reducción de 82.89% respecto de los abandonos reales del test. Permanecerían 64 abandonos no detectados. La tasa del test bajaría teóricamente de 26.54% a 4.54% solo bajo la hipótesis completa de retención, sin costo ni piloto real.
+
+## 11. Matriz de confusión y cálculo de reducción potencial
+
+La matriz de confusión actual es:
+
+|  | Predicción permanece | Predicción abandono |
+|---|---:|---:|
+| Real permanece | 733 verdaderos negativos | 302 falsos positivos |
+| Real abandono | 64 falsos negativos | 310 verdaderos positivos |
+
+La reducción potencial se calcula como el porcentaje de abandonos detectados sobre el total de abandonos reales en el test. Con 310 abandonos detectados, la reducción sería:
+
+\[(310 \text{ abandonos detectados} / 374 \text{ abandonos reales}) \times 100 = 82.89\%\]
+
+Esto implica que, teóricamente, se podría reducir el churn en un 82.89% si todos los clientes identificados como de alto riesgo fueran retenidos. Sin embargo, esto no considera el costo ni la viabilidad de retener a todos esos clientes.
+
+El potencial máximo histórico sería retener 310 abandonos detectados, pero esto requiere una eficacia de retención del 100%, que no se ha demostrado. El 82.89% describe Recall, no una tasa real de reducción futura.
+
+## Aprendizaje no supervisado
+
+PCA redujo y visualizó la estructura del dataset. K-Means exploró segmentos sin utilizar la variable `Churn`.
+
+El gráfico del codo comparó K=1 a K=10 y registró una inercia de 10.414,93 con cuatro clusters. Se seleccionaron cuatro grupos como elección exploratoria y reproducible, no como reclasificación automática ni predicción de abandono.
+
+Evidencia:
+- `output/graficos/22_kmeans_metodo_del_codo.png`
+- `output/graficos/23_kmeans_segmentacion_exploratoria.png`
+- `output/resultados/kmeans_metodo_del_codo.csv`
+
+### Decisión de optimización Optuna
+
+Optuna optimizó exclusivamente `C` del SVM lineal. `C` controla el compromiso entre margen amplio y penalización de errores: un valor alto ajusta más al entrenamiento y puede aumentar sobreajuste; un valor bajo favorece regularización y margen más amplio.
+
+Se dejaron fijos:
+
+- `kernel='linear'`.
+- `class_weight='balanced'`.
+- `random_state=42`.
+- `probability=False`, preservando `decision_function`.
+- Sin SMOTE.
+- Recall como objetivo principal y ROC-AUC como métrica secundaria.
+
+El valor vigente es `C=0.1683454924600351`. Otros parámetros disponibles como `tol`, `max_iter`, `cache_size` y `shrinking` no se optimizaron porque no eran el foco principal de capacidad predictiva y habrían ampliado innecesariamente el espacio de búsqueda.
+
+| Parámetro | Estado | Motivo |
+|---|---|---|
+| `C` | Optimizado por Optuna | Equilibrio entre margen y penalización |
+| `kernel` | Fijo en `linear` | SVM lineal canónico |
+| `class_weight` | Fijo en `balanced` | Compensa desbalance sin SMOTE |
+| `probability` | Fijo en `False` | Conserva `decision_function` |
+| `random_state` | Fijo en 42 | Reproducibilidad |
+| `tol`, `max_iter`, `cache_size`, `shrinking` | Disponibles, no optimizados | Convergencia y configuración técnica; no objetivo principal |

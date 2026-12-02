@@ -8,6 +8,33 @@ El problema es priorizar históricamente a clientes con mayor probabilidad de ab
 
 Optuna ajusta `C` del SVM lineal balanceado sobre train. El candidato se ajusta con tres folds en la búsqueda y luego se evalúa con cinco folds estratificados. El test permanece reservado.
 
+## Por qué se optimizó C y qué quedó fijo
+
+El flujo canónico optimizó únicamente `C` del SVM lineal con tres folds estratificados sobre train. Se modificó `C` porque controla el equilibrio entre margen amplio y penalización de errores de clasificación; valores pequeños favorecen generalización con margen amplio, mientras valores grandes permiten ajustarse más estrechamente al entrenamiento.
+
+El resto se fijó deliberadamente:
+
+- `kernel='linear'`: mantiene interpretabilidad y corresponde al SVM seleccionado.
+- `class_weight='balanced'`: compensa el desbalance sin SMOTE.
+- `random_state=42`: asegura reproducibilidad.
+- `probability=False`: el artefacto usa `decision_function`, no probabilidad calibrada.
+- Sin SMOTE: evita ejemplos sintéticos y mantiene el test reservado.
+- Métrica objetivo: Recall; ROC-AUC se registra como métrica secundaria.
+
+### Parámetros disponibles pero no modificados
+
+El SVM lineal también ofrece `tol`, `max_iter`, `cache_size`, `verbose` y `shrinking`. No se optimizaron porque no son hiperparámetros principales de capacidad predictiva y elevarían el costo computacional sin un beneficio demostrable.
+
+Otros modelos comparados tienen parámetros disponibles:
+
+- Regresión Logística: `C`, regularización `l1/l2`, `solver`, `tol` y `max_iter`.
+- Random Forest: número de árboles, profundidad, hojas mínimas, variables máximas y criterio.
+- Gradient Boosting: `learning_rate`, estimadores, profundidad, hojas mínimas y subsampling.
+- K-NN: número de vecinos, pesos y métrica de distancia.
+- Ensambles: pesos de cada estimador, tipo de Voting y modelo meta de Stacking.
+
+La decisión de optimizar solo `C` redujo el espacio de búsqueda, hizo la ejecución reproducible y preservó una comparación comparable. Optuna no consultó test para decidir el parámetro ganador.
+
 ## Evidencia de ensambles
 
 Voting soft y Stacking se compararon con el SVM ajustado usando las diez variables seleccionadas.
@@ -85,3 +112,29 @@ El impacto comercial exige: costes reales de contacto, valor esperado del client
 Lazy Predict fue una comparación exploratoria inicial. No decidió ni reemplazó el modelo canónico.
 
 La selección final se realizó mediante validación cruzada estratificada sobre train, con el SVM ajustado por Optuna como candidato final y test reservado.
+
+## Aprendizaje no supervisado: PCA y K-Means
+
+PCA redujo la representación y permitió visualizar los datos en dos dimensiones. K-Means creó una segmentación exploratoria sin utilizar `Churn` para ajustar los grupos.
+
+El método del codo comparó K=1 a K=10 usando inercia. La inercia disminuyó de 26.070,78 con un cluster a 10.414,93 con cuatro clusters y 6.779,59 con diez clusters. Se seleccionaron cuatro clusters como elección exploratoria y reproducible.
+
+Los clusters son descriptivos. No predicen abandono individual, no prueban causalidad y no deben utilizarse como reclasificación automática. La evidencia se conserva en `output/graficos/22_kmeans_metodo_del_codo.png` y `output/graficos/23_kmeans_segmentacion_exploratoria.png`.
+
+### Diferencia entre K-Means y K-NN
+
+- **K-Means:** aprendizaje no supervisado. Agrupa clientes por similitud sin utilizar `Churn` ni otras etiquetas.
+- **K-NN:** aprendizaje supervisado. Clasifica un cliente usando las etiquetas de sus vecinos más cercanos en el espacio de variables.
+- K-Means crea segmentos y no predice abandono individual.
+- K-NN predice una clase, pero no forma parte del pipeline canónico actual.
+- PCA reduce dimensiones antes de visualizar o representar segmentos; no convierte K-Means en un clasificador supervisado.
+
+### Árboles de decisión y ensambles
+
+Un árbol divide el espacio buscando una variable y un punto de corte que maximicen pureza o reducción de impureza. Puede usar Gini o entropía para clasificación.
+
+- Profundidad máxima limita las ramas.
+- Hojas mínimas evitan reglas basadas en pocos clientes.
+- Division stop se define por criterios como Gini, ganancia o profundidad.
+
+Random Forest combina muchos árboles sobre muestras y variables aleatorias. Gradient Boosting construye árboles secuenciales que corrigen errores anteriores. Voting combina predicciones y Stacking utiliza un meta-modelo sobre las predicciones base.

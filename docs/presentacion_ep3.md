@@ -4,6 +4,8 @@ Duración: 10 minutos · presentación individual/grupal según pauta.
 
 ## 1. Problema y objetivo
 
+Título sugerido: **Reducir potencialmente la fuga detectable mediante priorización con Machine Learning**.
+
 Ordenar clientes con riesgo histórico de abandono bajo capacidad limitada.
 
 **KPI principal: Recall** — TP/(TP+FN). Responde cuántos clientes que realmente abandonan fueron detectados. El modelo encontró 310 de 374 churn históricos: Recall 82.89%. El costo son 302 falsos positivos. ROC-AUC apoya la lectura de ordenamiento, pero no reemplaza el objetivo operativo.
@@ -44,6 +46,8 @@ Conclusión: la combinación mejora poco el ROC-AUC, pero reduce Recall. Se cons
 
 Test: 1.409 clientes, 374 churn. Matriz: TN 733, FP 302, FN 64, TP 310. Accuracy 74.02%, Precision 50.65%, Recall 82.89%, F1 62.88%, ROC-AUC 85.13%.
 
+En el test, 310 de 374 abandonos fueron detectados. Si cada uno pudiera retenerse, el potencial máximo sería evitar 310 abandonos, equivalente a detectar el 82.89% del abandono histórico. No es una reducción comprobada ni garantiza que la tasa total bajará.
+
 ## 8. Sesgos y límites
 
 El score no es probabilidad calibrada. Analizar por grupos, soporte insuficiente, límites Wilson y cautela sobre causalidad. Falta validación temporal y piloto controlado para aprobación comercial.
@@ -55,3 +59,11 @@ El score no es probabilidad calibrada. Analizar por grupos, soporte insuficiente
 ## 9. Conclusiones
 
 Se logró optimización, comparación supervisada, ensamble, validación cruzada y solución justificable. El siguiente paso externo es aprobación temporal, calibración y piloto de retención.
+
+## Aprendizaje no supervisado: PCA y K-Means
+
+PCA reduce la dimensión y permite visualizar los clientes en dos componentes. K-Means se utilizó para explorar segmentos sin utilizar `Churn`.
+
+El gráfico del codo comparó K=1 a K=10 por inercia. Cuatro clusters quedaron como elección exploratoria y reproducible. No representan niveles automáticos de riesgo ni predicen abandono individual.
+
+Las gráficas se encuentran en `output/graficos/22_kmeans_metodo_del_codo.png` y `output/graficos/23_kmeans_segmentacion_exploratoria.png`.
