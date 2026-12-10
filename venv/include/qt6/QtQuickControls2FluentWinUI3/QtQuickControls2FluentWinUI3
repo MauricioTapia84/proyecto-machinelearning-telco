@@ -1,0 +1,5 @@
+#ifndef QT_QTQUICKCONTROLS2FLUENTWINUI3_MODULE_H
+#define QT_QTQUICKCONTROLS2FLUENTWINUI3_MODULE_H
+#include <QtQuickControls2FluentWinUI3/QtQuickControls2FluentWinUI3Depends>
+#include <QtQuickControls2FluentWinUI3/qtquickcontrols2fluentwinui3version.h>
+#endif

@@ -1,0 +1,34 @@
+{
+  "name": "bleach-with-css",
+  "version": "6.4.0",
+  "build": "hac0b51c_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "bleach-with-css-6.4.0-hac0b51c_0.conda",
+  "md5": "5f710eab1f3c4e773c75686f5e8e6481",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/bleach-with-css-6.4.0-hac0b51c_0.conda",
+  "sha256": "ede77e412304cd080e23967352a7904932207d0167ecdccd6a9e210530942be6",
+  "depends": [
+    "bleach ==6.4.0 pyhcf101f3_0",
+    "tinycss2"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "Apache-2.0 AND MIT",
+  "package_type": "noarch_generic",
+  "timestamp": 1780675823000,
+  "size": 4406,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/bleach-with-css-6.4.0-hac0b51c_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/bleach-with-css-6.4.0-hac0b51c_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/bleach-with-css-6.4.0-hac0b51c_0",
+    "type": 1
+  }
+}

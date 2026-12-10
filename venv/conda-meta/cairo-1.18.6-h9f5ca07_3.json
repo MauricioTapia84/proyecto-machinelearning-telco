@@ -1,0 +1,463 @@
+{
+  "name": "cairo",
+  "version": "1.18.6",
+  "build": "h9f5ca07_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "cairo-1.18.6-h9f5ca07_3.conda",
+  "md5": "4d4cdca6f182fee110fcf79e04acbfaf",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/cairo-1.18.6-h9f5ca07_3.conda",
+  "sha256": "1a9ea2b390d58834e6e34c5c849ffe4d9a81da0ed478e9040242622b8194ac3a",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "fontconfig >=2.18.4,<3.0a0",
+    "fonts-conda-ecosystem",
+    "icu >=79.1,<80.0a0",
+    "libexpat >=2.11.0,<3.0a0",
+    "libfreetype >=2.15.0",
+    "libfreetype6 >=2.15.0",
+    "libgcc >=15",
+    "libglib >=2.90.2,<3.0a0",
+    "libpng >=1.6.59,<1.7.0a0",
+    "libstdcxx >=15",
+    "libxcb >=1.17.0,<2.0a0",
+    "libzlib >=1.3.2,<2.0a0",
+    "pixman >=0.46.4,<1.0a0",
+    "xorg-libice >=1.1.2,<2.0a0",
+    "xorg-libsm >=1.2.6,<2.0a0",
+    "xorg-libx11 >=1.8.14,<2.0a0",
+    "xorg-libxext >=1.3.7,<2.0a0",
+    "xorg-libxrender >=0.9.13,<0.10.0a0"
+  ],
+  "constrains": [],
+  "license": "LGPL-2.1-only OR MPL-1.1",
+  "timestamp": 1796840699000,
+  "size": 1010354,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/cairo-1.18.6-h9f5ca07_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/cairo-1.18.6-h9f5ca07_3",
+  "files": [
+    "bin/cairo-trace",
+    "include/cairo/cairo-deprecated.h",
+    "include/cairo/cairo-features.h",
+    "include/cairo/cairo-ft.h",
+    "include/cairo/cairo-gobject.h",
+    "include/cairo/cairo-pdf.h",
+    "include/cairo/cairo-ps.h",
+    "include/cairo/cairo-script-interpreter.h",
+    "include/cairo/cairo-script.h",
+    "include/cairo/cairo-svg.h",
+    "include/cairo/cairo-tee.h",
+    "include/cairo/cairo-version.h",
+    "include/cairo/cairo-xcb.h",
+    "include/cairo/cairo-xlib-xrender.h",
+    "include/cairo/cairo-xlib.h",
+    "include/cairo/cairo.h",
+    "lib/cairo/libcairo-fdr.a",
+    "lib/cairo/libcairo-fdr.so",
+    "lib/cairo/libcairo-trace.a",
+    "lib/cairo/libcairo-trace.so",
+    "lib/libcairo-gobject.a",
+    "lib/libcairo-gobject.so",
+    "lib/libcairo-gobject.so.2",
+    "lib/libcairo-gobject.so.2.11806.6",
+    "lib/libcairo-script-interpreter.a",
+    "lib/libcairo-script-interpreter.so",
+    "lib/libcairo-script-interpreter.so.2",
+    "lib/libcairo-script-interpreter.so.2.11806.6",
+    "lib/libcairo.a",
+    "lib/libcairo.so",
+    "lib/libcairo.so.2",
+    "lib/libcairo.so.2.11806.6",
+    "lib/pkgconfig/cairo-fc.pc",
+    "lib/pkgconfig/cairo-ft.pc",
+    "lib/pkgconfig/cairo-gobject.pc",
+    "lib/pkgconfig/cairo-pdf.pc",
+    "lib/pkgconfig/cairo-png.pc",
+    "lib/pkgconfig/cairo-ps.pc",
+    "lib/pkgconfig/cairo-script-interpreter.pc",
+    "lib/pkgconfig/cairo-script.pc",
+    "lib/pkgconfig/cairo-svg.pc",
+    "lib/pkgconfig/cairo-tee.pc",
+    "lib/pkgconfig/cairo-xcb-shm.pc",
+    "lib/pkgconfig/cairo-xcb.pc",
+    "lib/pkgconfig/cairo-xlib-xcb.pc",
+    "lib/pkgconfig/cairo-xlib-xrender.pc",
+    "lib/pkgconfig/cairo-xlib.pc",
+    "lib/pkgconfig/cairo.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/cairo-trace",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "141299b07366f597695384f04d856200379110ac6b65c4157205c12d60e748d4",
+        "size_in_bytes": 4458,
+        "sha256_in_prefix": "323aa19c3b9f38bce0e9bac3cb57a9c217811efda1ab827c3a06a15c5b4909a1"
+      },
+      {
+        "_path": "include/cairo/cairo-deprecated.h",
+        "path_type": "hardlink",
+        "sha256": "873654913917ec9623c0d6f4a940f8ea638c0954cd2c01471df570046bea2bbf",
+        "size_in_bytes": 8698,
+        "sha256_in_prefix": "873654913917ec9623c0d6f4a940f8ea638c0954cd2c01471df570046bea2bbf"
+      },
+      {
+        "_path": "include/cairo/cairo-features.h",
+        "path_type": "hardlink",
+        "sha256": "8a1bd528e0f8e15384a4457ed34f4ef12386a35d8e34f65fafa138015eb9b27d",
+        "size_in_bytes": 799,
+        "sha256_in_prefix": "8a1bd528e0f8e15384a4457ed34f4ef12386a35d8e34f65fafa138015eb9b27d"
+      },
+      {
+        "_path": "include/cairo/cairo-ft.h",
+        "path_type": "hardlink",
+        "sha256": "12052b31eb03c101bbc05681d9a360b6f314ecb435281edddada02b7a209f48a",
+        "size_in_bytes": 3721,
+        "sha256_in_prefix": "12052b31eb03c101bbc05681d9a360b6f314ecb435281edddada02b7a209f48a"
+      },
+      {
+        "_path": "include/cairo/cairo-gobject.h",
+        "path_type": "hardlink",
+        "sha256": "b991fec459ac2ffee2b731a8d740649d89cce3806db837ac7eed5ba7292ac4c9",
+        "size_in_bytes": 6718,
+        "sha256_in_prefix": "b991fec459ac2ffee2b731a8d740649d89cce3806db837ac7eed5ba7292ac4c9"
+      },
+      {
+        "_path": "include/cairo/cairo-pdf.h",
+        "path_type": "hardlink",
+        "sha256": "3c1beeb914e1742428d6991b1c629965d7583ee218e131159df5e203c050c0bc",
+        "size_in_bytes": 6059,
+        "sha256_in_prefix": "3c1beeb914e1742428d6991b1c629965d7583ee218e131159df5e203c050c0bc"
+      },
+      {
+        "_path": "include/cairo/cairo-ps.h",
+        "path_type": "hardlink",
+        "sha256": "2ca71c761c807eb16fb97099ef0f8c6b877c61f49e3f568075eb762837b2f610",
+        "size_in_bytes": 3632,
+        "sha256_in_prefix": "2ca71c761c807eb16fb97099ef0f8c6b877c61f49e3f568075eb762837b2f610"
+      },
+      {
+        "_path": "include/cairo/cairo-script-interpreter.h",
+        "path_type": "hardlink",
+        "sha256": "611668b45019a603304188280cb52a3ba1c8deb8c9802bc400c2da49ce3a5d06",
+        "size_in_bytes": 4059,
+        "sha256_in_prefix": "611668b45019a603304188280cb52a3ba1c8deb8c9802bc400c2da49ce3a5d06"
+      },
+      {
+        "_path": "include/cairo/cairo-script.h",
+        "path_type": "hardlink",
+        "sha256": "03d8abe5e374e9b8b51598f1e1db29cc1f42cc5a52722338acaffe0218d9b6f2",
+        "size_in_bytes": 3072,
+        "sha256_in_prefix": "03d8abe5e374e9b8b51598f1e1db29cc1f42cc5a52722338acaffe0218d9b6f2"
+      },
+      {
+        "_path": "include/cairo/cairo-svg.h",
+        "path_type": "hardlink",
+        "sha256": "0557cca0fd5ccb4712bc344e83d32eb59381d56206ba0622806bb708ea64e5e6",
+        "size_in_bytes": 4547,
+        "sha256_in_prefix": "0557cca0fd5ccb4712bc344e83d32eb59381d56206ba0622806bb708ea64e5e6"
+      },
+      {
+        "_path": "include/cairo/cairo-tee.h",
+        "path_type": "hardlink",
+        "sha256": "137b1dd27971f2bd67dfbcd8e27d403e0fe4760d1296c044b075c8848d91bcfc",
+        "size_in_bytes": 2201,
+        "sha256_in_prefix": "137b1dd27971f2bd67dfbcd8e27d403e0fe4760d1296c044b075c8848d91bcfc"
+      },
+      {
+        "_path": "include/cairo/cairo-version.h",
+        "path_type": "hardlink",
+        "sha256": "d4401074043e74de0e5f5eab572592ae3745b88ed38a1c8753a26425866a2d39",
+        "size_in_bytes": 148,
+        "sha256_in_prefix": "d4401074043e74de0e5f5eab572592ae3745b88ed38a1c8753a26425866a2d39"
+      },
+      {
+        "_path": "include/cairo/cairo-xcb.h",
+        "path_type": "hardlink",
+        "sha256": "1941b977fe51808745a2242430ded7a07818ff2e27b6dc16fdf87f7c411bd37c",
+        "size_in_bytes": 3775,
+        "sha256_in_prefix": "1941b977fe51808745a2242430ded7a07818ff2e27b6dc16fdf87f7c411bd37c"
+      },
+      {
+        "_path": "include/cairo/cairo-xlib-xrender.h",
+        "path_type": "hardlink",
+        "sha256": "db5bf4c3c9db852bac533df54979e6b7cc7527324f348582cb669d940c834f93",
+        "size_in_bytes": 2436,
+        "sha256_in_prefix": "db5bf4c3c9db852bac533df54979e6b7cc7527324f348582cb669d940c834f93"
+      },
+      {
+        "_path": "include/cairo/cairo-xlib.h",
+        "path_type": "hardlink",
+        "sha256": "c2dc8111eb4325a439d91192c66827e1e9c9ada4974d453f242dcd30abad6a05",
+        "size_in_bytes": 3577,
+        "sha256_in_prefix": "c2dc8111eb4325a439d91192c66827e1e9c9ada4974d453f242dcd30abad6a05"
+      },
+      {
+        "_path": "include/cairo/cairo.h",
+        "path_type": "hardlink",
+        "sha256": "222b9974837a2074a6e8919dd41e8a1ea56ff985f06fc3d341aa92658c43b859",
+        "size_in_bytes": 118306,
+        "sha256_in_prefix": "222b9974837a2074a6e8919dd41e8a1ea56ff985f06fc3d341aa92658c43b859"
+      },
+      {
+        "_path": "lib/cairo/libcairo-fdr.a",
+        "path_type": "hardlink",
+        "sha256": "e99c491b7855e080a29dbb0dbbf6bd762a6257949c2f776a3c11aae61ccf410b",
+        "size_in_bytes": 25866,
+        "sha256_in_prefix": "e99c491b7855e080a29dbb0dbbf6bd762a6257949c2f776a3c11aae61ccf410b"
+      },
+      {
+        "_path": "lib/cairo/libcairo-fdr.so",
+        "path_type": "hardlink",
+        "sha256": "f30c8c063c5505435ba075a45c4246e4a74328cf7b2d895292447fea403d24b1",
+        "size_in_bytes": 22536,
+        "sha256_in_prefix": "f30c8c063c5505435ba075a45c4246e4a74328cf7b2d895292447fea403d24b1"
+      },
+      {
+        "_path": "lib/cairo/libcairo-trace.a",
+        "path_type": "hardlink",
+        "sha256": "6d543169056a06992bffd96737f8888962751069204956b408e18e5fcdd56715",
+        "size_in_bytes": 253046,
+        "sha256_in_prefix": "6d543169056a06992bffd96737f8888962751069204956b408e18e5fcdd56715"
+      },
+      {
+        "_path": "lib/cairo/libcairo-trace.so",
+        "path_type": "hardlink",
+        "sha256": "595c80d1bb04c03e3b373de23cc53bf2bd060c280be0d2089a1fc670252f2992",
+        "size_in_bytes": 133472,
+        "sha256_in_prefix": "595c80d1bb04c03e3b373de23cc53bf2bd060c280be0d2089a1fc670252f2992"
+      },
+      {
+        "_path": "lib/libcairo-gobject.a",
+        "path_type": "hardlink",
+        "sha256": "b5290a0d869377e94284461dedbe4709da4a00980ab05d17e8463633dfd01d72",
+        "size_in_bytes": 54336,
+        "sha256_in_prefix": "b5290a0d869377e94284461dedbe4709da4a00980ab05d17e8463633dfd01d72"
+      },
+      {
+        "_path": "lib/libcairo-gobject.so",
+        "path_type": "softlink",
+        "sha256": "16744c8252ac5154900cbd85d8b2ec23c2f77ea6468e0297b91b5f00e3ee86ab",
+        "size_in_bytes": 49056
+      },
+      {
+        "_path": "lib/libcairo-gobject.so.2",
+        "path_type": "softlink",
+        "sha256": "16744c8252ac5154900cbd85d8b2ec23c2f77ea6468e0297b91b5f00e3ee86ab",
+        "size_in_bytes": 49056
+      },
+      {
+        "_path": "lib/libcairo-gobject.so.2.11806.6",
+        "path_type": "hardlink",
+        "sha256": "16744c8252ac5154900cbd85d8b2ec23c2f77ea6468e0297b91b5f00e3ee86ab",
+        "size_in_bytes": 49056,
+        "sha256_in_prefix": "16744c8252ac5154900cbd85d8b2ec23c2f77ea6468e0297b91b5f00e3ee86ab"
+      },
+      {
+        "_path": "lib/libcairo-script-interpreter.a",
+        "path_type": "hardlink",
+        "sha256": "5734c921e69214f600edaf1caeb6c1acc686a776ba3ae1b58765bc3b57557248",
+        "size_in_bytes": 273700,
+        "sha256_in_prefix": "5734c921e69214f600edaf1caeb6c1acc686a776ba3ae1b58765bc3b57557248"
+      },
+      {
+        "_path": "lib/libcairo-script-interpreter.so",
+        "path_type": "softlink",
+        "sha256": "cbb4e758bb99aeeb5a0a252c310ea6ae63eedb4a377c826abf92811cd9cae805",
+        "size_in_bytes": 181568
+      },
+      {
+        "_path": "lib/libcairo-script-interpreter.so.2",
+        "path_type": "softlink",
+        "sha256": "cbb4e758bb99aeeb5a0a252c310ea6ae63eedb4a377c826abf92811cd9cae805",
+        "size_in_bytes": 181568
+      },
+      {
+        "_path": "lib/libcairo-script-interpreter.so.2.11806.6",
+        "path_type": "hardlink",
+        "sha256": "cbb4e758bb99aeeb5a0a252c310ea6ae63eedb4a377c826abf92811cd9cae805",
+        "size_in_bytes": 181568,
+        "sha256_in_prefix": "cbb4e758bb99aeeb5a0a252c310ea6ae63eedb4a377c826abf92811cd9cae805"
+      },
+      {
+        "_path": "lib/libcairo.a",
+        "path_type": "hardlink",
+        "sha256": "ffb9a69b04e633f5e888d29dda1a568ef0d470db422f7fc0df144d10dfb536f1",
+        "size_in_bytes": 2724618,
+        "sha256_in_prefix": "ffb9a69b04e633f5e888d29dda1a568ef0d470db422f7fc0df144d10dfb536f1"
+      },
+      {
+        "_path": "lib/libcairo.so",
+        "path_type": "softlink",
+        "sha256": "c6b5c9845ab42788e3d0012a71bbda932f2f4a16bc0f89d2456a24d1f1c33af6",
+        "size_in_bytes": 1305744
+      },
+      {
+        "_path": "lib/libcairo.so.2",
+        "path_type": "softlink",
+        "sha256": "c6b5c9845ab42788e3d0012a71bbda932f2f4a16bc0f89d2456a24d1f1c33af6",
+        "size_in_bytes": 1305744
+      },
+      {
+        "_path": "lib/libcairo.so.2.11806.6",
+        "path_type": "hardlink",
+        "sha256": "c6b5c9845ab42788e3d0012a71bbda932f2f4a16bc0f89d2456a24d1f1c33af6",
+        "size_in_bytes": 1305744,
+        "sha256_in_prefix": "c6b5c9845ab42788e3d0012a71bbda932f2f4a16bc0f89d2456a24d1f1c33af6"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-fc.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6a3d6182623664a51ac5e4414dbd49590b210881e92398ed0345b1c668528171",
+        "size_in_bytes": 451,
+        "sha256_in_prefix": "8abf8628b10ba6bd16ff238f4889f1e6aae3840db78286f8b34098b1afa2322d"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-ft.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e4a33b392b9c8866d9cac1e96070aa1cb949156b4458103c93b3d55d9f05e1cc",
+        "size_in_bytes": 449,
+        "sha256_in_prefix": "9ea76f6df212b570e2733c64c6eb158dbc975a8b57511b3b7fa435a169c634db"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-gobject.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "af74f68e71b0e84242b7df46ba1062691216387d74fbf803659510c4c3879589",
+        "size_in_bytes": 726,
+        "sha256_in_prefix": "2add728e7056f80f524c8665fe21b8b28b804ed7b12712f9fd0af948ee9fd0b4"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-pdf.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "206ea4a958d8f208d705be200ae428a75539e463684bab32b4a6a672c9ba42e1",
+        "size_in_bytes": 431,
+        "sha256_in_prefix": "a937f67627fdcd6199ffcaf651462bd0ddcdd88a0099e840e3c6ccd2bd0aa9c9"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-png.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b2614df1e27a1e7e5f3f482bed982af85a03506e13900c476738438485d6df6b",
+        "size_in_bytes": 437,
+        "sha256_in_prefix": "08ac5f050abb7b82e4bc6a941a9ba9da50b2787bfb746fd5c7e0308d8a9bf8fd"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-ps.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6b6515b959c06356eedfa16624abff5e40c977d0c36e6755dca3b792230e6166",
+        "size_in_bytes": 437,
+        "sha256_in_prefix": "06557e16314db1fb87d204c2225f574cb28e94649eddbe90aeec3b5429453542"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-script-interpreter.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "0abf648e917adad4f673557588ec96c8c8b910c305cac85658b90b771af5b1a7",
+        "size_in_bytes": 725,
+        "sha256_in_prefix": "ea17881e8a0fc9a53bdf95aa66d6a8b8c38f0dccec19692750c0139b1554264a"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-script.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "397c3a4fc62508c54259857810dad679881768ad9f817a6be689cd9370ae9ffa",
+        "size_in_bytes": 437,
+        "sha256_in_prefix": "5f64bdb07a97563fff890a40745d5de40b7b2c831e8dae50151d5845cd467759"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-svg.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "866684ec4ee52cf98256749fdb1fbbb7886a08892f18c533b6a5b99b6afccd0b",
+        "size_in_bytes": 443,
+        "sha256_in_prefix": "079daeb9b7d219fdf7083173e4c521bec48f0b9fba111080b4fbf0229afe69eb"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-tee.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b01ebe36407c3d294396df9b1147b263c50ecd5f76f85fd71abf75e8b44a792e",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "fabebc77d6114348e94124506c960947a714e6bb4dd7da400748f8fe3a5a56b9"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-xcb-shm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3a575362e7325923b8d561ff6ddf7702659d5e4ef361a1bd4b228cb3e4637bfd",
+        "size_in_bytes": 436,
+        "sha256_in_prefix": "0130f168d746453998ae00ee2eceebea2d815d8d1a385ba8d51d8ea0ccdae853"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-xcb.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c3e7a660ab064ad0b7ea64d1dfbb4614123a7f18283341f6d33d1f314e894221",
+        "size_in_bytes": 458,
+        "sha256_in_prefix": "e4351a45d9cd80e3526c847b3576b5d9629139f47d56677b5e935938b1b3b49f"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-xlib-xcb.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e7236cb6d845871cd6e31df332a533e47c338ffc37bfba32adc57a10a7289269",
+        "size_in_bytes": 438,
+        "sha256_in_prefix": "4441a98d378ef65900a3ae369a6296739ac296bec2d65c76c87ed2108061c173"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-xlib-xrender.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "76687ec1326695e71768d88af49433909e0af0079907a8b32edf1c43eebe49ff",
+        "size_in_bytes": 460,
+        "sha256_in_prefix": "26a56ad978a73e301f0eba87cbbdde1bb4d5f7dbfbd1aae908e1646e0b16f2ed"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo-xlib.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "655fe29f87a2171505aa82cb288b326f33e0ea67985cfdaa986592308dc71876",
+        "size_in_bytes": 438,
+        "sha256_in_prefix": "4984c5c339b9eead00470e7a82503466887d2b913a447dbf7b75d30e9e0bdd6d"
+      },
+      {
+        "_path": "lib/pkgconfig/cairo.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/cairo_1796840569153/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d1fdae65c0e2f0676c66e53a9ffcce5010b32689e8afeb64ff9d8a6d1961dff4",
+        "size_in_bytes": 656,
+        "sha256_in_prefix": "18dbba377bf3dc6d25a163da049800e7ba4099bec1c474795fac18d5e0590b39"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/cairo-1.18.6-h9f5ca07_3",
+    "type": 1
+  }
+}

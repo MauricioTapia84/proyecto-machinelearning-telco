@@ -1,0 +1,384 @@
+{
+  "name": "libxkbcommon",
+  "version": "1.13.3",
+  "build": "h59c2f34_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libxkbcommon-1.13.3-h59c2f34_0.conda",
+  "md5": "afbfb2ec8d84e56ca34bfc6ef1336562",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libxkbcommon-1.13.3-h59c2f34_0.conda",
+  "sha256": "100f06f59923c2a532787c0bb1b4d5b732eb17673a75f64dd38e35e806636048",
+  "depends": [
+    "xkeyboard-config",
+    "libgcc >=15",
+    "libstdcxx >=15",
+    "__glibc >=2.17,<3.0.a0",
+    "libxml2",
+    "libxml2-16 >=2.15.4",
+    "libxcb >=1.17.0,<2.0a0",
+    "xorg-libxau >=1.0.12,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT AND MIT-open-group AND HPND AND HPND-sell-variant AND ISC",
+  "timestamp": 1796719581000,
+  "size": 949987,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libxkbcommon-1.13.3-h59c2f34_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libxkbcommon-1.13.3-h59c2f34_0",
+  "files": [
+    "bin/xkbcli",
+    "include/xkbcommon/xkbcommon-compat.h",
+    "include/xkbcommon/xkbcommon-compose.h",
+    "include/xkbcommon/xkbcommon-keysyms.h",
+    "include/xkbcommon/xkbcommon-names.h",
+    "include/xkbcommon/xkbcommon-x11.h",
+    "include/xkbcommon/xkbcommon.h",
+    "include/xkbcommon/xkbregistry.h",
+    "lib/libxkbcommon-x11.so",
+    "lib/libxkbcommon-x11.so.0",
+    "lib/libxkbcommon-x11.so.0.13.3",
+    "lib/libxkbcommon.so",
+    "lib/libxkbcommon.so.0",
+    "lib/libxkbcommon.so.0.13.3",
+    "lib/libxkbregistry.so",
+    "lib/libxkbregistry.so.0",
+    "lib/libxkbregistry.so.0.13.3",
+    "lib/pkgconfig/xkbcommon-x11.pc",
+    "lib/pkgconfig/xkbcommon.pc",
+    "lib/pkgconfig/xkbregistry.pc",
+    "libexec/xkbcommon/xkbcli-compile-compose",
+    "libexec/xkbcommon/xkbcli-compile-keymap",
+    "libexec/xkbcommon/xkbcli-dump-keymap",
+    "libexec/xkbcommon/xkbcli-dump-keymap-x11",
+    "libexec/xkbcommon/xkbcli-how-to-type",
+    "libexec/xkbcommon/xkbcli-info",
+    "libexec/xkbcommon/xkbcli-interactive",
+    "libexec/xkbcommon/xkbcli-interactive-evdev",
+    "libexec/xkbcommon/xkbcli-interactive-x11",
+    "libexec/xkbcommon/xkbcli-list",
+    "share/bash-completion/completions/xkbcli",
+    "share/man/man1/xkbcli-compile-compose.1",
+    "share/man/man1/xkbcli-compile-keymap.1",
+    "share/man/man1/xkbcli-dump-keymap-x11.1",
+    "share/man/man1/xkbcli-how-to-type.1",
+    "share/man/man1/xkbcli-info.1",
+    "share/man/man1/xkbcli-interactive-evdev.1",
+    "share/man/man1/xkbcli-interactive-x11.1",
+    "share/man/man1/xkbcli-list.1",
+    "share/man/man1/xkbcli.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/xkbcli",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "f3d9a3fda5e45308b88491bbfb6270493296e3c0f1f6d98066f173580f6a4361",
+        "size_in_bytes": 73336,
+        "sha256_in_prefix": "1e5a9b4e18ef2ef19bc98f506b18659d08c6fa1a44cbf3c3780bda662972bf80"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon-compat.h",
+        "path_type": "hardlink",
+        "sha256": "fb0384a704897c0dcfcc49f021ad38fadbbedc3307d5390f4f0d1019e3d1a4d9",
+        "size_in_bytes": 3217,
+        "sha256_in_prefix": "fb0384a704897c0dcfcc49f021ad38fadbbedc3307d5390f4f0d1019e3d1a4d9"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon-compose.h",
+        "path_type": "hardlink",
+        "sha256": "6e2d985b3653c3674df87731931b98a68e4dcb72d5ff90e457708e8e16ce818d",
+        "size_in_bytes": 19358,
+        "sha256_in_prefix": "6e2d985b3653c3674df87731931b98a68e4dcb72d5ff90e457708e8e16ce818d"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon-keysyms.h",
+        "path_type": "hardlink",
+        "sha256": "13023369f65a17411606084e3e09557b4886aeb15f89affba4aaa86490a463f3",
+        "size_in_bytes": 264502,
+        "sha256_in_prefix": "13023369f65a17411606084e3e09557b4886aeb15f89affba4aaa86490a463f3"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon-names.h",
+        "path_type": "hardlink",
+        "sha256": "a5b0ed01c8b1816da8b5ed29cf776eb2ad1f707cf03ff74e62e36a5ca9009f61",
+        "size_in_bytes": 3906,
+        "sha256_in_prefix": "a5b0ed01c8b1816da8b5ed29cf776eb2ad1f707cf03ff74e62e36a5ca9009f61"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon-x11.h",
+        "path_type": "hardlink",
+        "sha256": "26af40520c8261b84467019300a820a82b899e85a16f3392651fcd7a24de09ac",
+        "size_in_bytes": 8270,
+        "sha256_in_prefix": "26af40520c8261b84467019300a820a82b899e85a16f3392651fcd7a24de09ac"
+      },
+      {
+        "_path": "include/xkbcommon/xkbcommon.h",
+        "path_type": "hardlink",
+        "sha256": "17e58db5edc299d13b4365adce6c6d805e16642977ffaacf98d9be0c4c7071ff",
+        "size_in_bytes": 88598,
+        "sha256_in_prefix": "17e58db5edc299d13b4365adce6c6d805e16642977ffaacf98d9be0c4c7071ff"
+      },
+      {
+        "_path": "include/xkbcommon/xkbregistry.h",
+        "path_type": "hardlink",
+        "sha256": "4705340282e29406aa20fa4008cabc65bec672af9fbaf370666b3238de991717",
+        "size_in_bytes": 26032,
+        "sha256_in_prefix": "4705340282e29406aa20fa4008cabc65bec672af9fbaf370666b3238de991717"
+      },
+      {
+        "_path": "lib/libxkbcommon-x11.so",
+        "path_type": "softlink",
+        "sha256": "b8a28dfac71c76bac486e9463332188885499d267aa39996d771f1e03135b7d1",
+        "size_in_bytes": 21
+      },
+      {
+        "_path": "lib/libxkbcommon-x11.so.0",
+        "path_type": "softlink",
+        "sha256": "b8a28dfac71c76bac486e9463332188885499d267aa39996d771f1e03135b7d1",
+        "size_in_bytes": 26
+      },
+      {
+        "_path": "lib/libxkbcommon-x11.so.0.13.3",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "b8a28dfac71c76bac486e9463332188885499d267aa39996d771f1e03135b7d1",
+        "size_in_bytes": 187152,
+        "sha256_in_prefix": "42c891ab41f371e6d3ab46cd664371f912db055025d5b8cd04f76bbf631db68c"
+      },
+      {
+        "_path": "lib/libxkbcommon.so",
+        "path_type": "softlink",
+        "sha256": "c4f49c7c4d6c669c7cc69a91d403fee25174f65a67e5766452d32ffe75a10ed8",
+        "size_in_bytes": 17
+      },
+      {
+        "_path": "lib/libxkbcommon.so.0",
+        "path_type": "softlink",
+        "sha256": "c4f49c7c4d6c669c7cc69a91d403fee25174f65a67e5766452d32ffe75a10ed8",
+        "size_in_bytes": 22
+      },
+      {
+        "_path": "lib/libxkbcommon.so.0.13.3",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "c4f49c7c4d6c669c7cc69a91d403fee25174f65a67e5766452d32ffe75a10ed8",
+        "size_in_bytes": 1306368,
+        "sha256_in_prefix": "b13461c033f49879b53da60da35d6e2598b7d1d3873c51d1f82bfd3e3324fbf3"
+      },
+      {
+        "_path": "lib/libxkbregistry.so",
+        "path_type": "softlink",
+        "sha256": "11c2f3e8cfd97024b1efa29c6ff4141c7b6e2fef9f3b721cb1bc7333df698354",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/libxkbregistry.so.0",
+        "path_type": "softlink",
+        "sha256": "11c2f3e8cfd97024b1efa29c6ff4141c7b6e2fef9f3b721cb1bc7333df698354",
+        "size_in_bytes": 24
+      },
+      {
+        "_path": "lib/libxkbregistry.so.0.13.3",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "11c2f3e8cfd97024b1efa29c6ff4141c7b6e2fef9f3b721cb1bc7333df698354",
+        "size_in_bytes": 163664,
+        "sha256_in_prefix": "9df25729437ff047b1ab613a68fcd6ad07fce04c8e3a8643dfe826f7cd215b2e"
+      },
+      {
+        "_path": "lib/pkgconfig/xkbcommon-x11.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9e19750bf06b84f14edaff9e6f7e99481ecf2823ab08675b463d6761e1fd229c",
+        "size_in_bytes": 540,
+        "sha256_in_prefix": "8b08f96bb997a5db8ff3a9df9e937c3200f1bab7707597f7fb0e8e1178491a7b"
+      },
+      {
+        "_path": "lib/pkgconfig/xkbcommon.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "50b309223b4a0ef68608a736a88af2fe669fc94f0475ed58278a4adeefe3f513",
+        "size_in_bytes": 1647,
+        "sha256_in_prefix": "a623f383973d8e3420cb7f1d232bd56488a7a01bedd2d5a8135fff913684a03e"
+      },
+      {
+        "_path": "lib/pkgconfig/xkbregistry.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a75ab7d6e4580e0b48bdaea8cb182debe72d2177bc1167378f6f3d64cb9111cf",
+        "size_in_bytes": 518,
+        "sha256_in_prefix": "4f98bb121d3fa870a9482d7e388f7d92b478105eeee2d3c1f2555c11cabb5e00"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-compile-compose",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "db0b58986719ed1a51ef6c5eb0f4d2905fec1a368ff89ba1afabc39be817683e",
+        "size_in_bytes": 99088,
+        "sha256_in_prefix": "eb4f8c9b6774ab031f5b1da61b003d617f68193d9029da0df70e427c1b83053d"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-compile-keymap",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "89b93b5986cfe1717d74e77df0de51d56a944d636056926effa08c10b59062d3",
+        "size_in_bytes": 106424,
+        "sha256_in_prefix": "c645d1134e9db2801a0683fcab5f75402facf638abc1ac62718b7e9c26b9b22a"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-dump-keymap",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "52baf4067da1c3e969e626302e610d755cf0da4f6d6c19ce82288b15423c0e46",
+        "size_in_bytes": 73000,
+        "sha256_in_prefix": "59a6192c1c2eee9a5d177deffc34996605dce0a3dade4c712cef9acda5a49811"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-dump-keymap-x11",
+        "path_type": "hardlink",
+        "sha256": "5fbffff6c228bfbdd15a35af6f365a83f24d7cca718ead40b9773194cac1ef9a",
+        "size_in_bytes": 83464,
+        "sha256_in_prefix": "5fbffff6c228bfbdd15a35af6f365a83f24d7cca718ead40b9773194cac1ef9a"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-how-to-type",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "ddb6fc91ecb4d3abd2c0c1fc4ea462d43ffd09addace9368e78745d7deb6fd98",
+        "size_in_bytes": 122072,
+        "sha256_in_prefix": "01015ee6b995b8338122a01d2a8341065e1d626bb21e05b0e7ca641e9283fc2c"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-info",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "a46a386648abc8403f02b4e0aca06cf96ccb15b3a716439c2aedd37887525aaf",
+        "size_in_bytes": 77992,
+        "sha256_in_prefix": "d4c933fd77c07ecc348856e725fa9fd830db40374e3dbd4f44e86d22bcf30baa"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-interactive",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "60287f25813bce7c9ce9dcf2539c8a838ebcfe89c23314d25efcf28ac79c983a",
+        "size_in_bytes": 73008,
+        "sha256_in_prefix": "7c8b75de6d81b3d86e98d6fb484d442ba83dbcb653996fa2b55222d81aebf363"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-interactive-evdev",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "19f24ca4c4a403e6f63e593ea20bbd1e283cb4a019cec75c02533e93d4521ff3",
+        "size_in_bytes": 127016,
+        "sha256_in_prefix": "83f0155ad8610455026886d2b6d8c9c915ae9c305a800c5749abf3ab589bc2ee"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-interactive-x11",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libxkbcommon_h59c2f34_1796719581/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "b7605b0e8b88cd29bc67b4a8ca680755832e1cad92e70c358dd58a40dca55e3d",
+        "size_in_bytes": 126192,
+        "sha256_in_prefix": "e601a43a0f0ccedc9dc4febde3e78209b07cba7edabd1917cd2f232147c28bbb"
+      },
+      {
+        "_path": "libexec/xkbcommon/xkbcli-list",
+        "path_type": "hardlink",
+        "sha256": "fc16d0144b12d3bc620a2d07fec9eb35ac7a562b4a6a9abcf5f18ca052e26999",
+        "size_in_bytes": 35040,
+        "sha256_in_prefix": "fc16d0144b12d3bc620a2d07fec9eb35ac7a562b4a6a9abcf5f18ca052e26999"
+      },
+      {
+        "_path": "share/bash-completion/completions/xkbcli",
+        "path_type": "hardlink",
+        "sha256": "49dbe5c748aac6340a612a80c5b5e4ce7f660bbab55add64af8d94c5511c53d5",
+        "size_in_bytes": 3942,
+        "sha256_in_prefix": "49dbe5c748aac6340a612a80c5b5e4ce7f660bbab55add64af8d94c5511c53d5"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-compile-compose.1",
+        "path_type": "hardlink",
+        "sha256": "7a78040f544c3d02e7a068f38bad8143c74f92d0373ace17e1b67bbc072d6f2d",
+        "size_in_bytes": 925,
+        "sha256_in_prefix": "7a78040f544c3d02e7a068f38bad8143c74f92d0373ace17e1b67bbc072d6f2d"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-compile-keymap.1",
+        "path_type": "hardlink",
+        "sha256": "4da49c8a811e0e01b8b03414f3a4201baa4dc16adbc51814634a79238e11ae57",
+        "size_in_bytes": 2638,
+        "sha256_in_prefix": "4da49c8a811e0e01b8b03414f3a4201baa4dc16adbc51814634a79238e11ae57"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-dump-keymap-x11.1",
+        "path_type": "hardlink",
+        "sha256": "ae86fa4c326b416ef0111f91fa06e91bcea250cb37fb762b3b7716d651aaa71e",
+        "size_in_bytes": 899,
+        "sha256_in_prefix": "ae86fa4c326b416ef0111f91fa06e91bcea250cb37fb762b3b7716d651aaa71e"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-how-to-type.1",
+        "path_type": "hardlink",
+        "sha256": "a4d98ea77b642c839439d6e663e05efd78bc6bea56c66dc318ff92512e492d9c",
+        "size_in_bytes": 2797,
+        "sha256_in_prefix": "a4d98ea77b642c839439d6e663e05efd78bc6bea56c66dc318ff92512e492d9c"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-info.1",
+        "path_type": "hardlink",
+        "sha256": "c1ce67f580e5f7dca2a97c0dc897f8f0d379a41bc70912cac02c80dc98f0d84b",
+        "size_in_bytes": 376,
+        "sha256_in_prefix": "c1ce67f580e5f7dca2a97c0dc897f8f0d379a41bc70912cac02c80dc98f0d84b"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-interactive-evdev.1",
+        "path_type": "hardlink",
+        "sha256": "4bf06cb0cb3c1441aa1b5deef4165e11fe14696e26de482b04c6ac2cde771c57",
+        "size_in_bytes": 2686,
+        "sha256_in_prefix": "4bf06cb0cb3c1441aa1b5deef4165e11fe14696e26de482b04c6ac2cde771c57"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-interactive-x11.1",
+        "path_type": "hardlink",
+        "sha256": "d84ed9e26755104360373aa0f4dbaf56a82ff504de6dec70053f685bd4cc3ba0",
+        "size_in_bytes": 1294,
+        "sha256_in_prefix": "d84ed9e26755104360373aa0f4dbaf56a82ff504de6dec70053f685bd4cc3ba0"
+      },
+      {
+        "_path": "share/man/man1/xkbcli-list.1",
+        "path_type": "hardlink",
+        "sha256": "2795a439212833720661724d8aeb6a733e825a9240a998426c680af568e5a376",
+        "size_in_bytes": 850,
+        "sha256_in_prefix": "2795a439212833720661724d8aeb6a733e825a9240a998426c680af568e5a376"
+      },
+      {
+        "_path": "share/man/man1/xkbcli.1",
+        "path_type": "hardlink",
+        "sha256": "c4d31dee898d581b255b7215caa92dca3f41f4eeefc58d1669d6b84981a9ce2c",
+        "size_in_bytes": 1994,
+        "sha256_in_prefix": "c4d31dee898d581b255b7215caa92dca3f41f4eeefc58d1669d6b84981a9ce2c"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libxkbcommon-1.13.3-h59c2f34_0",
+    "type": 1
+  }
+}

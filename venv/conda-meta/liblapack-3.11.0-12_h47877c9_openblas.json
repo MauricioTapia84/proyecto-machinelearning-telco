@@ -1,0 +1,51 @@
+{
+  "name": "liblapack",
+  "version": "3.11.0",
+  "build": "12_h47877c9_openblas",
+  "build_number": 12,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "liblapack-3.11.0-12_h47877c9_openblas.conda",
+  "md5": "fdb860223496082e2b4922f00fd9233f",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/liblapack-3.11.0-12_h47877c9_openblas.conda",
+  "sha256": "f048e68a22fbdd927b8a7e007c3da19c6f1d2c08a9e4f6065af68f463c369f19",
+  "depends": [
+    "libblas 3.11.0 12_h4a7cf45_openblas"
+  ],
+  "constrains": [
+    "blas 2.312 openblas",
+    "libcblas 3.11.0 12*_openblas",
+    "liblapacke 3.11.0 12*_openblas"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793822081000,
+  "size": 18085,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/liblapack-3.11.0-12_h47877c9_openblas.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/liblapack-3.11.0-12_h47877c9_openblas",
+  "files": [
+    "lib/liblapack.so",
+    "lib/liblapack.so.3"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/liblapack.so",
+        "path_type": "softlink",
+        "sha256": "f1424288e9ac125331102c0150b66fbd244560987779552e0e97d5cfd9de572b",
+        "size_in_bytes": 41542616
+      },
+      {
+        "_path": "lib/liblapack.so.3",
+        "path_type": "softlink",
+        "sha256": "f1424288e9ac125331102c0150b66fbd244560987779552e0e97d5cfd9de572b",
+        "size_in_bytes": 41542616
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/liblapack-3.11.0-12_h47877c9_openblas",
+    "type": 1
+  }
+}

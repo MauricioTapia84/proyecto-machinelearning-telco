@@ -1,0 +1,1762 @@
+{
+  "name": "imbalanced-learn",
+  "version": "0.14.2",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "imbalanced-learn-0.14.2-pyhd8ed1ab_0.conda",
+  "md5": "57472cd909ba83eb992e4450d5017e1b",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/imbalanced-learn-0.14.2-pyhd8ed1ab_0.conda",
+  "sha256": "84240c8b22d0889b35438156e56dd0d258a8768f572d5a64f39dc405f9aa0696",
+  "depends": [
+    "joblib >=1.2.0,<2",
+    "numpy >=1.25.2,<3",
+    "python >=3.10",
+    "scikit-learn >=1.4.2,<2",
+    "scipy >=1.11.4,<2",
+    "sklearn-compat >=0.1.6,<0.2",
+    "threadpoolctl >=2.0.0,<4"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1780869272000,
+  "size": 144025,
+  "requested_spec": "imbalanced-learn=0.14.2",
+  "package_tarball_full_path": "/opt/conda/pkgs/imbalanced-learn-0.14.2-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/imbalanced-learn-0.14.2-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/METADATA",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/RECORD",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/WHEEL",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/licenses/AUTHORS.rst",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/imbalanced_learn-0.14.2.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/imblearn/VERSION.txt",
+    "lib/python3.11/site-packages/imblearn/__init__.py",
+    "lib/python3.11/site-packages/imblearn/_version.py",
+    "lib/python3.11/site-packages/imblearn/base.py",
+    "lib/python3.11/site-packages/imblearn/combine/__init__.py",
+    "lib/python3.11/site-packages/imblearn/combine/_smote_enn.py",
+    "lib/python3.11/site-packages/imblearn/combine/_smote_tomek.py",
+    "lib/python3.11/site-packages/imblearn/combine/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/combine/tests/test_smote_enn.py",
+    "lib/python3.11/site-packages/imblearn/combine/tests/test_smote_tomek.py",
+    "lib/python3.11/site-packages/imblearn/datasets/__init__.py",
+    "lib/python3.11/site-packages/imblearn/datasets/_imbalance.py",
+    "lib/python3.11/site-packages/imblearn/datasets/_zenodo.py",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/test_imbalance.py",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/test_zenodo.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/__init__.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/_bagging.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/_common.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/_easy_ensemble.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/_forest.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/_weight_boosting.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/test_bagging.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/test_easy_ensemble.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/test_forest.py",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/test_weight_boosting.py",
+    "lib/python3.11/site-packages/imblearn/exceptions.py",
+    "lib/python3.11/site-packages/imblearn/keras/__init__.py",
+    "lib/python3.11/site-packages/imblearn/keras/_generator.py",
+    "lib/python3.11/site-packages/imblearn/keras/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/keras/tests/test_generator.py",
+    "lib/python3.11/site-packages/imblearn/metrics/__init__.py",
+    "lib/python3.11/site-packages/imblearn/metrics/_classification.py",
+    "lib/python3.11/site-packages/imblearn/metrics/pairwise.py",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/test_classification.py",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/test_pairwise.py",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/test_score_objects.py",
+    "lib/python3.11/site-packages/imblearn/model_selection/__init__.py",
+    "lib/python3.11/site-packages/imblearn/model_selection/_split.py",
+    "lib/python3.11/site-packages/imblearn/model_selection/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/model_selection/tests/test_split.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/__init__.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_adasyn.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_random_over_sampler.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__init__.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/base.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/cluster.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/filter.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_borderline_smote.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_kmeans_smote.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_smote.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_smote_nc.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_smoten.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/test_svm_smote.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/base.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/test_adasyn.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/test_common.py",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/test_random_over_sampler.py",
+    "lib/python3.11/site-packages/imblearn/pipeline.py",
+    "lib/python3.11/site-packages/imblearn/tensorflow/__init__.py",
+    "lib/python3.11/site-packages/imblearn/tensorflow/_generator.py",
+    "lib/python3.11/site-packages/imblearn/tensorflow/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/tensorflow/tests/test_generator.py",
+    "lib/python3.11/site-packages/imblearn/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_base.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_common.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_docstring_parameters.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_exceptions.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_pipeline.py",
+    "lib/python3.11/site-packages/imblearn/tests/test_public_functions.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/__init__.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/__init__.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/_cluster_centroids.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/test_cluster_centroids.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__init__.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_condensed_nearest_neighbour.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_edited_nearest_neighbours.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_instance_hardness_threshold.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_nearmiss.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_neighbourhood_cleaning_rule.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_one_sided_selection.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_random_under_sampler.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/_tomek_links.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_allknn.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_condensed_nearest_neighbour.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_edited_nearest_neighbours.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_instance_hardness_threshold.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_nearmiss.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_neighbourhood_cleaning_rule.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_one_sided_selection.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_random_under_sampler.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_repeated_edited_nearest_neighbours.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/test_tomek_links.py",
+    "lib/python3.11/site-packages/imblearn/under_sampling/base.py",
+    "lib/python3.11/site-packages/imblearn/utils/__init__.py",
+    "lib/python3.11/site-packages/imblearn/utils/_docstring.py",
+    "lib/python3.11/site-packages/imblearn/utils/_show_versions.py",
+    "lib/python3.11/site-packages/imblearn/utils/_tags.py",
+    "lib/python3.11/site-packages/imblearn/utils/_test_common/__init__.py",
+    "lib/python3.11/site-packages/imblearn/utils/_test_common/instance_generator.py",
+    "lib/python3.11/site-packages/imblearn/utils/_validation.py",
+    "lib/python3.11/site-packages/imblearn/utils/deprecation.py",
+    "lib/python3.11/site-packages/imblearn/utils/estimator_checks.py",
+    "lib/python3.11/site-packages/imblearn/utils/testing.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__init__.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_deprecation.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_docstring.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_estimator_checks.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_min_dependencies.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_show_versions.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_testing.py",
+    "lib/python3.11/site-packages/imblearn/utils/tests/test_validation.py",
+    "lib/python3.11/site-packages/imblearn/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/__pycache__/_version.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/__pycache__/_smote_enn.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/__pycache__/_smote_tomek.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/test_smote_enn.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/test_smote_tomek.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/__pycache__/_imbalance.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/__pycache__/_zenodo.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/test_imbalance.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/test_zenodo.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_bagging.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_common.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_easy_ensemble.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_forest.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_weight_boosting.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_bagging.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_easy_ensemble.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_forest.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_weight_boosting.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/__pycache__/exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/keras/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/keras/__pycache__/_generator.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/keras/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/keras/tests/__pycache__/test_generator.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/__pycache__/_classification.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/__pycache__/pairwise.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_classification.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_pairwise.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_score_objects.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/model_selection/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/model_selection/__pycache__/_split.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/model_selection/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/model_selection/tests/__pycache__/test_split.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/_adasyn.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/_random_over_sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/cluster.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/filter.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_borderline_smote.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_kmeans_smote.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smote.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smote_nc.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smoten.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_svm_smote.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_adasyn.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_common.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_random_over_sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/__pycache__/pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tensorflow/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tensorflow/__pycache__/_generator.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tensorflow/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tensorflow/tests/__pycache__/test_generator.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_base.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_common.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_docstring_parameters.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_public_functions.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/__pycache__/_cluster_centroids.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/__pycache__/test_cluster_centroids.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_condensed_nearest_neighbour.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_edited_nearest_neighbours.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_instance_hardness_threshold.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_nearmiss.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_neighbourhood_cleaning_rule.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_one_sided_selection.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_random_under_sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_tomek_links.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_allknn.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_condensed_nearest_neighbour.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_edited_nearest_neighbours.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_instance_hardness_threshold.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_nearmiss.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_neighbourhood_cleaning_rule.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_one_sided_selection.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_random_under_sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_repeated_edited_nearest_neighbours.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_tomek_links.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/under_sampling/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/_docstring.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/_show_versions.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/_tags.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/_test_common/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/_test_common/__pycache__/instance_generator.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/_validation.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/deprecation.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/estimator_checks.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/__pycache__/testing.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_deprecation.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_docstring.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_estimator_checks.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_min_dependencies.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_show_versions.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_testing.cpython-311.pyc",
+    "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_validation.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "40966e0a0d04f063d897c19e847f1d4a6f3fad95ffdc13626e27be848619fa9e",
+        "size_in_bytes": 8898,
+        "sha256_in_prefix": "40966e0a0d04f063d897c19e847f1d4a6f3fad95ffdc13626e27be848619fa9e"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "9ea5ac990bba4ecf4dbefa584e3093f7016dba1cd6522c92be40c20c4066c399",
+        "size_in_bytes": 21238,
+        "sha256_in_prefix": "9ea5ac990bba4ecf4dbefa584e3093f7016dba1cd6522c92be40c20c4066c399"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7c78c248b989e89e6b74ce879303420c5cc3c44564692889fbf23a55d09001d8",
+        "size_in_bytes": 112,
+        "sha256_in_prefix": "7c78c248b989e89e6b74ce879303420c5cc3c44564692889fbf23a55d09001d8"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/licenses/AUTHORS.rst",
+        "path_type": "hardlink",
+        "sha256": "a5d0aebca6a718a3e3027eb7581c2774d1bf94503f58e73b296b696117036951",
+        "size_in_bytes": 563,
+        "sha256_in_prefix": "a5d0aebca6a718a3e3027eb7581c2774d1bf94503f58e73b296b696117036951"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "fbcab88e3daf0f2f9248f5a774e97915b7a1a36da76a78c6a5baaa07095ef644",
+        "size_in_bytes": 1125,
+        "sha256_in_prefix": "fbcab88e3daf0f2f9248f5a774e97915b7a1a36da76a78c6a5baaa07095ef644"
+      },
+      {
+        "_path": "site-packages/imbalanced_learn-0.14.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "82859210c64b8858e797c3be47c6560fe16660096606f8d5dcaac12f73048e7b",
+        "size_in_bytes": 9,
+        "sha256_in_prefix": "82859210c64b8858e797c3be47c6560fe16660096606f8d5dcaac12f73048e7b"
+      },
+      {
+        "_path": "site-packages/imblearn/VERSION.txt",
+        "path_type": "hardlink",
+        "sha256": "232cca15f9cab0453d820d20649067576ec18d279ce3b1dc6d2931d1eb638721",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "232cca15f9cab0453d820d20649067576ec18d279ce3b1dc6d2931d1eb638721"
+      },
+      {
+        "_path": "site-packages/imblearn/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "846fef140426ffe6014994c1b124c53ab174fa228df5d7a232464b2a5d7d49fc",
+        "size_in_bytes": 4100,
+        "sha256_in_prefix": "846fef140426ffe6014994c1b124c53ab174fa228df5d7a232464b2a5d7d49fc"
+      },
+      {
+        "_path": "site-packages/imblearn/_version.py",
+        "path_type": "hardlink",
+        "sha256": "8b4cebac9038dd0ca1a931d25d081112ce5257b8ce1559f75d24fa7b0f472749",
+        "size_in_bytes": 719,
+        "sha256_in_prefix": "8b4cebac9038dd0ca1a931d25d081112ce5257b8ce1559f75d24fa7b0f472749"
+      },
+      {
+        "_path": "site-packages/imblearn/base.py",
+        "path_type": "hardlink",
+        "sha256": "91a71ecfa136271b309474370927b91b38b14a0f588cab832e91a58864b21187",
+        "size_in_bytes": 13589,
+        "sha256_in_prefix": "91a71ecfa136271b309474370927b91b38b14a0f588cab832e91a58864b21187"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d08339b74c5a3d6fe26b5fe69a3c2e07decd10e04589c07210ca4e9e1b76c196",
+        "size_in_bytes": 241,
+        "sha256_in_prefix": "d08339b74c5a3d6fe26b5fe69a3c2e07decd10e04589c07210ca4e9e1b76c196"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/_smote_enn.py",
+        "path_type": "hardlink",
+        "sha256": "27f6757234bb7059c36dd14e746c83c51c97af6c3a4f97d40a9ff1e643ece174",
+        "size_in_bytes": 5096,
+        "sha256_in_prefix": "27f6757234bb7059c36dd14e746c83c51c97af6c3a4f97d40a9ff1e643ece174"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/_smote_tomek.py",
+        "path_type": "hardlink",
+        "sha256": "742240ec6676bf45d6e0c34dedd9cdbc0045407c2f3cfcfaddab1a0a7ce2ff47",
+        "size_in_bytes": 4954,
+        "sha256_in_prefix": "742240ec6676bf45d6e0c34dedd9cdbc0045407c2f3cfcfaddab1a0a7ce2ff47"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/tests/test_smote_enn.py",
+        "path_type": "hardlink",
+        "sha256": "d51f1d14070bb91781eedadf38d1b6c6bab99b86b0bd42ca81786b2d65575cf7",
+        "size_in_bytes": 4729,
+        "sha256_in_prefix": "d51f1d14070bb91781eedadf38d1b6c6bab99b86b0bd42ca81786b2d65575cf7"
+      },
+      {
+        "_path": "site-packages/imblearn/combine/tests/test_smote_tomek.py",
+        "path_type": "hardlink",
+        "sha256": "969fabbe27a923052b35fcd971bf84ad5fc7b56628bb60c00bf0257347e6806d",
+        "size_in_bytes": 5505,
+        "sha256_in_prefix": "969fabbe27a923052b35fcd971bf84ad5fc7b56628bb60c00bf0257347e6806d"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1648498df841bc64c2ca16348384bf5f456ef96ea602fb2a4ec7ac6cf514437d",
+        "size_in_bytes": 241,
+        "sha256_in_prefix": "1648498df841bc64c2ca16348384bf5f456ef96ea602fb2a4ec7ac6cf514437d"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/_imbalance.py",
+        "path_type": "hardlink",
+        "sha256": "cbb72bf4484f88cacd3b7d1199b0fe2c8c4f25f1f10676ad2b74e93bd66126e8",
+        "size_in_bytes": 4148,
+        "sha256_in_prefix": "cbb72bf4484f88cacd3b7d1199b0fe2c8c4f25f1f10676ad2b74e93bd66126e8"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/_zenodo.py",
+        "path_type": "hardlink",
+        "sha256": "799897d8cd24dea3df4b67304c0a2f6dc6a190a17db52f8877fbb78b88308cf2",
+        "size_in_bytes": 13176,
+        "sha256_in_prefix": "799897d8cd24dea3df4b67304c0a2f6dc6a190a17db52f8877fbb78b88308cf2"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/tests/test_imbalance.py",
+        "path_type": "hardlink",
+        "sha256": "1256c3abba6e2642c04a2dc9af6d517f6b8f04f9370dead288fb1d4894f83e73",
+        "size_in_bytes": 2518,
+        "sha256_in_prefix": "1256c3abba6e2642c04a2dc9af6d517f6b8f04f9370dead288fb1d4894f83e73"
+      },
+      {
+        "_path": "site-packages/imblearn/datasets/tests/test_zenodo.py",
+        "path_type": "hardlink",
+        "sha256": "2475d56b57841551b51a9d9d4752034191ef371a27808514c66d9a37b22305c4",
+        "size_in_bytes": 2773,
+        "sha256_in_prefix": "2475d56b57841551b51a9d9d4752034191ef371a27808514c66d9a37b22305c4"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5a3a9c533a0f353000c6d865d10a5ce6d147231e1635c8192933f61b2f586d66",
+        "size_in_bytes": 533,
+        "sha256_in_prefix": "5a3a9c533a0f353000c6d865d10a5ce6d147231e1635c8192933f61b2f586d66"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/_bagging.py",
+        "path_type": "hardlink",
+        "sha256": "59312274e8bfe142401cfb7881b79b0b8c6f569650f9320b2ae4ddbe214047c6",
+        "size_in_bytes": 13018,
+        "sha256_in_prefix": "59312274e8bfe142401cfb7881b79b0b8c6f569650f9320b2ae4ddbe214047c6"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/_common.py",
+        "path_type": "hardlink",
+        "sha256": "b00a926d8d8b7913a0bbecf358fd8447baa783955218d624f7a61670c42227cb",
+        "size_in_bytes": 3249,
+        "sha256_in_prefix": "b00a926d8d8b7913a0bbecf358fd8447baa783955218d624f7a61670c42227cb"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/_easy_ensemble.py",
+        "path_type": "hardlink",
+        "sha256": "81ee4afa116932a4c65ad9e4da6549b0575893fc33a431d2f77e89d3c586311c",
+        "size_in_bytes": 9918,
+        "sha256_in_prefix": "81ee4afa116932a4c65ad9e4da6549b0575893fc33a431d2f77e89d3c586311c"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/_forest.py",
+        "path_type": "hardlink",
+        "sha256": "324593288ebc02e23cb052858f54b26cc21b96222de9789faabff9006789654c",
+        "size_in_bytes": 33090,
+        "sha256_in_prefix": "324593288ebc02e23cb052858f54b26cc21b96222de9789faabff9006789654c"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/_weight_boosting.py",
+        "path_type": "hardlink",
+        "sha256": "fa12b3cf378639898e708d371c322a5f2c977d09f4fdfafb6118769ff4271b4f",
+        "size_in_bytes": 15248,
+        "sha256_in_prefix": "fa12b3cf378639898e708d371c322a5f2c977d09f4fdfafb6118769ff4271b4f"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/tests/test_bagging.py",
+        "path_type": "hardlink",
+        "sha256": "023a3be52a68443092675a3aa5cecbf88aae9b4e7e631698f4fdc812e02c05b3",
+        "size_in_bytes": 18756,
+        "sha256_in_prefix": "023a3be52a68443092675a3aa5cecbf88aae9b4e7e631698f4fdc812e02c05b3"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/tests/test_easy_ensemble.py",
+        "path_type": "hardlink",
+        "sha256": "6ba347f0659f185737274660a5754aee614c88e626eb998f98df5483b2889001",
+        "size_in_bytes": 7033,
+        "sha256_in_prefix": "6ba347f0659f185737274660a5754aee614c88e626eb998f98df5483b2889001"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/tests/test_forest.py",
+        "path_type": "hardlink",
+        "sha256": "6e62bbff6eed68c438f5e1143e65e8a5217c4f973de11367813e6e361fc59420",
+        "size_in_bytes": 10041,
+        "sha256_in_prefix": "6e62bbff6eed68c438f5e1143e65e8a5217c4f973de11367813e6e361fc59420"
+      },
+      {
+        "_path": "site-packages/imblearn/ensemble/tests/test_weight_boosting.py",
+        "path_type": "hardlink",
+        "sha256": "21f24fd51706c92d7606f4fbb622ba5a06671ffcadc917e09a5db973603acc59",
+        "size_in_bytes": 3195,
+        "sha256_in_prefix": "21f24fd51706c92d7606f4fbb622ba5a06671ffcadc917e09a5db973603acc59"
+      },
+      {
+        "_path": "site-packages/imblearn/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "7ea1d576481bab5dc9e1c6cbf171104abc5eb847cf369ff3bad47721ea452b52",
+        "size_in_bytes": 785,
+        "sha256_in_prefix": "7ea1d576481bab5dc9e1c6cbf171104abc5eb847cf369ff3bad47721ea452b52"
+      },
+      {
+        "_path": "site-packages/imblearn/keras/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d5545608314e948a80a38e9b1dcdedcc5f2051496f82d9cd6e4d8acc66c6f66a",
+        "size_in_bytes": 247,
+        "sha256_in_prefix": "d5545608314e948a80a38e9b1dcdedcc5f2051496f82d9cd6e4d8acc66c6f66a"
+      },
+      {
+        "_path": "site-packages/imblearn/keras/_generator.py",
+        "path_type": "hardlink",
+        "sha256": "756d6522cf6ff1c297e8bb3720a700fc982ec7e99fde46b4f6fd789feca20db5",
+        "size_in_bytes": 10284,
+        "sha256_in_prefix": "756d6522cf6ff1c297e8bb3720a700fc982ec7e99fde46b4f6fd789feca20db5"
+      },
+      {
+        "_path": "site-packages/imblearn/keras/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/keras/tests/test_generator.py",
+        "path_type": "hardlink",
+        "sha256": "a774c41de44033f7a2450544cb8df345ffe423581b23725e547f04d2a297468c",
+        "size_in_bytes": 4306,
+        "sha256_in_prefix": "a774c41de44033f7a2450544cb8df345ffe423581b23725e547f04d2a297468c"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b2adfda592009933a843f391d0879bf3729f896a87735f786042f023d4f853b8",
+        "size_in_bytes": 658,
+        "sha256_in_prefix": "b2adfda592009933a843f391d0879bf3729f896a87735f786042f023d4f853b8"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/_classification.py",
+        "path_type": "hardlink",
+        "sha256": "b43d565b96ab8f3099db119d19d58ee6c042c9d8b6a940133be47e6b4b12d8c6",
+        "size_in_bytes": 40166,
+        "sha256_in_prefix": "b43d565b96ab8f3099db119d19d58ee6c042c9d8b6a940133be47e6b4b12d8c6"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/pairwise.py",
+        "path_type": "hardlink",
+        "sha256": "de8f9d83ce0817c886f5e7cd4b9d018f33682787e634115ce25036efca81dd22",
+        "size_in_bytes": 8975,
+        "sha256_in_prefix": "de8f9d83ce0817c886f5e7cd4b9d018f33682787e634115ce25036efca81dd22"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/tests/test_classification.py",
+        "path_type": "hardlink",
+        "sha256": "6a55074f882a3930aae804e525c229608ad236afc8b89c0e739f742409e5d1b6",
+        "size_in_bytes": 17809,
+        "sha256_in_prefix": "6a55074f882a3930aae804e525c229608ad236afc8b89c0e739f742409e5d1b6"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/tests/test_pairwise.py",
+        "path_type": "hardlink",
+        "sha256": "3bf20d7ca1f64fb6dca40ade5e18f09cd00bfee0cdeae259186fd77b86bb6f03",
+        "size_in_bytes": 6402,
+        "sha256_in_prefix": "3bf20d7ca1f64fb6dca40ade5e18f09cd00bfee0cdeae259186fd77b86bb6f03"
+      },
+      {
+        "_path": "site-packages/imblearn/metrics/tests/test_score_objects.py",
+        "path_type": "hardlink",
+        "sha256": "d479cd2be1592b2425bb955b5d515ff78e19b81cab49e044c2c3424f225e1292",
+        "size_in_bytes": 2091,
+        "sha256_in_prefix": "d479cd2be1592b2425bb955b5d515ff78e19b81cab49e044c2c3424f225e1292"
+      },
+      {
+        "_path": "site-packages/imblearn/model_selection/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "61b00f6ef063ab6710d8206d4e1ccf590d8f44bd92ca9b5fb390af203b07194e",
+        "size_in_bytes": 209,
+        "sha256_in_prefix": "61b00f6ef063ab6710d8206d4e1ccf590d8f44bd92ca9b5fb390af203b07194e"
+      },
+      {
+        "_path": "site-packages/imblearn/model_selection/_split.py",
+        "path_type": "hardlink",
+        "sha256": "99a02d4a7c65aadaa92901f5f7a999820d2f6d93f794697defca094f6a23217f",
+        "size_in_bytes": 4402,
+        "sha256_in_prefix": "99a02d4a7c65aadaa92901f5f7a999820d2f6d93f794697defca094f6a23217f"
+      },
+      {
+        "_path": "site-packages/imblearn/model_selection/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/model_selection/tests/test_split.py",
+        "path_type": "hardlink",
+        "sha256": "d0d87e0a9a22e6e1dc8f016c0f0aba4b763dbdbbac9c3a8a8fbf7bcb52b73ce4",
+        "size_in_bytes": 3344,
+        "sha256_in_prefix": "d0d87e0a9a22e6e1dc8f016c0f0aba4b763dbdbbac9c3a8a8fbf7bcb52b73ce4"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3cf237520964ff09a1b9688fa1e64b78c61a47922a8f96e2dcb3fc858ce259f6",
+        "size_in_bytes": 506,
+        "sha256_in_prefix": "3cf237520964ff09a1b9688fa1e64b78c61a47922a8f96e2dcb3fc858ce259f6"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_adasyn.py",
+        "path_type": "hardlink",
+        "sha256": "b17c1f9aac8313539592a76c6e89320e19910b92812fff40838b309d9849c8a8",
+        "size_in_bytes": 7851,
+        "sha256_in_prefix": "b17c1f9aac8313539592a76c6e89320e19910b92812fff40838b309d9849c8a8"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_random_over_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "b4057d10d4f54b0933250386d12f23a90d1e0dba904fe12aa73f6904b42809e1",
+        "size_in_bytes": 9855,
+        "sha256_in_prefix": "b4057d10d4f54b0933250386d12f23a90d1e0dba904fe12aa73f6904b42809e1"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5084ee57e567575376167ad497051c41a592156809e299cd2a93811619665719",
+        "size_in_bytes": 322,
+        "sha256_in_prefix": "5084ee57e567575376167ad497051c41a592156809e299cd2a93811619665719"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/base.py",
+        "path_type": "hardlink",
+        "sha256": "66265478539cccc0c9ee943da8d5e72ec3bf740562b36230407a18d796c179ce",
+        "size_in_bytes": 38067,
+        "sha256_in_prefix": "66265478539cccc0c9ee943da8d5e72ec3bf740562b36230407a18d796c179ce"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/cluster.py",
+        "path_type": "hardlink",
+        "sha256": "cc2e9972faba9f611e5eb46667c2d4d2e9bf3feec39237c9cbca9e9dd5320a5b",
+        "size_in_bytes": 11154,
+        "sha256_in_prefix": "cc2e9972faba9f611e5eb46667c2d4d2e9bf3feec39237c9cbca9e9dd5320a5b"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/filter.py",
+        "path_type": "hardlink",
+        "sha256": "0932211d793b3255cce8670795f1877c97b0a0e39b14aabc98defcdab86e6faf",
+        "size_in_bytes": 18469,
+        "sha256_in_prefix": "0932211d793b3255cce8670795f1877c97b0a0e39b14aabc98defcdab86e6faf"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_borderline_smote.py",
+        "path_type": "hardlink",
+        "sha256": "352dfb0dec6bc06df0632a89c1b5792dc2fa1e865b191ac3bf5c8830f58e68ad",
+        "size_in_bytes": 3490,
+        "sha256_in_prefix": "352dfb0dec6bc06df0632a89c1b5792dc2fa1e865b191ac3bf5c8830f58e68ad"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_kmeans_smote.py",
+        "path_type": "hardlink",
+        "sha256": "8c19dcd29caa96cc4cfa3dfc44b712fe143a26dfb87c75dc24c74bb1c939f282",
+        "size_in_bytes": 3632,
+        "sha256_in_prefix": "8c19dcd29caa96cc4cfa3dfc44b712fe143a26dfb87c75dc24c74bb1c939f282"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_smote.py",
+        "path_type": "hardlink",
+        "sha256": "c8849ea596a0d76088df058993bec9f577722ea958bfdceef95392b345108fb9",
+        "size_in_bytes": 5046,
+        "sha256_in_prefix": "c8849ea596a0d76088df058993bec9f577722ea958bfdceef95392b345108fb9"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_smote_nc.py",
+        "path_type": "hardlink",
+        "sha256": "1cbd90945f291bc9b919cddb13473a36da9ff54c8fe6d1360e02ae2b44b00657",
+        "size_in_bytes": 14602,
+        "sha256_in_prefix": "1cbd90945f291bc9b919cddb13473a36da9ff54c8fe6d1360e02ae2b44b00657"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_smoten.py",
+        "path_type": "hardlink",
+        "sha256": "ddb0da25a58d52c647d940d1819f67475b4b47866cf3b6a7e25c61e93436b94e",
+        "size_in_bytes": 3248,
+        "sha256_in_prefix": "ddb0da25a58d52c647d940d1819f67475b4b47866cf3b6a7e25c61e93436b94e"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/_smote/tests/test_svm_smote.py",
+        "path_type": "hardlink",
+        "sha256": "026c0c2171331b0ac7982a453285c512f1909722366aafc0d3c999abb37e98b5",
+        "size_in_bytes": 2860,
+        "sha256_in_prefix": "026c0c2171331b0ac7982a453285c512f1909722366aafc0d3c999abb37e98b5"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/base.py",
+        "path_type": "hardlink",
+        "sha256": "60f7a1887e10bd3183361b6d48df82b3fe5a91080f556055bda189816ba66141",
+        "size_in_bytes": 2549,
+        "sha256_in_prefix": "60f7a1887e10bd3183361b6d48df82b3fe5a91080f556055bda189816ba66141"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/tests/test_adasyn.py",
+        "path_type": "hardlink",
+        "sha256": "361027981debce39b38e6fe0f0e9bc1960b5748ca7e38f2e424679e8b7a24d76",
+        "size_in_bytes": 3969,
+        "sha256_in_prefix": "361027981debce39b38e6fe0f0e9bc1960b5748ca7e38f2e424679e8b7a24d76"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/tests/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "20b6cd81f474d52b70d681c58dc8ed7f58f84a8cf488aaef93a18109b9633148",
+        "size_in_bytes": 3662,
+        "sha256_in_prefix": "20b6cd81f474d52b70d681c58dc8ed7f58f84a8cf488aaef93a18109b9633148"
+      },
+      {
+        "_path": "site-packages/imblearn/over_sampling/tests/test_random_over_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "2120b506323ebe68dd77ed5535e7103c7c6f361c6392b8602b4a1203066ffcdf",
+        "size_in_bytes": 10051,
+        "sha256_in_prefix": "2120b506323ebe68dd77ed5535e7103c7c6f361c6392b8602b4a1203066ffcdf"
+      },
+      {
+        "_path": "site-packages/imblearn/pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "8da449a7cc18d9e0969ebd4606aa66ba09f756a43581f9d10a907af51ba01c48",
+        "size_in_bytes": 58645,
+        "sha256_in_prefix": "8da449a7cc18d9e0969ebd4606aa66ba09f756a43581f9d10a907af51ba01c48"
+      },
+      {
+        "_path": "site-packages/imblearn/tensorflow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "33a822d13653dd7337ae96f9807b64399b22db739d5c6666ef7b56f45ea5044c",
+        "size_in_bytes": 212,
+        "sha256_in_prefix": "33a822d13653dd7337ae96f9807b64399b22db739d5c6666ef7b56f45ea5044c"
+      },
+      {
+        "_path": "site-packages/imblearn/tensorflow/_generator.py",
+        "path_type": "hardlink",
+        "sha256": "c6c2ecbc61b045cb62329030a7d0e4368ae4349e8f9162151b401599b8aa7a0a",
+        "size_in_bytes": 3315,
+        "sha256_in_prefix": "c6c2ecbc61b045cb62329030a7d0e4368ae4349e8f9162151b401599b8aa7a0a"
+      },
+      {
+        "_path": "site-packages/imblearn/tensorflow/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/tensorflow/tests/test_generator.py",
+        "path_type": "hardlink",
+        "sha256": "d0b1c05877cb2b2f908ed8cd09943174fa6882605ac404e4df65a324e1d362cc",
+        "size_in_bytes": 5428,
+        "sha256_in_prefix": "d0b1c05877cb2b2f908ed8cd09943174fa6882605ac404e4df65a324e1d362cc"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_base.py",
+        "path_type": "hardlink",
+        "sha256": "e464c70313237acaee83f4827ff803b4c1f81e502d55b314b51775588eeced87",
+        "size_in_bytes": 3397,
+        "sha256_in_prefix": "e464c70313237acaee83f4827ff803b4c1f81e502d55b314b51775588eeced87"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "b309fc307b3003fa086e6e9f803a234e3bd440438746d2ff6bbdbda5fb3ed508",
+        "size_in_bytes": 3427,
+        "sha256_in_prefix": "b309fc307b3003fa086e6e9f803a234e3bd440438746d2ff6bbdbda5fb3ed508"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_docstring_parameters.py",
+        "path_type": "hardlink",
+        "sha256": "1e066f80cb0b42524a72d030d72c1c939c03a336228c418a63dd2ed65aba72d8",
+        "size_in_bytes": 8284,
+        "sha256_in_prefix": "1e066f80cb0b42524a72d030d72c1c939c03a336228c418a63dd2ed65aba72d8"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "70b81512912a3167e03b40588616c0c3e31795606de8fc02bcdaf84a51420857",
+        "size_in_bytes": 375,
+        "sha256_in_prefix": "70b81512912a3167e03b40588616c0c3e31795606de8fc02bcdaf84a51420857"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "11d27bec55ddcda14d242c32b7feb9bdde1a6f2d52d09acb8c4fd156d4edc574",
+        "size_in_bytes": 48577,
+        "sha256_in_prefix": "11d27bec55ddcda14d242c32b7feb9bdde1a6f2d52d09acb8c4fd156d4edc574"
+      },
+      {
+        "_path": "site-packages/imblearn/tests/test_public_functions.py",
+        "path_type": "hardlink",
+        "sha256": "74c382b44e309ef6eae21ad43f7ba274e5f19a24d77c026a34924df8929e8c99",
+        "size_in_bytes": 4036,
+        "sha256_in_prefix": "74c382b44e309ef6eae21ad43f7ba274e5f19a24d77c026a34924df8929e8c99"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e0cef6b0de87e51150e3ba193685668bafadf5c5d31f3797884e54eb1507790c",
+        "size_in_bytes": 779,
+        "sha256_in_prefix": "e0cef6b0de87e51150e3ba193685668bafadf5c5d31f3797884e54eb1507790c"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_generation/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "545935f5d58b51703b4dfb5af193914e6fa4b3a903e92754c1fd3546d02d146c",
+        "size_in_bytes": 286,
+        "sha256_in_prefix": "545935f5d58b51703b4dfb5af193914e6fa4b3a903e92754c1fd3546d02d146c"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_generation/_cluster_centroids.py",
+        "path_type": "hardlink",
+        "sha256": "71e5d84bb01d5e635443fd78d6aafcb4eaac2a19207370a1230c6179c37240ff",
+        "size_in_bytes": 7711,
+        "sha256_in_prefix": "71e5d84bb01d5e635443fd78d6aafcb4eaac2a19207370a1230c6179c37240ff"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_generation/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_generation/tests/test_cluster_centroids.py",
+        "path_type": "hardlink",
+        "sha256": "99a3cae207de208a90b5a73434c271dd35d8e52499173d0c593053d18b80e058",
+        "size_in_bytes": 5289,
+        "sha256_in_prefix": "99a3cae207de208a90b5a73434c271dd35d8e52499173d0c593053d18b80e058"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9a84e31082c903c134a25fb05ba141e79b564d62af9d41aa9085c2659599ea1f",
+        "size_in_bytes": 1325,
+        "sha256_in_prefix": "9a84e31082c903c134a25fb05ba141e79b564d62af9d41aa9085c2659599ea1f"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_condensed_nearest_neighbour.py",
+        "path_type": "hardlink",
+        "sha256": "812e8a4e19c88004177f2e311b1b3c7e34dd328afc6188e0d020699a30fd931c",
+        "size_in_bytes": 9105,
+        "sha256_in_prefix": "812e8a4e19c88004177f2e311b1b3c7e34dd328afc6188e0d020699a30fd931c"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_edited_nearest_neighbours.py",
+        "path_type": "hardlink",
+        "sha256": "3dec20654789eeff5052611aee5288df21fdddbcb3ca7da3cd969d39793fc6c0",
+        "size_in_bytes": 21969,
+        "sha256_in_prefix": "3dec20654789eeff5052611aee5288df21fdddbcb3ca7da3cd969d39793fc6c0"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_instance_hardness_threshold.py",
+        "path_type": "hardlink",
+        "sha256": "3a9be427877b8a9c84c754f0d469d20fa459cf102be2813432c621caa8f911bc",
+        "size_in_bytes": 6666,
+        "sha256_in_prefix": "3a9be427877b8a9c84c754f0d469d20fa459cf102be2813432c621caa8f911bc"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_nearmiss.py",
+        "path_type": "hardlink",
+        "sha256": "3788e4a5893ee15b218120450430f7dd75b882f458ea94609bef38aa2eb0fb70",
+        "size_in_bytes": 11425,
+        "sha256_in_prefix": "3788e4a5893ee15b218120450430f7dd75b882f458ea94609bef38aa2eb0fb70"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_neighbourhood_cleaning_rule.py",
+        "path_type": "hardlink",
+        "sha256": "cf1d23d23911b409b1ebfe57a2324e727547e7d52848241e21e0d497fb9e194c",
+        "size_in_bytes": 8671,
+        "sha256_in_prefix": "cf1d23d23911b409b1ebfe57a2324e727547e7d52848241e21e0d497fb9e194c"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_one_sided_selection.py",
+        "path_type": "hardlink",
+        "sha256": "4cf551d2827195a2938a32700383113c97f5fa13f79188d33c90931b9fd943aa",
+        "size_in_bytes": 7790,
+        "sha256_in_prefix": "4cf551d2827195a2938a32700383113c97f5fa13f79188d33c90931b9fd943aa"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_random_under_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "2b609aad72f583d262500521be53fa125fd5d646219bea389cd593fd8efc8423",
+        "size_in_bytes": 4906,
+        "sha256_in_prefix": "2b609aad72f583d262500521be53fa125fd5d646219bea389cd593fd8efc8423"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/_tomek_links.py",
+        "path_type": "hardlink",
+        "sha256": "7e39581c9d428d7d8bbde41fea65111104d9a2f6918646f0e49ef1868c153364",
+        "size_in_bytes": 5292,
+        "sha256_in_prefix": "7e39581c9d428d7d8bbde41fea65111104d9a2f6918646f0e49ef1868c153364"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_allknn.py",
+        "path_type": "hardlink",
+        "sha256": "cfabceb1e76cb05573a245579b360ba500e85cfa94cab5ae9141eed7c2519c5d",
+        "size_in_bytes": 8773,
+        "sha256_in_prefix": "cfabceb1e76cb05573a245579b360ba500e85cfa94cab5ae9141eed7c2519c5d"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_condensed_nearest_neighbour.py",
+        "path_type": "hardlink",
+        "sha256": "33b2272f59e0f76df9106fb9bb761f24f694231c204b51c509fa2038c2d726d4",
+        "size_in_bytes": 3838,
+        "sha256_in_prefix": "33b2272f59e0f76df9106fb9bb761f24f694231c204b51c509fa2038c2d726d4"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_edited_nearest_neighbours.py",
+        "path_type": "hardlink",
+        "sha256": "cf79d5680af8c4a0f32b79e29018f2e13b7aca105b1fbedd212618e4540122a0",
+        "size_in_bytes": 4212,
+        "sha256_in_prefix": "cf79d5680af8c4a0f32b79e29018f2e13b7aca105b1fbedd212618e4540122a0"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_instance_hardness_threshold.py",
+        "path_type": "hardlink",
+        "sha256": "d2371b5101fbcd51209ba5a2457e899c3c0ceb5c5785c562a8fa32b1e3468939",
+        "size_in_bytes": 3758,
+        "sha256_in_prefix": "d2371b5101fbcd51209ba5a2457e899c3c0ceb5c5785c562a8fa32b1e3468939"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_nearmiss.py",
+        "path_type": "hardlink",
+        "sha256": "8164c846b75e19adf70ef3033419f9f18db64c9004fc258252ee2bb48f4d88b2",
+        "size_in_bytes": 6989,
+        "sha256_in_prefix": "8164c846b75e19adf70ef3033419f9f18db64c9004fc258252ee2bb48f4d88b2"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_neighbourhood_cleaning_rule.py",
+        "path_type": "hardlink",
+        "sha256": "2e2f6b7fdc0f70ee9ae101f50bfd133cc62f3e7954213e04655fd34afcb31cb2",
+        "size_in_bytes": 2285,
+        "sha256_in_prefix": "2e2f6b7fdc0f70ee9ae101f50bfd133cc62f3e7954213e04655fd34afcb31cb2"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_one_sided_selection.py",
+        "path_type": "hardlink",
+        "sha256": "bb95f6724e45b77e303f64c3181719af926f40f9c191343b506601105de169b5",
+        "size_in_bytes": 3812,
+        "sha256_in_prefix": "bb95f6724e45b77e303f64c3181719af926f40f9c191343b506601105de169b5"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_random_under_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "e1ce4cb938e619c16e4b29d2579e7d588beb1aedced7b857df6dd329b1cbfb1b",
+        "size_in_bytes": 5578,
+        "sha256_in_prefix": "e1ce4cb938e619c16e4b29d2579e7d588beb1aedced7b857df6dd329b1cbfb1b"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_repeated_edited_nearest_neighbours.py",
+        "path_type": "hardlink",
+        "sha256": "3c5b1c92dffac6e39562dc14aadf2653b2756d76133221c05e58f843404730ce",
+        "size_in_bytes": 8727,
+        "sha256_in_prefix": "3c5b1c92dffac6e39562dc14aadf2653b2756d76133221c05e58f843404730ce"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/_prototype_selection/tests/test_tomek_links.py",
+        "path_type": "hardlink",
+        "sha256": "b6566b630f171d61717d4662a3068a8c0cb15e4d65d2c770c841ce1214b1bd9b",
+        "size_in_bytes": 2698,
+        "sha256_in_prefix": "b6566b630f171d61717d4662a3068a8c0cb15e4d65d2c770c841ce1214b1bd9b"
+      },
+      {
+        "_path": "site-packages/imblearn/under_sampling/base.py",
+        "path_type": "hardlink",
+        "sha256": "101c42cc1af7aab73f4dcdc569d04d594f1ad4ca7a47f0a7fc9d36709df7b726",
+        "size_in_bytes": 3934,
+        "sha256_in_prefix": "101c42cc1af7aab73f4dcdc569d04d594f1ad4ca7a47f0a7fc9d36709df7b726"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "2ae3bcd4f11fe5b472411117977ec7e544d53723d7f3927eef45f129fe74225c",
+        "size_in_bytes": 365,
+        "sha256_in_prefix": "2ae3bcd4f11fe5b472411117977ec7e544d53723d7f3927eef45f129fe74225c"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_docstring.py",
+        "path_type": "hardlink",
+        "sha256": "4545b95f07bfdc39cef23502b9434426dafc7609f060239e16f41207fa4ff3b9",
+        "size_in_bytes": 1512,
+        "sha256_in_prefix": "4545b95f07bfdc39cef23502b9434426dafc7609f060239e16f41207fa4ff3b9"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_show_versions.py",
+        "path_type": "hardlink",
+        "sha256": "4f28cb15e01a8a85480bcc2a67c00ab899193bc2f96fbabe31936c407b14b7db",
+        "size_in_bytes": 2182,
+        "sha256_in_prefix": "4f28cb15e01a8a85480bcc2a67c00ab899193bc2f96fbabe31936c407b14b7db"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_tags.py",
+        "path_type": "hardlink",
+        "sha256": "2203ee4c05f74927493b927f17e0c8691739a146dc8b7408c2c8a7b79f9baf41",
+        "size_in_bytes": 8451,
+        "sha256_in_prefix": "2203ee4c05f74927493b927f17e0c8691739a146dc8b7408c2c8a7b79f9baf41"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_test_common/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_test_common/instance_generator.py",
+        "path_type": "hardlink",
+        "sha256": "5e1675c395cb3368ad44906e4c127eccc027d2a7f8b61502adb3ad856a427b7d",
+        "size_in_bytes": 8103,
+        "sha256_in_prefix": "5e1675c395cb3368ad44906e4c127eccc027d2a7f8b61502adb3ad856a427b7d"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/_validation.py",
+        "path_type": "hardlink",
+        "sha256": "8d61e20e46d1a28509d43b0b415e4bb0b32d5109fcfdee0642ab303d189eb98b",
+        "size_in_bytes": 23925,
+        "sha256_in_prefix": "8d61e20e46d1a28509d43b0b415e4bb0b32d5109fcfdee0642ab303d189eb98b"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/deprecation.py",
+        "path_type": "hardlink",
+        "sha256": "4a3af537b44b2244d71b17ded4c72a86ac5d48c77a889fb3b06c7b4b975a087e",
+        "size_in_bytes": 1727,
+        "sha256_in_prefix": "4a3af537b44b2244d71b17ded4c72a86ac5d48c77a889fb3b06c7b4b975a087e"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/estimator_checks.py",
+        "path_type": "hardlink",
+        "sha256": "9a81c48a162027490e62a594143764bb1e690c243d3a8b8a55bb5ec3b983e092",
+        "size_in_bytes": 33340,
+        "sha256_in_prefix": "9a81c48a162027490e62a594143764bb1e690c243d3a8b8a55bb5ec3b983e092"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/testing.py",
+        "path_type": "hardlink",
+        "sha256": "500421d31f497023c7e9f5091830851f8f158a60386bc5519caedb5e1ee2301e",
+        "size_in_bytes": 5285,
+        "sha256_in_prefix": "500421d31f497023c7e9f5091830851f8f158a60386bc5519caedb5e1ee2301e"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_deprecation.py",
+        "path_type": "hardlink",
+        "sha256": "81de841d1b61764891010732ec2e0c03c3a145777e72de4585eedd36ac79e8e2",
+        "size_in_bytes": 554,
+        "sha256_in_prefix": "81de841d1b61764891010732ec2e0c03c3a145777e72de4585eedd36ac79e8e2"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_docstring.py",
+        "path_type": "hardlink",
+        "sha256": "41d73dae48f495b8f044979e839d7c52be02e563a43c34ea0e267172ca9bd988",
+        "size_in_bytes": 1997,
+        "sha256_in_prefix": "41d73dae48f495b8f044979e839d7c52be02e563a43c34ea0e267172ca9bd988"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_estimator_checks.py",
+        "path_type": "hardlink",
+        "sha256": "13154afdf7cdb22a5cb79c556c00c81b888940b8607320766f13dce0dd999ee9",
+        "size_in_bytes": 3599,
+        "sha256_in_prefix": "13154afdf7cdb22a5cb79c556c00c81b888940b8607320766f13dce0dd999ee9"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_min_dependencies.py",
+        "path_type": "hardlink",
+        "sha256": "2e053a4beecb44a0d9fa50197f3a2687e4a52c567742f2e959de1ae3fe3832a6",
+        "size_in_bytes": 2745,
+        "sha256_in_prefix": "2e053a4beecb44a0d9fa50197f3a2687e4a52c567742f2e959de1ae3fe3832a6"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_show_versions.py",
+        "path_type": "hardlink",
+        "sha256": "d52178b927c24b1694a1519fd6eb93a4ca6858a062630890cd4e3061a44e668d",
+        "size_in_bytes": 1818,
+        "sha256_in_prefix": "d52178b927c24b1694a1519fd6eb93a4ca6858a062630890cd4e3061a44e668d"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_testing.py",
+        "path_type": "hardlink",
+        "sha256": "291fb77462204a0684a591cd792ad5046b145cf7eb602a883481e441a889748d",
+        "size_in_bytes": 1692,
+        "sha256_in_prefix": "291fb77462204a0684a591cd792ad5046b145cf7eb602a883481e441a889748d"
+      },
+      {
+        "_path": "site-packages/imblearn/utils/tests/test_validation.py",
+        "path_type": "hardlink",
+        "sha256": "7fdb2cbbd667aabf51b5c8a00c28ee3940efeda29608d316cb935d75a76ec8c4",
+        "size_in_bytes": 13617,
+        "sha256_in_prefix": "7fdb2cbbd667aabf51b5c8a00c28ee3940efeda29608d316cb935d75a76ec8c4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4403
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/__pycache__/_version.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 775
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16649
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 475
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/__pycache__/_smote_enn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6262
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/__pycache__/_smote_tomek.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6173
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 172
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/test_smote_enn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6328
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/combine/tests/__pycache__/test_smote_tomek.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6262
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 467
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/__pycache__/_imbalance.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4543
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/__pycache__/_zenodo.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14081
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 173
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/test_imbalance.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4198
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/datasets/tests/__pycache__/test_zenodo.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4698
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 738
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_bagging.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14963
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_common.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4008
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_easy_ensemble.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12325
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_forest.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34445
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/__pycache__/_weight_boosting.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16921
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 173
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_bagging.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26469
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_easy_ensemble.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11078
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_forest.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14295
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/ensemble/tests/__pycache__/test_weight_boosting.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5706
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/__pycache__/exceptions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1040
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/keras/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 441
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/keras/__pycache__/_generator.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11457
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/keras/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 170
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/keras/tests/__pycache__/test_generator.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7369
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 778
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/__pycache__/_classification.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 41583
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/__pycache__/pairwise.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11232
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 172
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_classification.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23837
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_pairwise.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10259
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/metrics/tests/__pycache__/test_score_objects.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3142
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/model_selection/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 419
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/model_selection/__pycache__/_split.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5725
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/model_selection/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 180
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/model_selection/tests/__pycache__/test_split.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5917
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 774
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/_adasyn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9694
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/_random_over_sampler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11873
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 574
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43597
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/cluster.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12475
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/__pycache__/filter.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20621
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 185
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_borderline_smote.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4628
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_kmeans_smote.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5618
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smote.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5401
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smote_nc.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25575
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_smoten.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5801
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/_smote/tests/__pycache__/test_svm_smote.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4479
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3065
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 178
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_adasyn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4434
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_common.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6909
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/over_sampling/tests/__pycache__/test_random_over_sampler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15410
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/__pycache__/pipeline.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 63847
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tensorflow/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 412
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tensorflow/__pycache__/_generator.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4026
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tensorflow/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 175
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tensorflow/tests/__pycache__/test_generator.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9155
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6688
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_common.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6065
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_docstring_parameters.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11836
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_exceptions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 865
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_pipeline.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 77949
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/tests/__pycache__/test_public_functions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5297
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 944
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 522
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/__pycache__/_cluster_centroids.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9844
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 201
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_generation/tests/__pycache__/test_cluster_centroids.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8771
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1605
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_condensed_nearest_neighbour.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10244
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_edited_nearest_neighbours.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24815
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_instance_hardness_threshold.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8309
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_nearmiss.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12190
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_neighbourhood_cleaning_rule.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10899
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_one_sided_selection.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9493
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_random_under_sampler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6461
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/__pycache__/_tomek_links.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6967
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 200
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_allknn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9055
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_condensed_nearest_neighbour.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5238
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_edited_nearest_neighbours.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5349
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_instance_hardness_threshold.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5821
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_nearmiss.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6111
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_neighbourhood_cleaning_rule.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3485
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_one_sided_selection.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5190
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_random_under_sampler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9294
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_repeated_edited_nearest_neighbours.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9363
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/_prototype_selection/tests/__pycache__/test_tomek_links.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3513
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/under_sampling/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4568
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 566
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/_docstring.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2207
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/_show_versions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2848
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/_tags.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9921
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/_test_common/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 177
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/_test_common/__pycache__/instance_generator.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9515
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/_validation.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30892
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/deprecation.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2004
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/estimator_checks.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 49897
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/__pycache__/testing.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8854
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 170
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_deprecation.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1617
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_docstring.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3421
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_estimator_checks.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7329
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_min_dependencies.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4159
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_show_versions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2713
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_testing.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2813
+      },
+      {
+        "_path": "lib/python3.11/site-packages/imblearn/utils/tests/__pycache__/test_validation.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23099
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/imbalanced-learn-0.14.2-pyhd8ed1ab_0",
+    "type": 1
+  },
+  "requested_specs": [
+    "imbalanced-learn=0.14.2"
+  ]
+}

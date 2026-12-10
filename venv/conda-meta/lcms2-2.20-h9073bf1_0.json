@@ -1,0 +1,164 @@
+{
+  "name": "lcms2",
+  "version": "2.20",
+  "build": "h9073bf1_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "lcms2-2.20-h9073bf1_0.conda",
+  "md5": "28057b2f2bbd8d88a2098c189022de93",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/lcms2-2.20-h9073bf1_0.conda",
+  "sha256": "f19bd0697093c5ba8b459f02dd3d21c5d953dc49db185fdf7a159153f7e3b7fd",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libjpeg-turbo >=3.2.1,<4.0a0",
+    "libtiff >=4.7.2,<4.8.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793584748000,
+  "size": 254943,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/lcms2-2.20-h9073bf1_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/lcms2-2.20-h9073bf1_0",
+  "files": [
+    "bin/jpgicc",
+    "bin/linkicc",
+    "bin/psicc",
+    "bin/tificc",
+    "bin/transicc",
+    "include/lcms2.h",
+    "include/lcms2_plugin.h",
+    "lib/liblcms2.so",
+    "lib/liblcms2.so.2",
+    "lib/liblcms2.so.2.0.20",
+    "lib/pkgconfig/lcms2.pc",
+    "share/man/man1/jpgicc.1",
+    "share/man/man1/linkicc.1",
+    "share/man/man1/psicc.1",
+    "share/man/man1/tificc.1",
+    "share/man/man1/transicc.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/jpgicc",
+        "path_type": "hardlink",
+        "sha256": "529fdc849caf3270caf9646e4853330a6ec7eaea6acf9befb214955825c8262c",
+        "size_in_bytes": 42568,
+        "sha256_in_prefix": "529fdc849caf3270caf9646e4853330a6ec7eaea6acf9befb214955825c8262c"
+      },
+      {
+        "_path": "bin/linkicc",
+        "path_type": "hardlink",
+        "sha256": "3623bb5612306ef957130a9c998ed64f90d9aba2603d674cbefbe090d9ae8301",
+        "size_in_bytes": 31720,
+        "sha256_in_prefix": "3623bb5612306ef957130a9c998ed64f90d9aba2603d674cbefbe090d9ae8301"
+      },
+      {
+        "_path": "bin/psicc",
+        "path_type": "hardlink",
+        "sha256": "323e6f9e90dffd92b9c2686c3fba51c4c7738938dbcde4257cd99990163dc90c",
+        "size_in_bytes": 26376,
+        "sha256_in_prefix": "323e6f9e90dffd92b9c2686c3fba51c4c7738938dbcde4257cd99990163dc90c"
+      },
+      {
+        "_path": "bin/tificc",
+        "path_type": "hardlink",
+        "sha256": "c3ea1f11718fb5db4a7782e56c692aef1873c13b6ba8dbdb629f4e66e2b8f045",
+        "size_in_bytes": 46104,
+        "sha256_in_prefix": "c3ea1f11718fb5db4a7782e56c692aef1873c13b6ba8dbdb629f4e66e2b8f045"
+      },
+      {
+        "_path": "bin/transicc",
+        "path_type": "hardlink",
+        "sha256": "ff2c43ae0c83ffccc1290f14c41000ae04c9e21afd5d73d56138844c6327ea85",
+        "size_in_bytes": 46080,
+        "sha256_in_prefix": "ff2c43ae0c83ffccc1290f14c41000ae04c9e21afd5d73d56138844c6327ea85"
+      },
+      {
+        "_path": "include/lcms2.h",
+        "path_type": "hardlink",
+        "sha256": "8c46a53219f9dd500ef2b045af70d35b1925d94b3f2051250a1cf616805c7b0c",
+        "size_in_bytes": 109079,
+        "sha256_in_prefix": "8c46a53219f9dd500ef2b045af70d35b1925d94b3f2051250a1cf616805c7b0c"
+      },
+      {
+        "_path": "include/lcms2_plugin.h",
+        "path_type": "hardlink",
+        "sha256": "8958098c8d17dfdb7b4b8f333e8865475e80204c3ae8187acef563fe2698df44",
+        "size_in_bytes": 32685,
+        "sha256_in_prefix": "8958098c8d17dfdb7b4b8f333e8865475e80204c3ae8187acef563fe2698df44"
+      },
+      {
+        "_path": "lib/liblcms2.so",
+        "path_type": "softlink",
+        "sha256": "5e0b4839415364e8a498538bdc8a4ad3150ad3791fdd6320a1e6ae116b9dd83b",
+        "size_in_bytes": 498416
+      },
+      {
+        "_path": "lib/liblcms2.so.2",
+        "path_type": "softlink",
+        "sha256": "5e0b4839415364e8a498538bdc8a4ad3150ad3791fdd6320a1e6ae116b9dd83b",
+        "size_in_bytes": 498416
+      },
+      {
+        "_path": "lib/liblcms2.so.2.0.20",
+        "path_type": "hardlink",
+        "sha256": "5e0b4839415364e8a498538bdc8a4ad3150ad3791fdd6320a1e6ae116b9dd83b",
+        "size_in_bytes": 498416,
+        "sha256_in_prefix": "5e0b4839415364e8a498538bdc8a4ad3150ad3791fdd6320a1e6ae116b9dd83b"
+      },
+      {
+        "_path": "lib/pkgconfig/lcms2.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/lcms2_1793584665824/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "24b650aafb009fc7cae3cee1a4b6ca8ed1bb014bc1f0a05085a34141ee85d57d",
+        "size_in_bytes": 489,
+        "sha256_in_prefix": "06bc8c985db4c7ff91f8effca331c078e42155cc79c6310c61b8a4b2a3850aa9"
+      },
+      {
+        "_path": "share/man/man1/jpgicc.1",
+        "path_type": "hardlink",
+        "sha256": "cbbc7358d94e765f43b5590d269428087ad84bcd61e04e230fa832b538a50db4",
+        "size_in_bytes": 2927,
+        "sha256_in_prefix": "cbbc7358d94e765f43b5590d269428087ad84bcd61e04e230fa832b538a50db4"
+      },
+      {
+        "_path": "share/man/man1/linkicc.1",
+        "path_type": "hardlink",
+        "sha256": "7a8ef262b8bfa64598813ba635dda4d78e4d6baadf2ebc6aee36dd6bfebbc6a5",
+        "size_in_bytes": 3365,
+        "sha256_in_prefix": "7a8ef262b8bfa64598813ba635dda4d78e4d6baadf2ebc6aee36dd6bfebbc6a5"
+      },
+      {
+        "_path": "share/man/man1/psicc.1",
+        "path_type": "hardlink",
+        "sha256": "fdae0be0cefd102b99cfe5f0acabfea229648eff74146be1eba5a12c2e65b250",
+        "size_in_bytes": 1217,
+        "sha256_in_prefix": "fdae0be0cefd102b99cfe5f0acabfea229648eff74146be1eba5a12c2e65b250"
+      },
+      {
+        "_path": "share/man/man1/tificc.1",
+        "path_type": "hardlink",
+        "sha256": "352148346b4553773acacae15e29ea1c197bd954aa320fccae60d7c7fffe9677",
+        "size_in_bytes": 2999,
+        "sha256_in_prefix": "352148346b4553773acacae15e29ea1c197bd954aa320fccae60d7c7fffe9677"
+      },
+      {
+        "_path": "share/man/man1/transicc.1",
+        "path_type": "hardlink",
+        "sha256": "64749bb4ad069bb95fd588434ab36f240229ec76347c28373113439cbc1ec78d",
+        "size_in_bytes": 2048,
+        "sha256_in_prefix": "64749bb4ad069bb95fd588434ab36f240229ec76347c28373113439cbc1ec78d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/lcms2-2.20-h9073bf1_0",
+    "type": 1
+  }
+}

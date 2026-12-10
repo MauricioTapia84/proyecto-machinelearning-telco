@@ -1,0 +1,6 @@
+#ifndef QT_QTQUICKSHAPESDESIGNHELPERS_MODULE_H
+#define QT_QTQUICKSHAPESDESIGNHELPERS_MODULE_H
+#include <QtQuickShapesDesignHelpers/QtQuickShapesDesignHelpersDepends>
+#include <QtQuickShapesDesignHelpers/qquickshapesdesignhelpersglobal.h>
+#include <QtQuickShapesDesignHelpers/qtquickshapesdesignhelpersversion.h>
+#endif

@@ -1,0 +1,2331 @@
+{
+  "name": "openldap",
+  "version": "2.7.2",
+  "build": "hbc21106_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "openldap-2.7.2-hbc21106_1.conda",
+  "md5": "f3001bac745b5358748c9b8db435f1e3",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/openldap-2.7.2-hbc21106_1.conda",
+  "sha256": "e69ce751a67f3ee1b1629d74e4a16327f73a3882160730fc99ba0cf513d33ab4",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "cyrus-sasl >=2.1.28,<3.0a0",
+    "krb5 >=1.22.3,<1.23.0a0",
+    "libgcc >=15",
+    "libstdcxx >=15",
+    "openssl >=3.5.10,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "OLDAP-2.8",
+  "timestamp": 1796648603000,
+  "size": 777924,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/openldap-2.7.2-hbc21106_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/openldap-2.7.2-hbc21106_1",
+  "files": [
+    "bin/ldapadd",
+    "bin/ldapcompare",
+    "bin/ldapdelete",
+    "bin/ldapexop",
+    "bin/ldapmodify",
+    "bin/ldapmodrdn",
+    "bin/ldappasswd",
+    "bin/ldapsearch",
+    "bin/ldapurl",
+    "bin/ldapvc",
+    "bin/ldapwhoami",
+    "etc/openldap/ldap.conf",
+    "etc/openldap/ldap.conf.default",
+    "include/lber.h",
+    "include/lber_types.h",
+    "include/ldap.h",
+    "include/ldap_cdefs.h",
+    "include/ldap_features.h",
+    "include/ldap_schema.h",
+    "include/ldap_utf8.h",
+    "include/ldif.h",
+    "include/openldap.h",
+    "lib/liblber.a",
+    "lib/liblber.so",
+    "lib/liblber.so.2",
+    "lib/liblber.so.2.0.201",
+    "lib/libldap.a",
+    "lib/libldap.so",
+    "lib/libldap.so.2",
+    "lib/libldap.so.2.0.201",
+    "lib/pkgconfig/lber.pc",
+    "lib/pkgconfig/ldap.pc",
+    "share/man/man1/ldapadd.1",
+    "share/man/man1/ldapcompare.1",
+    "share/man/man1/ldapdelete.1",
+    "share/man/man1/ldapexop.1",
+    "share/man/man1/ldapmodify.1",
+    "share/man/man1/ldapmodrdn.1",
+    "share/man/man1/ldappasswd.1",
+    "share/man/man1/ldapsearch.1",
+    "share/man/man1/ldapurl.1",
+    "share/man/man1/ldapvc.1",
+    "share/man/man1/ldapwhoami.1",
+    "share/man/man3/ber_alloc_t.3",
+    "share/man/man3/ber_bvarray_add.3",
+    "share/man/man3/ber_bvarray_free.3",
+    "share/man/man3/ber_bvdup.3",
+    "share/man/man3/ber_bvecadd.3",
+    "share/man/man3/ber_bvecfree.3",
+    "share/man/man3/ber_bvfree.3",
+    "share/man/man3/ber_bvstr.3",
+    "share/man/man3/ber_bvstrdup.3",
+    "share/man/man3/ber_dupbv.3",
+    "share/man/man3/ber_first_element.3",
+    "share/man/man3/ber_flush.3",
+    "share/man/man3/ber_free.3",
+    "share/man/man3/ber_get_bitstring.3",
+    "share/man/man3/ber_get_boolean.3",
+    "share/man/man3/ber_get_enum.3",
+    "share/man/man3/ber_get_int.3",
+    "share/man/man3/ber_get_next.3",
+    "share/man/man3/ber_get_null.3",
+    "share/man/man3/ber_get_stringa.3",
+    "share/man/man3/ber_get_stringb.3",
+    "share/man/man3/ber_next_element.3",
+    "share/man/man3/ber_peek_tag.3",
+    "share/man/man3/ber_printf.3",
+    "share/man/man3/ber_put_enum.3",
+    "share/man/man3/ber_put_int.3",
+    "share/man/man3/ber_put_null.3",
+    "share/man/man3/ber_put_ostring.3",
+    "share/man/man3/ber_put_seq.3",
+    "share/man/man3/ber_put_set.3",
+    "share/man/man3/ber_put_string.3",
+    "share/man/man3/ber_scanf.3",
+    "share/man/man3/ber_skip_tag.3",
+    "share/man/man3/ber_start_set.3",
+    "share/man/man3/ber_str2bv.3",
+    "share/man/man3/lber-decode.3",
+    "share/man/man3/lber-encode.3",
+    "share/man/man3/lber-memory.3",
+    "share/man/man3/lber-sockbuf.3",
+    "share/man/man3/lber-types.3",
+    "share/man/man3/ld_errno.3",
+    "share/man/man3/ldap.3",
+    "share/man/man3/ldap_abandon.3",
+    "share/man/man3/ldap_abandon_ext.3",
+    "share/man/man3/ldap_add.3",
+    "share/man/man3/ldap_add_ext.3",
+    "share/man/man3/ldap_add_ext_s.3",
+    "share/man/man3/ldap_add_s.3",
+    "share/man/man3/ldap_attributetype2name.3",
+    "share/man/man3/ldap_attributetype2str.3",
+    "share/man/man3/ldap_attributetype_free.3",
+    "share/man/man3/ldap_bind.3",
+    "share/man/man3/ldap_bind_s.3",
+    "share/man/man3/ldap_compare.3",
+    "share/man/man3/ldap_compare_ext.3",
+    "share/man/man3/ldap_compare_ext_s.3",
+    "share/man/man3/ldap_compare_s.3",
+    "share/man/man3/ldap_control_create.3",
+    "share/man/man3/ldap_control_dup.3",
+    "share/man/man3/ldap_control_find.3",
+    "share/man/man3/ldap_control_free.3",
+    "share/man/man3/ldap_controls.3",
+    "share/man/man3/ldap_controls_dup.3",
+    "share/man/man3/ldap_controls_free.3",
+    "share/man/man3/ldap_count_entries.3",
+    "share/man/man3/ldap_count_messages.3",
+    "share/man/man3/ldap_count_references.3",
+    "share/man/man3/ldap_count_values.3",
+    "share/man/man3/ldap_count_values_len.3",
+    "share/man/man3/ldap_dcedn2dn.3",
+    "share/man/man3/ldap_delete.3",
+    "share/man/man3/ldap_delete_ext.3",
+    "share/man/man3/ldap_delete_ext_s.3",
+    "share/man/man3/ldap_delete_s.3",
+    "share/man/man3/ldap_destroy.3",
+    "share/man/man3/ldap_dn2ad_canonical.3",
+    "share/man/man3/ldap_dn2dcedn.3",
+    "share/man/man3/ldap_dn2str.3",
+    "share/man/man3/ldap_dn2ufn.3",
+    "share/man/man3/ldap_dnfree.3",
+    "share/man/man3/ldap_dup.3",
+    "share/man/man3/ldap_err2string.3",
+    "share/man/man3/ldap_errlist.3",
+    "share/man/man3/ldap_error.3",
+    "share/man/man3/ldap_explode_dn.3",
+    "share/man/man3/ldap_explode_rdn.3",
+    "share/man/man3/ldap_extended_operation.3",
+    "share/man/man3/ldap_extended_operation_s.3",
+    "share/man/man3/ldap_first_attribute.3",
+    "share/man/man3/ldap_first_entry.3",
+    "share/man/man3/ldap_first_message.3",
+    "share/man/man3/ldap_first_reference.3",
+    "share/man/man3/ldap_free_urldesc.3",
+    "share/man/man3/ldap_get_attribute_ber.3",
+    "share/man/man3/ldap_get_dn.3",
+    "share/man/man3/ldap_get_option.3",
+    "share/man/man3/ldap_get_values.3",
+    "share/man/man3/ldap_get_values_len.3",
+    "share/man/man3/ldap_init.3",
+    "share/man/man3/ldap_init_fd.3",
+    "share/man/man3/ldap_initialize.3",
+    "share/man/man3/ldap_install_tls.3",
+    "share/man/man3/ldap_is_ldap_url.3",
+    "share/man/man3/ldap_matchingrule2name.3",
+    "share/man/man3/ldap_matchingrule2str.3",
+    "share/man/man3/ldap_matchingrule_free.3",
+    "share/man/man3/ldap_memalloc.3",
+    "share/man/man3/ldap_memcalloc.3",
+    "share/man/man3/ldap_memfree.3",
+    "share/man/man3/ldap_memory.3",
+    "share/man/man3/ldap_memrealloc.3",
+    "share/man/man3/ldap_memvfree.3",
+    "share/man/man3/ldap_modify.3",
+    "share/man/man3/ldap_modify_ext.3",
+    "share/man/man3/ldap_modify_ext_s.3",
+    "share/man/man3/ldap_modify_s.3",
+    "share/man/man3/ldap_modrdn.3",
+    "share/man/man3/ldap_modrdn2.3",
+    "share/man/man3/ldap_modrdn2_s.3",
+    "share/man/man3/ldap_modrdn_s.3",
+    "share/man/man3/ldap_mods_free.3",
+    "share/man/man3/ldap_msgfree.3",
+    "share/man/man3/ldap_msgid.3",
+    "share/man/man3/ldap_msgtype.3",
+    "share/man/man3/ldap_next_attribute.3",
+    "share/man/man3/ldap_next_entry.3",
+    "share/man/man3/ldap_next_message.3",
+    "share/man/man3/ldap_next_reference.3",
+    "share/man/man3/ldap_objectclass2name.3",
+    "share/man/man3/ldap_objectclass2str.3",
+    "share/man/man3/ldap_objectclass_free.3",
+    "share/man/man3/ldap_open.3",
+    "share/man/man3/ldap_parse_extended_result.3",
+    "share/man/man3/ldap_parse_intermediate.3",
+    "share/man/man3/ldap_parse_reference.3",
+    "share/man/man3/ldap_parse_result.3",
+    "share/man/man3/ldap_parse_sasl_bind_result.3",
+    "share/man/man3/ldap_parse_sort_control.3",
+    "share/man/man3/ldap_parse_vlv_control.3",
+    "share/man/man3/ldap_perror.3",
+    "share/man/man3/ldap_rename.3",
+    "share/man/man3/ldap_rename_s.3",
+    "share/man/man3/ldap_result.3",
+    "share/man/man3/ldap_result2error.3",
+    "share/man/man3/ldap_sasl_bind.3",
+    "share/man/man3/ldap_sasl_bind_s.3",
+    "share/man/man3/ldap_schema.3",
+    "share/man/man3/ldap_scherr2str.3",
+    "share/man/man3/ldap_search.3",
+    "share/man/man3/ldap_search_ext.3",
+    "share/man/man3/ldap_search_ext_s.3",
+    "share/man/man3/ldap_search_s.3",
+    "share/man/man3/ldap_search_st.3",
+    "share/man/man3/ldap_set_option.3",
+    "share/man/man3/ldap_set_rebind_proc.3",
+    "share/man/man3/ldap_set_urllist_proc.3",
+    "share/man/man3/ldap_simple_bind.3",
+    "share/man/man3/ldap_simple_bind_s.3",
+    "share/man/man3/ldap_sort.3",
+    "share/man/man3/ldap_sort_entries.3",
+    "share/man/man3/ldap_sort_strcasecmp.3",
+    "share/man/man3/ldap_sort_values.3",
+    "share/man/man3/ldap_start_tls.3",
+    "share/man/man3/ldap_start_tls_s.3",
+    "share/man/man3/ldap_str2attributetype.3",
+    "share/man/man3/ldap_str2dn.3",
+    "share/man/man3/ldap_str2matchingrule.3",
+    "share/man/man3/ldap_str2objectclass.3",
+    "share/man/man3/ldap_str2syntax.3",
+    "share/man/man3/ldap_strdup.3",
+    "share/man/man3/ldap_sync.3",
+    "share/man/man3/ldap_syntax2name.3",
+    "share/man/man3/ldap_syntax2str.3",
+    "share/man/man3/ldap_syntax_free.3",
+    "share/man/man3/ldap_tls.3",
+    "share/man/man3/ldap_tls_inplace.3",
+    "share/man/man3/ldap_unbind.3",
+    "share/man/man3/ldap_unbind_ext.3",
+    "share/man/man3/ldap_unbind_ext_s.3",
+    "share/man/man3/ldap_unbind_s.3",
+    "share/man/man3/ldap_url.3",
+    "share/man/man3/ldap_url_parse.3",
+    "share/man/man3/ldap_value_free.3",
+    "share/man/man3/ldap_value_free_len.3",
+    "share/man/man5/ldap.conf.5",
+    "share/man/man5/ldif.5",
+    "share/man/man5/lloadd.conf.5",
+    "share/man/man5/slapd-asyncmeta.5",
+    "share/man/man5/slapd-config.5",
+    "share/man/man5/slapd-dnssrv.5",
+    "share/man/man5/slapd-ldap.5",
+    "share/man/man5/slapd-ldif.5",
+    "share/man/man5/slapd-mdb.5",
+    "share/man/man5/slapd-meta.5",
+    "share/man/man5/slapd-monitor.5",
+    "share/man/man5/slapd-null.5",
+    "share/man/man5/slapd-passwd.5",
+    "share/man/man5/slapd-relay.5",
+    "share/man/man5/slapd-sock.5",
+    "share/man/man5/slapd-wt.5",
+    "share/man/man5/slapd.access.5",
+    "share/man/man5/slapd.backends.5",
+    "share/man/man5/slapd.conf.5",
+    "share/man/man5/slapd.overlays.5",
+    "share/man/man5/slapd.plugin.5",
+    "share/man/man5/slapo-accesslog.5",
+    "share/man/man5/slapo-auditlog.5",
+    "share/man/man5/slapo-autoca.5",
+    "share/man/man5/slapo-chain.5",
+    "share/man/man5/slapo-collect.5",
+    "share/man/man5/slapo-constraint.5",
+    "share/man/man5/slapo-dds.5",
+    "share/man/man5/slapo-deref.5",
+    "share/man/man5/slapo-dyngroup.5",
+    "share/man/man5/slapo-dynlist.5",
+    "share/man/man5/slapo-homedir.5",
+    "share/man/man5/slapo-memberof.5",
+    "share/man/man5/slapo-nestgroup.5",
+    "share/man/man5/slapo-otp.5",
+    "share/man/man5/slapo-pbind.5",
+    "share/man/man5/slapo-pcache.5",
+    "share/man/man5/slapo-ppolicy.5",
+    "share/man/man5/slapo-refint.5",
+    "share/man/man5/slapo-remoteauth.5",
+    "share/man/man5/slapo-retcode.5",
+    "share/man/man5/slapo-rwm.5",
+    "share/man/man5/slapo-sock.5",
+    "share/man/man5/slapo-sssvlv.5",
+    "share/man/man5/slapo-syncprov.5",
+    "share/man/man5/slapo-translucent.5",
+    "share/man/man5/slapo-unique.5",
+    "share/man/man5/slapo-valsort.5",
+    "share/man/man5/slappw-argon2.5",
+    "share/man/man8/lloadd.8",
+    "share/man/man8/slapacl.8",
+    "share/man/man8/slapadd.8",
+    "share/man/man8/slapauth.8",
+    "share/man/man8/slapcat.8",
+    "share/man/man8/slapd.8",
+    "share/man/man8/slapdn.8",
+    "share/man/man8/slapindex.8",
+    "share/man/man8/slapmodify.8",
+    "share/man/man8/slappasswd.8",
+    "share/man/man8/slapschema.8",
+    "share/man/man8/slaptest.8"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/ldapadd",
+        "path_type": "softlink",
+        "sha256": "1e1546122f81be608451bd9b335e14e040842c86c394a2bcd90b133e347b97e7",
+        "size_in_bytes": 323088
+      },
+      {
+        "_path": "bin/ldapcompare",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "09d2fec5735707b2ca622625555d03242180820112ab70e1395bbb72a9be484e",
+        "size_in_bytes": 302608,
+        "sha256_in_prefix": "a57b88d7727f240aa8f6b59c6d8f67680c4b237aeb2c15fd6907990e0bf05f6b"
+      },
+      {
+        "_path": "bin/ldapdelete",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "d1a5d7c76cd39e33e71b055622af97e9c893b51b824b42fe492401a1336825f3",
+        "size_in_bytes": 306736,
+        "sha256_in_prefix": "c73a59be355f582d0e5a0b0a6860e2c1314c4449fc1b4b937f12b9d1873c96d0"
+      },
+      {
+        "_path": "bin/ldapexop",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "ddf442d0fc4dc3100c4e4fc5256cab1a19e606910d587a98604356ae48e8aafd",
+        "size_in_bytes": 306704,
+        "sha256_in_prefix": "e7bb092731bb6b7daf5b7bf68803b00762da6eb3d77530870defeb8d4b2ca069"
+      },
+      {
+        "_path": "bin/ldapmodify",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "1e1546122f81be608451bd9b335e14e040842c86c394a2bcd90b133e347b97e7",
+        "size_in_bytes": 323088,
+        "sha256_in_prefix": "cfd4e0015b8326ad760992ec7c07ae5c111e492c211f8ba9d731986320dac567"
+      },
+      {
+        "_path": "bin/ldapmodrdn",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "549f0699a7e2bb805b9015c3f9d90372cf6d23cb7ffbe000cab79b695d648b30",
+        "size_in_bytes": 302608,
+        "sha256_in_prefix": "53e879d9740d9803ad4b660818cd44d6b1fa873efca8040f80740a452207d8e5"
+      },
+      {
+        "_path": "bin/ldappasswd",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "d25255f06a7cbdc5bca62d4182f8735c805f9f57cf72ae29f635797ca35b04c5",
+        "size_in_bytes": 302608,
+        "sha256_in_prefix": "ab491d27c460ffba8f3be4166a51b6a77f71ca0876a0d7858145c333780ea6bc"
+      },
+      {
+        "_path": "bin/ldapsearch",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "9ab6fe610402676cdc11e5217fe7cd4f943a71da5833103c19275d8b5204c3bf",
+        "size_in_bytes": 347696,
+        "sha256_in_prefix": "83ebb0ecd439e7cc1a10604d579bc2fa18f1d9627fbee325a9f71da0815848f5"
+      },
+      {
+        "_path": "bin/ldapurl",
+        "path_type": "hardlink",
+        "sha256": "8774fa02133538c0ecd9a40fc19cad3e34481e4f038c36c21816fae640375cd6",
+        "size_in_bytes": 68536,
+        "sha256_in_prefix": "8774fa02133538c0ecd9a40fc19cad3e34481e4f038c36c21816fae640375cd6"
+      },
+      {
+        "_path": "bin/ldapvc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "f7f33a96368a89dffce168a327e4c02bd317b0c22c144801a4c13ce1e0b1f59b",
+        "size_in_bytes": 306704,
+        "sha256_in_prefix": "a52c9a9e854f8c2107d77ba4a0a00acb643e2e2f5acb7b3d62334ae4cd5ea5a2"
+      },
+      {
+        "_path": "bin/ldapwhoami",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "6e0c870ada239177154a3baddbde7256e4ee83c37f8c7860742c988c6216be98",
+        "size_in_bytes": 302608,
+        "sha256_in_prefix": "4f82d164c28c3f312e425e6b78304164e6e77162bd00a17ff0ca0a9d0fb7ac1e"
+      },
+      {
+        "_path": "etc/openldap/ldap.conf",
+        "path_type": "hardlink",
+        "sha256": "ab6e6cc0dad4427497b607e42c7815e35691a5a42afa312ddb49996601a6ab80",
+        "size_in_bytes": 247,
+        "sha256_in_prefix": "ab6e6cc0dad4427497b607e42c7815e35691a5a42afa312ddb49996601a6ab80"
+      },
+      {
+        "_path": "etc/openldap/ldap.conf.default",
+        "path_type": "hardlink",
+        "sha256": "ab6e6cc0dad4427497b607e42c7815e35691a5a42afa312ddb49996601a6ab80",
+        "size_in_bytes": 247,
+        "sha256_in_prefix": "ab6e6cc0dad4427497b607e42c7815e35691a5a42afa312ddb49996601a6ab80"
+      },
+      {
+        "_path": "include/lber.h",
+        "path_type": "hardlink",
+        "sha256": "8c4ab6d41e686c22f7b2ba5426823bdab0c8973907c692520bc3d7febe4b6c5a",
+        "size_in_bytes": 15514,
+        "sha256_in_prefix": "8c4ab6d41e686c22f7b2ba5426823bdab0c8973907c692520bc3d7febe4b6c5a"
+      },
+      {
+        "_path": "include/lber_types.h",
+        "path_type": "hardlink",
+        "sha256": "700312616fade1a07e1c26210b292a45c0a45a5ab51c9bb5824a29e3323da1d6",
+        "size_in_bytes": 1468,
+        "sha256_in_prefix": "700312616fade1a07e1c26210b292a45c0a45a5ab51c9bb5824a29e3323da1d6"
+      },
+      {
+        "_path": "include/ldap.h",
+        "path_type": "hardlink",
+        "sha256": "fc8f81034095b4f4501d5fcec34dad9a3f5a9384c7ed89880c99412ec02e6c8c",
+        "size_in_bytes": 74327,
+        "sha256_in_prefix": "fc8f81034095b4f4501d5fcec34dad9a3f5a9384c7ed89880c99412ec02e6c8c"
+      },
+      {
+        "_path": "include/ldap_cdefs.h",
+        "path_type": "hardlink",
+        "sha256": "9e74158141c3cccae0e692e702b7834063c2f64edceb14a9e56101328fb3ae6b",
+        "size_in_bytes": 9466,
+        "sha256_in_prefix": "9e74158141c3cccae0e692e702b7834063c2f64edceb14a9e56101328fb3ae6b"
+      },
+      {
+        "_path": "include/ldap_features.h",
+        "path_type": "hardlink",
+        "sha256": "3989406cffdab51bad9fc05bd5e15dbae96eaf75efa8d57f3ecbbe857e63df9f",
+        "size_in_bytes": 1585,
+        "sha256_in_prefix": "3989406cffdab51bad9fc05bd5e15dbae96eaf75efa8d57f3ecbbe857e63df9f"
+      },
+      {
+        "_path": "include/ldap_schema.h",
+        "path_type": "hardlink",
+        "sha256": "0fb20ee736d39abef01ab08b619edc889f686e0a49bf6b63bb34b01a331d63d3",
+        "size_in_bytes": 9450,
+        "sha256_in_prefix": "0fb20ee736d39abef01ab08b619edc889f686e0a49bf6b63bb34b01a331d63d3"
+      },
+      {
+        "_path": "include/ldap_utf8.h",
+        "path_type": "hardlink",
+        "sha256": "ef0b81a8298b8a72ab92da9f7e6b830b215dd341dd21494615f6ee6d15bc2b66",
+        "size_in_bytes": 3468,
+        "sha256_in_prefix": "ef0b81a8298b8a72ab92da9f7e6b830b215dd341dd21494615f6ee6d15bc2b66"
+      },
+      {
+        "_path": "include/ldif.h",
+        "path_type": "hardlink",
+        "sha256": "fda4dad9598be6721d87249bb4468f7ccb67114f42eac2fb153734251cf428ff",
+        "size_in_bytes": 4793,
+        "sha256_in_prefix": "fda4dad9598be6721d87249bb4468f7ccb67114f42eac2fb153734251cf428ff"
+      },
+      {
+        "_path": "include/openldap.h",
+        "path_type": "hardlink",
+        "sha256": "8e0cc3ae3161567c9f7d5706df02c86a3885a4cc0a60fea442b822abb85f5f55",
+        "size_in_bytes": 1114,
+        "sha256_in_prefix": "8e0cc3ae3161567c9f7d5706df02c86a3885a4cc0a60fea442b822abb85f5f55"
+      },
+      {
+        "_path": "lib/liblber.a",
+        "path_type": "hardlink",
+        "sha256": "64739fc8ca8a1866b8934cc077bfd9d34afdbdcad43da59a025365d0c69c9123",
+        "size_in_bytes": 127722,
+        "sha256_in_prefix": "64739fc8ca8a1866b8934cc077bfd9d34afdbdcad43da59a025365d0c69c9123"
+      },
+      {
+        "_path": "lib/liblber.so",
+        "path_type": "softlink",
+        "sha256": "3e64fd1b53c41644900e1be62a07a7275f14b74b4a40b8f9b7e77dc2021ca981",
+        "size_in_bytes": 78832
+      },
+      {
+        "_path": "lib/liblber.so.2",
+        "path_type": "softlink",
+        "sha256": "3e64fd1b53c41644900e1be62a07a7275f14b74b4a40b8f9b7e77dc2021ca981",
+        "size_in_bytes": 78832
+      },
+      {
+        "_path": "lib/liblber.so.2.0.201",
+        "path_type": "hardlink",
+        "sha256": "3e64fd1b53c41644900e1be62a07a7275f14b74b4a40b8f9b7e77dc2021ca981",
+        "size_in_bytes": 78832,
+        "sha256_in_prefix": "3e64fd1b53c41644900e1be62a07a7275f14b74b4a40b8f9b7e77dc2021ca981"
+      },
+      {
+        "_path": "lib/libldap.a",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "f373c217e92cfdad56be21e811eec476a289056ab8614e40a2e7936231d944b0",
+        "size_in_bytes": 866086,
+        "sha256_in_prefix": "eae2c225c7b76e4e2b47d45934f9e9484fe33e375ae97f1418ff8e0302d86c5b"
+      },
+      {
+        "_path": "lib/libldap.so",
+        "path_type": "softlink",
+        "sha256": "7c47e179c22ff08100f7266ceb90d9e0855af14f9da9fed758a59f03bdb432eb",
+        "size_in_bytes": 463640
+      },
+      {
+        "_path": "lib/libldap.so.2",
+        "path_type": "softlink",
+        "sha256": "7c47e179c22ff08100f7266ceb90d9e0855af14f9da9fed758a59f03bdb432eb",
+        "size_in_bytes": 463640
+      },
+      {
+        "_path": "lib/libldap.so.2.0.201",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "7c47e179c22ff08100f7266ceb90d9e0855af14f9da9fed758a59f03bdb432eb",
+        "size_in_bytes": 463640,
+        "sha256_in_prefix": "ae02a5af6b55e98ef35f722d3712bc881834ecc5ba52e59f8ad28b085b9750f2"
+      },
+      {
+        "_path": "lib/pkgconfig/lber.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "f444309c411eb9ea9f4473fa9597b0d6441c88483678d72db468b4ece38a8d9a",
+        "size_in_bytes": 550,
+        "sha256_in_prefix": "4c0da6187732ef0dff187b2f184e6361f3c4c408f85e3b82a96376f5bc6a35d9"
+      },
+      {
+        "_path": "lib/pkgconfig/ldap.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8115b10f3a23d2176caf44437e6b5fb6b4a8a59298d6d9ee817697e218cd66ea",
+        "size_in_bytes": 588,
+        "sha256_in_prefix": "f73c4b20f0463435e27023a0393d1643f2ba84f126b5d5b1a0ca93e005d09b59"
+      },
+      {
+        "_path": "share/man/man1/ldapadd.1",
+        "path_type": "softlink",
+        "sha256": "7fdc9f900b37fe5b3d620d685dbe44f37c5d2175c47406394f2ac5eb7439fcea",
+        "size_in_bytes": 8931
+      },
+      {
+        "_path": "share/man/man1/ldapcompare.1",
+        "path_type": "hardlink",
+        "sha256": "4f14a7bf37f4172a8ef3774aeae85ecdb74aba674a1aab31b5be4ef3d0faa05e",
+        "size_in_bytes": 6466,
+        "sha256_in_prefix": "4f14a7bf37f4172a8ef3774aeae85ecdb74aba674a1aab31b5be4ef3d0faa05e"
+      },
+      {
+        "_path": "share/man/man1/ldapdelete.1",
+        "path_type": "hardlink",
+        "sha256": "c0f0e5fc9b2cd6bf115b0b548a80a451a00e4f65f946cec9dd4aedce9c888b25",
+        "size_in_bytes": 6503,
+        "sha256_in_prefix": "c0f0e5fc9b2cd6bf115b0b548a80a451a00e4f65f946cec9dd4aedce9c888b25"
+      },
+      {
+        "_path": "share/man/man1/ldapexop.1",
+        "path_type": "hardlink",
+        "sha256": "6d6818cb93482056b235c6bcf7f48c26a344fec79ce0e3dae960c091e4d26c62",
+        "size_in_bytes": 5950,
+        "sha256_in_prefix": "6d6818cb93482056b235c6bcf7f48c26a344fec79ce0e3dae960c091e4d26c62"
+      },
+      {
+        "_path": "share/man/man1/ldapmodify.1",
+        "path_type": "hardlink",
+        "sha256": "7fdc9f900b37fe5b3d620d685dbe44f37c5d2175c47406394f2ac5eb7439fcea",
+        "size_in_bytes": 8931,
+        "sha256_in_prefix": "7fdc9f900b37fe5b3d620d685dbe44f37c5d2175c47406394f2ac5eb7439fcea"
+      },
+      {
+        "_path": "share/man/man1/ldapmodrdn.1",
+        "path_type": "hardlink",
+        "sha256": "1ed7cd10c42a28a3f8a26f141b9ece3faa910ce8490558df3ddd0dae701dd96a",
+        "size_in_bytes": 6673,
+        "sha256_in_prefix": "1ed7cd10c42a28a3f8a26f141b9ece3faa910ce8490558df3ddd0dae701dd96a"
+      },
+      {
+        "_path": "share/man/man1/ldappasswd.1",
+        "path_type": "hardlink",
+        "sha256": "6afaaa711553359345af5365a667d41e6f123d8f98971629911f851c2d936a07",
+        "size_in_bytes": 5717,
+        "sha256_in_prefix": "6afaaa711553359345af5365a667d41e6f123d8f98971629911f851c2d936a07"
+      },
+      {
+        "_path": "share/man/man1/ldapsearch.1",
+        "path_type": "hardlink",
+        "sha256": "35d2fc84a120240205501645b1c7615bbaf7753a0ed79970a3724e9d08e0b33c",
+        "size_in_bytes": 14264,
+        "sha256_in_prefix": "35d2fc84a120240205501645b1c7615bbaf7753a0ed79970a3724e9d08e0b33c"
+      },
+      {
+        "_path": "share/man/man1/ldapurl.1",
+        "path_type": "hardlink",
+        "sha256": "7ae14dd4d020f5ed6cc9fc0af0f602e33ae46773bfde1e18ec5791c00667e185",
+        "size_in_bytes": 4151,
+        "sha256_in_prefix": "7ae14dd4d020f5ed6cc9fc0af0f602e33ae46773bfde1e18ec5791c00667e185"
+      },
+      {
+        "_path": "share/man/man1/ldapvc.1",
+        "path_type": "hardlink",
+        "sha256": "eeb6d9c6c1ce06be45f368ef6f741c41355cb7e59623331f1fe436cb8d06dfe2",
+        "size_in_bytes": 5571,
+        "sha256_in_prefix": "eeb6d9c6c1ce06be45f368ef6f741c41355cb7e59623331f1fe436cb8d06dfe2"
+      },
+      {
+        "_path": "share/man/man1/ldapwhoami.1",
+        "path_type": "hardlink",
+        "sha256": "cdb4dd3a9ecb2d4d10276df072a1b9f1f4bbaefc0348abe5c3d09f93fdd3aeeb",
+        "size_in_bytes": 4832,
+        "sha256_in_prefix": "cdb4dd3a9ecb2d4d10276df072a1b9f1f4bbaefc0348abe5c3d09f93fdd3aeeb"
+      },
+      {
+        "_path": "share/man/man3/ber_alloc_t.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_bvarray_add.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvarray_free.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvdup.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvecadd.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvecfree.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvfree.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvstr.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_bvstrdup.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_dupbv.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_first_element.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_flush.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_free.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/ber_get_bitstring.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_boolean.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_enum.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_int.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_next.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_null.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_stringa.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_get_stringb.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_next_element.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_peek_tag.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_printf.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_enum.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_int.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_null.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_ostring.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_seq.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_set.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_put_string.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_scanf.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_skip_tag.3",
+        "path_type": "softlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656
+      },
+      {
+        "_path": "share/man/man3/ber_start_set.3",
+        "path_type": "softlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285
+      },
+      {
+        "_path": "share/man/man3/ber_str2bv.3",
+        "path_type": "softlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528
+      },
+      {
+        "_path": "share/man/man3/lber-decode.3",
+        "path_type": "hardlink",
+        "sha256": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535",
+        "size_in_bytes": 12656,
+        "sha256_in_prefix": "78a54973cf801a4d6841dfc7de34cd35ec5fdbda2d051d6f69821091af32c535"
+      },
+      {
+        "_path": "share/man/man3/lber-encode.3",
+        "path_type": "hardlink",
+        "sha256": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8",
+        "size_in_bytes": 9285,
+        "sha256_in_prefix": "3a8e4aa893d0b46d7495101855130c96c29d59f4e22e96b531773ab2de0c31e8"
+      },
+      {
+        "_path": "share/man/man3/lber-memory.3",
+        "path_type": "hardlink",
+        "sha256": "a7a0f7c6a767515f0559d3f0737ef9a1b437375ae492bc6c56633bfb4d5142ac",
+        "size_in_bytes": 1558,
+        "sha256_in_prefix": "a7a0f7c6a767515f0559d3f0737ef9a1b437375ae492bc6c56633bfb4d5142ac"
+      },
+      {
+        "_path": "share/man/man3/lber-sockbuf.3",
+        "path_type": "hardlink",
+        "sha256": "c537982baefc2864dd0098cdc181e329841e3fcef99996005258c582a99f08a3",
+        "size_in_bytes": 5848,
+        "sha256_in_prefix": "c537982baefc2864dd0098cdc181e329841e3fcef99996005258c582a99f08a3"
+      },
+      {
+        "_path": "share/man/man3/lber-types.3",
+        "path_type": "hardlink",
+        "sha256": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596",
+        "size_in_bytes": 6528,
+        "sha256_in_prefix": "ceda03651cbfb9df2af1044cf058d032e7f30eadf55f04b0e4bc8aec94c62596"
+      },
+      {
+        "_path": "share/man/man3/ld_errno.3",
+        "path_type": "softlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684
+      },
+      {
+        "_path": "share/man/man3/ldap.3",
+        "path_type": "hardlink",
+        "sha256": "39db34692c070f1d4fd4ab7582d55198647e7173fe8fe12a5f2ebc366f9923f2",
+        "size_in_bytes": 9034,
+        "sha256_in_prefix": "39db34692c070f1d4fd4ab7582d55198647e7173fe8fe12a5f2ebc366f9923f2"
+      },
+      {
+        "_path": "share/man/man3/ldap_abandon.3",
+        "path_type": "hardlink",
+        "sha256": "179beb5a04f6fe09c6266d41b5aff87b45b7398c13f6b009f752b6e02ac92a0f",
+        "size_in_bytes": 2341,
+        "sha256_in_prefix": "179beb5a04f6fe09c6266d41b5aff87b45b7398c13f6b009f752b6e02ac92a0f"
+      },
+      {
+        "_path": "share/man/man3/ldap_abandon_ext.3",
+        "path_type": "softlink",
+        "sha256": "179beb5a04f6fe09c6266d41b5aff87b45b7398c13f6b009f752b6e02ac92a0f",
+        "size_in_bytes": 2341
+      },
+      {
+        "_path": "share/man/man3/ldap_add.3",
+        "path_type": "hardlink",
+        "sha256": "6dc7c155c6fb3442f31dc291951d413d6c0b097131ea603b5815fe1b8c4caa58",
+        "size_in_bytes": 2706,
+        "sha256_in_prefix": "6dc7c155c6fb3442f31dc291951d413d6c0b097131ea603b5815fe1b8c4caa58"
+      },
+      {
+        "_path": "share/man/man3/ldap_add_ext.3",
+        "path_type": "softlink",
+        "sha256": "6dc7c155c6fb3442f31dc291951d413d6c0b097131ea603b5815fe1b8c4caa58",
+        "size_in_bytes": 2706
+      },
+      {
+        "_path": "share/man/man3/ldap_add_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "6dc7c155c6fb3442f31dc291951d413d6c0b097131ea603b5815fe1b8c4caa58",
+        "size_in_bytes": 2706
+      },
+      {
+        "_path": "share/man/man3/ldap_add_s.3",
+        "path_type": "softlink",
+        "sha256": "6dc7c155c6fb3442f31dc291951d413d6c0b097131ea603b5815fe1b8c4caa58",
+        "size_in_bytes": 2706
+      },
+      {
+        "_path": "share/man/man3/ldap_attributetype2name.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_attributetype2str.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_attributetype_free.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_bind.3",
+        "path_type": "hardlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098,
+        "sha256_in_prefix": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64"
+      },
+      {
+        "_path": "share/man/man3/ldap_bind_s.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_compare.3",
+        "path_type": "hardlink",
+        "sha256": "89fd0bdc1101af830059a6295920ae346f72568d407e41a392895590e5b5dc6d",
+        "size_in_bytes": 2779,
+        "sha256_in_prefix": "89fd0bdc1101af830059a6295920ae346f72568d407e41a392895590e5b5dc6d"
+      },
+      {
+        "_path": "share/man/man3/ldap_compare_ext.3",
+        "path_type": "softlink",
+        "sha256": "89fd0bdc1101af830059a6295920ae346f72568d407e41a392895590e5b5dc6d",
+        "size_in_bytes": 2779
+      },
+      {
+        "_path": "share/man/man3/ldap_compare_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "89fd0bdc1101af830059a6295920ae346f72568d407e41a392895590e5b5dc6d",
+        "size_in_bytes": 2779
+      },
+      {
+        "_path": "share/man/man3/ldap_compare_s.3",
+        "path_type": "softlink",
+        "sha256": "89fd0bdc1101af830059a6295920ae346f72568d407e41a392895590e5b5dc6d",
+        "size_in_bytes": 2779
+      },
+      {
+        "_path": "share/man/man3/ldap_control_create.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_control_dup.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_control_find.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_control_free.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_controls.3",
+        "path_type": "hardlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999,
+        "sha256_in_prefix": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd"
+      },
+      {
+        "_path": "share/man/man3/ldap_controls_dup.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_controls_free.3",
+        "path_type": "softlink",
+        "sha256": "24ffcdad7107763084a6f8848dc0aab28a0e24ddd028a55be6ea1e55101b8edd",
+        "size_in_bytes": 2999
+      },
+      {
+        "_path": "share/man/man3/ldap_count_entries.3",
+        "path_type": "softlink",
+        "sha256": "a3f13580c27bad245aa44c5b850ecd31bafc3cddb4242be65f270bcad9e52395",
+        "size_in_bytes": 2404
+      },
+      {
+        "_path": "share/man/man3/ldap_count_messages.3",
+        "path_type": "softlink",
+        "sha256": "00ab51d4fb1f4c169100d0d922e9e5bb29e1abdea6a6f385eb573819bf914557",
+        "size_in_bytes": 2633
+      },
+      {
+        "_path": "share/man/man3/ldap_count_references.3",
+        "path_type": "softlink",
+        "sha256": "79eaf9d2fea4d1b67b0c5d2fd1f2987ffd7844631034125814a0eeeaecc438e1",
+        "size_in_bytes": 2343
+      },
+      {
+        "_path": "share/man/man3/ldap_count_values.3",
+        "path_type": "softlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786
+      },
+      {
+        "_path": "share/man/man3/ldap_count_values_len.3",
+        "path_type": "softlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786
+      },
+      {
+        "_path": "share/man/man3/ldap_dcedn2dn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_delete.3",
+        "path_type": "hardlink",
+        "sha256": "d40c7eb9750c5eb8c5a99c5ec0d276df3cfce50964aefbe31e67ade462cdea59",
+        "size_in_bytes": 2545,
+        "sha256_in_prefix": "d40c7eb9750c5eb8c5a99c5ec0d276df3cfce50964aefbe31e67ade462cdea59"
+      },
+      {
+        "_path": "share/man/man3/ldap_delete_ext.3",
+        "path_type": "softlink",
+        "sha256": "d40c7eb9750c5eb8c5a99c5ec0d276df3cfce50964aefbe31e67ade462cdea59",
+        "size_in_bytes": 2545
+      },
+      {
+        "_path": "share/man/man3/ldap_delete_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "d40c7eb9750c5eb8c5a99c5ec0d276df3cfce50964aefbe31e67ade462cdea59",
+        "size_in_bytes": 2545
+      },
+      {
+        "_path": "share/man/man3/ldap_delete_s.3",
+        "path_type": "softlink",
+        "sha256": "d40c7eb9750c5eb8c5a99c5ec0d276df3cfce50964aefbe31e67ade462cdea59",
+        "size_in_bytes": 2545
+      },
+      {
+        "_path": "share/man/man3/ldap_destroy.3",
+        "path_type": "softlink",
+        "sha256": "f80122c56d5258e869b287c39318e72f3a3db0f209d819375806ebb11f7df094",
+        "size_in_bytes": 3606
+      },
+      {
+        "_path": "share/man/man3/ldap_dn2ad_canonical.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_dn2dcedn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_dn2str.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_dn2ufn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_dnfree.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_dup.3",
+        "path_type": "hardlink",
+        "sha256": "f80122c56d5258e869b287c39318e72f3a3db0f209d819375806ebb11f7df094",
+        "size_in_bytes": 3606,
+        "sha256_in_prefix": "f80122c56d5258e869b287c39318e72f3a3db0f209d819375806ebb11f7df094"
+      },
+      {
+        "_path": "share/man/man3/ldap_err2string.3",
+        "path_type": "softlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684
+      },
+      {
+        "_path": "share/man/man3/ldap_errlist.3",
+        "path_type": "softlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684
+      },
+      {
+        "_path": "share/man/man3/ldap_error.3",
+        "path_type": "hardlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684,
+        "sha256_in_prefix": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492"
+      },
+      {
+        "_path": "share/man/man3/ldap_explode_dn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_explode_rdn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_extended_operation.3",
+        "path_type": "hardlink",
+        "sha256": "ec12529b8ef0d16ff5440e4a507f0e982204785c9a09fc4da2d02eb46ccc6e9a",
+        "size_in_bytes": 2528,
+        "sha256_in_prefix": "ec12529b8ef0d16ff5440e4a507f0e982204785c9a09fc4da2d02eb46ccc6e9a"
+      },
+      {
+        "_path": "share/man/man3/ldap_extended_operation_s.3",
+        "path_type": "softlink",
+        "sha256": "ec12529b8ef0d16ff5440e4a507f0e982204785c9a09fc4da2d02eb46ccc6e9a",
+        "size_in_bytes": 2528
+      },
+      {
+        "_path": "share/man/man3/ldap_first_attribute.3",
+        "path_type": "hardlink",
+        "sha256": "8182b03ea2a9429b7825bf8ce6972181c0ef5cc29a0f67ce2bbd0f8436cbf5fe",
+        "size_in_bytes": 3204,
+        "sha256_in_prefix": "8182b03ea2a9429b7825bf8ce6972181c0ef5cc29a0f67ce2bbd0f8436cbf5fe"
+      },
+      {
+        "_path": "share/man/man3/ldap_first_entry.3",
+        "path_type": "hardlink",
+        "sha256": "a3f13580c27bad245aa44c5b850ecd31bafc3cddb4242be65f270bcad9e52395",
+        "size_in_bytes": 2404,
+        "sha256_in_prefix": "a3f13580c27bad245aa44c5b850ecd31bafc3cddb4242be65f270bcad9e52395"
+      },
+      {
+        "_path": "share/man/man3/ldap_first_message.3",
+        "path_type": "hardlink",
+        "sha256": "00ab51d4fb1f4c169100d0d922e9e5bb29e1abdea6a6f385eb573819bf914557",
+        "size_in_bytes": 2633,
+        "sha256_in_prefix": "00ab51d4fb1f4c169100d0d922e9e5bb29e1abdea6a6f385eb573819bf914557"
+      },
+      {
+        "_path": "share/man/man3/ldap_first_reference.3",
+        "path_type": "hardlink",
+        "sha256": "79eaf9d2fea4d1b67b0c5d2fd1f2987ffd7844631034125814a0eeeaecc438e1",
+        "size_in_bytes": 2343,
+        "sha256_in_prefix": "79eaf9d2fea4d1b67b0c5d2fd1f2987ffd7844631034125814a0eeeaecc438e1"
+      },
+      {
+        "_path": "share/man/man3/ldap_free_urldesc.3",
+        "path_type": "softlink",
+        "sha256": "5278fd089cbf90e53bdcabd5d9700a1c262da8e2acfc98c22aef19b2302046a0",
+        "size_in_bytes": 3091
+      },
+      {
+        "_path": "share/man/man3/ldap_get_attribute_ber.3",
+        "path_type": "softlink",
+        "sha256": "8182b03ea2a9429b7825bf8ce6972181c0ef5cc29a0f67ce2bbd0f8436cbf5fe",
+        "size_in_bytes": 3204
+      },
+      {
+        "_path": "share/man/man3/ldap_get_dn.3",
+        "path_type": "hardlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763,
+        "sha256_in_prefix": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17"
+      },
+      {
+        "_path": "share/man/man3/ldap_get_option.3",
+        "path_type": "hardlink",
+        "sha256": "16f51410c9488cb4b0dd0b57f57c331edd376ba72b8177408c5705c9a2a33364",
+        "size_in_bytes": 24455,
+        "sha256_in_prefix": "16f51410c9488cb4b0dd0b57f57c331edd376ba72b8177408c5705c9a2a33364"
+      },
+      {
+        "_path": "share/man/man3/ldap_get_values.3",
+        "path_type": "hardlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786,
+        "sha256_in_prefix": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a"
+      },
+      {
+        "_path": "share/man/man3/ldap_get_values_len.3",
+        "path_type": "softlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786
+      },
+      {
+        "_path": "share/man/man3/ldap_init.3",
+        "path_type": "softlink",
+        "sha256": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535",
+        "size_in_bytes": 6336
+      },
+      {
+        "_path": "share/man/man3/ldap_init_fd.3",
+        "path_type": "softlink",
+        "sha256": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535",
+        "size_in_bytes": 6336
+      },
+      {
+        "_path": "share/man/man3/ldap_initialize.3",
+        "path_type": "softlink",
+        "sha256": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535",
+        "size_in_bytes": 6336
+      },
+      {
+        "_path": "share/man/man3/ldap_install_tls.3",
+        "path_type": "softlink",
+        "sha256": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249",
+        "size_in_bytes": 1689
+      },
+      {
+        "_path": "share/man/man3/ldap_is_ldap_url.3",
+        "path_type": "softlink",
+        "sha256": "5278fd089cbf90e53bdcabd5d9700a1c262da8e2acfc98c22aef19b2302046a0",
+        "size_in_bytes": 3091
+      },
+      {
+        "_path": "share/man/man3/ldap_matchingrule2name.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_matchingrule2str.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_matchingrule_free.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_memalloc.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_memcalloc.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_memfree.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_memory.3",
+        "path_type": "hardlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578,
+        "sha256_in_prefix": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf"
+      },
+      {
+        "_path": "share/man/man3/ldap_memrealloc.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_memvfree.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_modify.3",
+        "path_type": "hardlink",
+        "sha256": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c",
+        "size_in_bytes": 4422,
+        "sha256_in_prefix": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c"
+      },
+      {
+        "_path": "share/man/man3/ldap_modify_ext.3",
+        "path_type": "softlink",
+        "sha256": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c",
+        "size_in_bytes": 4422
+      },
+      {
+        "_path": "share/man/man3/ldap_modify_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c",
+        "size_in_bytes": 4422
+      },
+      {
+        "_path": "share/man/man3/ldap_modify_s.3",
+        "path_type": "softlink",
+        "sha256": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c",
+        "size_in_bytes": 4422
+      },
+      {
+        "_path": "share/man/man3/ldap_modrdn.3",
+        "path_type": "hardlink",
+        "sha256": "68c05ac784baa83bd3324e3b90f6f2d91efb9310d55f0bd11ab4fa5e7c0113ff",
+        "size_in_bytes": 2314,
+        "sha256_in_prefix": "68c05ac784baa83bd3324e3b90f6f2d91efb9310d55f0bd11ab4fa5e7c0113ff"
+      },
+      {
+        "_path": "share/man/man3/ldap_modrdn2.3",
+        "path_type": "softlink",
+        "sha256": "68c05ac784baa83bd3324e3b90f6f2d91efb9310d55f0bd11ab4fa5e7c0113ff",
+        "size_in_bytes": 2314
+      },
+      {
+        "_path": "share/man/man3/ldap_modrdn2_s.3",
+        "path_type": "softlink",
+        "sha256": "68c05ac784baa83bd3324e3b90f6f2d91efb9310d55f0bd11ab4fa5e7c0113ff",
+        "size_in_bytes": 2314
+      },
+      {
+        "_path": "share/man/man3/ldap_modrdn_s.3",
+        "path_type": "softlink",
+        "sha256": "68c05ac784baa83bd3324e3b90f6f2d91efb9310d55f0bd11ab4fa5e7c0113ff",
+        "size_in_bytes": 2314
+      },
+      {
+        "_path": "share/man/man3/ldap_mods_free.3",
+        "path_type": "softlink",
+        "sha256": "243c5f59acbc95da23cb466ae38db2359a48dd5b995d07be5d12073534bfd64c",
+        "size_in_bytes": 4422
+      },
+      {
+        "_path": "share/man/man3/ldap_msgfree.3",
+        "path_type": "softlink",
+        "sha256": "3b2a68c36c42d59155b205ed757342915839727c3cd877aad2f3e5f6a309995f",
+        "size_in_bytes": 4933
+      },
+      {
+        "_path": "share/man/man3/ldap_msgid.3",
+        "path_type": "softlink",
+        "sha256": "3b2a68c36c42d59155b205ed757342915839727c3cd877aad2f3e5f6a309995f",
+        "size_in_bytes": 4933
+      },
+      {
+        "_path": "share/man/man3/ldap_msgtype.3",
+        "path_type": "softlink",
+        "sha256": "3b2a68c36c42d59155b205ed757342915839727c3cd877aad2f3e5f6a309995f",
+        "size_in_bytes": 4933
+      },
+      {
+        "_path": "share/man/man3/ldap_next_attribute.3",
+        "path_type": "softlink",
+        "sha256": "8182b03ea2a9429b7825bf8ce6972181c0ef5cc29a0f67ce2bbd0f8436cbf5fe",
+        "size_in_bytes": 3204
+      },
+      {
+        "_path": "share/man/man3/ldap_next_entry.3",
+        "path_type": "softlink",
+        "sha256": "a3f13580c27bad245aa44c5b850ecd31bafc3cddb4242be65f270bcad9e52395",
+        "size_in_bytes": 2404
+      },
+      {
+        "_path": "share/man/man3/ldap_next_message.3",
+        "path_type": "softlink",
+        "sha256": "00ab51d4fb1f4c169100d0d922e9e5bb29e1abdea6a6f385eb573819bf914557",
+        "size_in_bytes": 2633
+      },
+      {
+        "_path": "share/man/man3/ldap_next_reference.3",
+        "path_type": "softlink",
+        "sha256": "79eaf9d2fea4d1b67b0c5d2fd1f2987ffd7844631034125814a0eeeaecc438e1",
+        "size_in_bytes": 2343
+      },
+      {
+        "_path": "share/man/man3/ldap_objectclass2name.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_objectclass2str.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_objectclass_free.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_open.3",
+        "path_type": "hardlink",
+        "sha256": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535",
+        "size_in_bytes": 6336,
+        "sha256_in_prefix": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535"
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_extended_result.3",
+        "path_type": "softlink",
+        "sha256": "3d28edb9661508e19b6f0f3f03f290ed783115d1344d88832bb5b3b89fae6a87",
+        "size_in_bytes": 4334
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_intermediate.3",
+        "path_type": "softlink",
+        "sha256": "3d28edb9661508e19b6f0f3f03f290ed783115d1344d88832bb5b3b89fae6a87",
+        "size_in_bytes": 4334
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_reference.3",
+        "path_type": "hardlink",
+        "sha256": "5c3fd9d1e1e54f1641f50f69b95781a1600920e4847876d3d9372bf76ca96a54",
+        "size_in_bytes": 2343,
+        "sha256_in_prefix": "5c3fd9d1e1e54f1641f50f69b95781a1600920e4847876d3d9372bf76ca96a54"
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_result.3",
+        "path_type": "hardlink",
+        "sha256": "3d28edb9661508e19b6f0f3f03f290ed783115d1344d88832bb5b3b89fae6a87",
+        "size_in_bytes": 4334,
+        "sha256_in_prefix": "3d28edb9661508e19b6f0f3f03f290ed783115d1344d88832bb5b3b89fae6a87"
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_sasl_bind_result.3",
+        "path_type": "softlink",
+        "sha256": "3d28edb9661508e19b6f0f3f03f290ed783115d1344d88832bb5b3b89fae6a87",
+        "size_in_bytes": 4334
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_sort_control.3",
+        "path_type": "hardlink",
+        "sha256": "710a4065acfa2d106d659f7599f4b89b941a64bdea721c6ce6daf3a07145fb6f",
+        "size_in_bytes": 1677,
+        "sha256_in_prefix": "710a4065acfa2d106d659f7599f4b89b941a64bdea721c6ce6daf3a07145fb6f"
+      },
+      {
+        "_path": "share/man/man3/ldap_parse_vlv_control.3",
+        "path_type": "hardlink",
+        "sha256": "c951faf6a3e4053023170b866a524a6e370e5b66d4db61c7d8d458f06e011659",
+        "size_in_bytes": 2340,
+        "sha256_in_prefix": "c951faf6a3e4053023170b866a524a6e370e5b66d4db61c7d8d458f06e011659"
+      },
+      {
+        "_path": "share/man/man3/ldap_perror.3",
+        "path_type": "softlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684
+      },
+      {
+        "_path": "share/man/man3/ldap_rename.3",
+        "path_type": "hardlink",
+        "sha256": "d0d22f4e4ea8a382a4c1471e4cd9499a36037ecff88b4b7aa90728c71f6bba1b",
+        "size_in_bytes": 2691,
+        "sha256_in_prefix": "d0d22f4e4ea8a382a4c1471e4cd9499a36037ecff88b4b7aa90728c71f6bba1b"
+      },
+      {
+        "_path": "share/man/man3/ldap_rename_s.3",
+        "path_type": "softlink",
+        "sha256": "d0d22f4e4ea8a382a4c1471e4cd9499a36037ecff88b4b7aa90728c71f6bba1b",
+        "size_in_bytes": 2691
+      },
+      {
+        "_path": "share/man/man3/ldap_result.3",
+        "path_type": "hardlink",
+        "sha256": "3b2a68c36c42d59155b205ed757342915839727c3cd877aad2f3e5f6a309995f",
+        "size_in_bytes": 4933,
+        "sha256_in_prefix": "3b2a68c36c42d59155b205ed757342915839727c3cd877aad2f3e5f6a309995f"
+      },
+      {
+        "_path": "share/man/man3/ldap_result2error.3",
+        "path_type": "softlink",
+        "sha256": "c0279beb59f327a8388e74bd7e799841a149e63c41702c4d352e638fbe9dc492",
+        "size_in_bytes": 6684
+      },
+      {
+        "_path": "share/man/man3/ldap_sasl_bind.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_sasl_bind_s.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_schema.3",
+        "path_type": "hardlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990,
+        "sha256_in_prefix": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f"
+      },
+      {
+        "_path": "share/man/man3/ldap_scherr2str.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_search.3",
+        "path_type": "hardlink",
+        "sha256": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8",
+        "size_in_bytes": 5705,
+        "sha256_in_prefix": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8"
+      },
+      {
+        "_path": "share/man/man3/ldap_search_ext.3",
+        "path_type": "softlink",
+        "sha256": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8",
+        "size_in_bytes": 5705
+      },
+      {
+        "_path": "share/man/man3/ldap_search_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8",
+        "size_in_bytes": 5705
+      },
+      {
+        "_path": "share/man/man3/ldap_search_s.3",
+        "path_type": "softlink",
+        "sha256": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8",
+        "size_in_bytes": 5705
+      },
+      {
+        "_path": "share/man/man3/ldap_search_st.3",
+        "path_type": "softlink",
+        "sha256": "4bcce01fb4e1400ae338bfb5a69bcf1c5eaa5ee6fa660c01d733230a35ce19e8",
+        "size_in_bytes": 5705
+      },
+      {
+        "_path": "share/man/man3/ldap_set_option.3",
+        "path_type": "softlink",
+        "sha256": "16f51410c9488cb4b0dd0b57f57c331edd376ba72b8177408c5705c9a2a33364",
+        "size_in_bytes": 24455
+      },
+      {
+        "_path": "share/man/man3/ldap_set_rebind_proc.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_set_urllist_proc.3",
+        "path_type": "softlink",
+        "sha256": "5c38b80a05a7988e8b13e2d49ae8ef17c05bb591636a27e7f5fedd2ac10fc535",
+        "size_in_bytes": 6336
+      },
+      {
+        "_path": "share/man/man3/ldap_simple_bind.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_simple_bind_s.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_sort.3",
+        "path_type": "hardlink",
+        "sha256": "6a1d15dae1f43ee62a0d3f9ba6d169598b7f6b9c5555551ccba5872371b16556",
+        "size_in_bytes": 1248,
+        "sha256_in_prefix": "6a1d15dae1f43ee62a0d3f9ba6d169598b7f6b9c5555551ccba5872371b16556"
+      },
+      {
+        "_path": "share/man/man3/ldap_sort_entries.3",
+        "path_type": "softlink",
+        "sha256": "6a1d15dae1f43ee62a0d3f9ba6d169598b7f6b9c5555551ccba5872371b16556",
+        "size_in_bytes": 1248
+      },
+      {
+        "_path": "share/man/man3/ldap_sort_strcasecmp.3",
+        "path_type": "softlink",
+        "sha256": "6a1d15dae1f43ee62a0d3f9ba6d169598b7f6b9c5555551ccba5872371b16556",
+        "size_in_bytes": 1248
+      },
+      {
+        "_path": "share/man/man3/ldap_sort_values.3",
+        "path_type": "softlink",
+        "sha256": "6a1d15dae1f43ee62a0d3f9ba6d169598b7f6b9c5555551ccba5872371b16556",
+        "size_in_bytes": 1248
+      },
+      {
+        "_path": "share/man/man3/ldap_start_tls.3",
+        "path_type": "softlink",
+        "sha256": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249",
+        "size_in_bytes": 1689
+      },
+      {
+        "_path": "share/man/man3/ldap_start_tls_s.3",
+        "path_type": "softlink",
+        "sha256": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249",
+        "size_in_bytes": 1689
+      },
+      {
+        "_path": "share/man/man3/ldap_str2attributetype.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_str2dn.3",
+        "path_type": "softlink",
+        "sha256": "ca10cfdc691a8fe4e6610a05ca2f824fe0322ed6a05f4394ddcbd3a097623b17",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "share/man/man3/ldap_str2matchingrule.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_str2objectclass.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_str2syntax.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_strdup.3",
+        "path_type": "softlink",
+        "sha256": "45808e4d4f0cd983386f5a1ba3ed3a9f781bce20dd02e82b1edb0f971315b4cf",
+        "size_in_bytes": 1578
+      },
+      {
+        "_path": "share/man/man3/ldap_sync.3",
+        "path_type": "hardlink",
+        "sha256": "30b1f38d3ae74a8daea5fe7062ea8e985d70474f3848b01e176ce0818b0fb31d",
+        "size_in_bytes": 9734,
+        "sha256_in_prefix": "30b1f38d3ae74a8daea5fe7062ea8e985d70474f3848b01e176ce0818b0fb31d"
+      },
+      {
+        "_path": "share/man/man3/ldap_syntax2name.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_syntax2str.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_syntax_free.3",
+        "path_type": "softlink",
+        "sha256": "6814fdbac3f1c63466e9b1f1b4f3de0fb0d0e296921d802e8c670133b4be655f",
+        "size_in_bytes": 8990
+      },
+      {
+        "_path": "share/man/man3/ldap_tls.3",
+        "path_type": "hardlink",
+        "sha256": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249",
+        "size_in_bytes": 1689,
+        "sha256_in_prefix": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249"
+      },
+      {
+        "_path": "share/man/man3/ldap_tls_inplace.3",
+        "path_type": "softlink",
+        "sha256": "2aab35880436e89b26daa5abe6cb9305d2c17d34d31f05857687b350ba68d249",
+        "size_in_bytes": 1689
+      },
+      {
+        "_path": "share/man/man3/ldap_unbind.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_unbind_ext.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_unbind_ext_s.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_unbind_s.3",
+        "path_type": "softlink",
+        "sha256": "d8f2e40612dc7e1d0c5194ce2489fb6bb31587d64432cc7cd84d57f3c4276d64",
+        "size_in_bytes": 12098
+      },
+      {
+        "_path": "share/man/man3/ldap_url.3",
+        "path_type": "hardlink",
+        "sha256": "5278fd089cbf90e53bdcabd5d9700a1c262da8e2acfc98c22aef19b2302046a0",
+        "size_in_bytes": 3091,
+        "sha256_in_prefix": "5278fd089cbf90e53bdcabd5d9700a1c262da8e2acfc98c22aef19b2302046a0"
+      },
+      {
+        "_path": "share/man/man3/ldap_url_parse.3",
+        "path_type": "softlink",
+        "sha256": "5278fd089cbf90e53bdcabd5d9700a1c262da8e2acfc98c22aef19b2302046a0",
+        "size_in_bytes": 3091
+      },
+      {
+        "_path": "share/man/man3/ldap_value_free.3",
+        "path_type": "softlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786
+      },
+      {
+        "_path": "share/man/man3/ldap_value_free_len.3",
+        "path_type": "softlink",
+        "sha256": "e2ddd2e90697e111a05fd779c7a3dd867105ba12dc282ee04a13142059e64b8a",
+        "size_in_bytes": 2786
+      },
+      {
+        "_path": "share/man/man5/ldap.conf.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c4da51bf3a7c6b0cca86c4a0d6433dfba8255cf491f8f65fd345bf96644532fb",
+        "size_in_bytes": 18041,
+        "sha256_in_prefix": "662627fb4aa9320e8211f4f17fc528b35648c06940b32f6b88910db505807ed7"
+      },
+      {
+        "_path": "share/man/man5/ldif.5",
+        "path_type": "hardlink",
+        "sha256": "042cb6a6604e10dd14a6dafd98d567cf29595415ff20c60081743fdb330f9d52",
+        "size_in_bytes": 6728,
+        "sha256_in_prefix": "042cb6a6604e10dd14a6dafd98d567cf29595415ff20c60081743fdb330f9d52"
+      },
+      {
+        "_path": "share/man/man5/lloadd.conf.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9cfd44ba4d19d52be2ec9284f28c08cec87f2ccc3b1db64f6d1ee545b4df898b",
+        "size_in_bytes": 31154,
+        "sha256_in_prefix": "50428fe58de938308d40e2913dc39c718b0817208544f5d48cea68a95f1261f3"
+      },
+      {
+        "_path": "share/man/man5/slapd-asyncmeta.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "5e1432ddb35fa344df61ad53ee6bd71b5b8714a2d88dac3aca2b7d9c20d55f9d",
+        "size_in_bytes": 18700,
+        "sha256_in_prefix": "6665707c75fbc252324368459d27d0785c2ffc1c897acb814d33218c1990ee8e"
+      },
+      {
+        "_path": "share/man/man5/slapd-config.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ee73e1d66777441879ec8d77559252ca289beb22280944578b306a083e49f1d1",
+        "size_in_bytes": 80015,
+        "sha256_in_prefix": "226272b4bf6d93cd1111042ab6c3416ba7e7bc3f9dc109ba84784c59c6aa893a"
+      },
+      {
+        "_path": "share/man/man5/slapd-dnssrv.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "db523bf151da33ede428ad143c07b6dec7f22e4b4e9d5da33e64beda8e160f47",
+        "size_in_bytes": 2101,
+        "sha256_in_prefix": "026abe957c06d9b335599c15659aff1e84e6aa1eb3df647a7fd305fe0d5e7617"
+      },
+      {
+        "_path": "share/man/man5/slapd-ldap.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "65439977799ffa5c5156e02f315999cd3729b1a938e935ec13241c42858f6c4c",
+        "size_in_bytes": 22491,
+        "sha256_in_prefix": "f162d8a96f3dd53f2ff6ca706362e53a2f72f57463186d9d6c9f352e26cc8341"
+      },
+      {
+        "_path": "share/man/man5/slapd-ldif.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7827e6d725159f1ce2af87d409f74a1a893c6f7f615b353980f5197f67cf5ff2",
+        "size_in_bytes": 2090,
+        "sha256_in_prefix": "7ba8b9b5f709fa2a4a687e5efd9b53553c8347092cf7f414b7437848c15179a3"
+      },
+      {
+        "_path": "share/man/man5/slapd-mdb.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "777beb143a00e37564021d1057e53f08a733a1d52800102faf884e270cb21555",
+        "size_in_bytes": 10757,
+        "sha256_in_prefix": "0acf48abd0624e8bacebe29862b965e86fd9f0394fc2af5814902bb0f531fa0e"
+      },
+      {
+        "_path": "share/man/man5/slapd-meta.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e7d5b3603966ff0fe60e107fbb33d83525f073c20132f4a4944addcd815abcfc",
+        "size_in_bytes": 46860,
+        "sha256_in_prefix": "26e247a2c7261e4ca619d0822c758eefb7093198950339526dcd3539fe486bc9"
+      },
+      {
+        "_path": "share/man/man5/slapd-monitor.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8b64ade44a784cb560d9b583e0ffb7d78a9b38e1fc873da75a56624ff627588d",
+        "size_in_bytes": 3805,
+        "sha256_in_prefix": "fc0cace0464c90136830e6863f971b1f762c6b1b6a4bd8d99c6ed0e8783adaea"
+      },
+      {
+        "_path": "share/man/man5/slapd-null.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "70ce27a51b80965d42c60ab0de4810f9e184214118ba1eaa36b019da88fe3c5f",
+        "size_in_bytes": 2196,
+        "sha256_in_prefix": "2144c00b03d6bad7a90ae30b297da000e0eee371a3d26d892f4f8c9207ed474c"
+      },
+      {
+        "_path": "share/man/man5/slapd-passwd.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "51adb68990d7d67233a4ad0f2fb8f5b3e7c716a127e3146fa5861b321647bb97",
+        "size_in_bytes": 2022,
+        "sha256_in_prefix": "4c3f1bcc7e0dfe97b7c3608bae99cc7b652edb0947cc681d8e0dd9cf3970746e"
+      },
+      {
+        "_path": "share/man/man5/slapd-relay.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ff99b689461525a2f398482f7cfa3d372b1d3b680e3ad0a7b47dd3c3e6c863e3",
+        "size_in_bytes": 6943,
+        "sha256_in_prefix": "2b5397fa93c6fc9ca81412edf8221e60fa9f24fe7b229ba71230dbc8bd14c8d0"
+      },
+      {
+        "_path": "share/man/man5/slapd-sock.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ca73be2c6e00280077b458258aa85776f3c11fabb1acf892bc94664d0e7f5d1a",
+        "size_in_bytes": 8265,
+        "sha256_in_prefix": "68b644ac8eebd6d947c75036f337607bdac495bf26fe1907e5c7c803ec73dad3"
+      },
+      {
+        "_path": "share/man/man5/slapd-wt.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3eb88743d823ecf02a3fba1f254334eb27069eccd443c8aba6e1f8d2c91eaf0f",
+        "size_in_bytes": 3637,
+        "sha256_in_prefix": "db01f9a081152f7873be5491e34124d8ab5a22c26916875dfe89c0a983923b92"
+      },
+      {
+        "_path": "share/man/man5/slapd.access.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b1c004e5b11c34242f97b8568138bece2f3c64ec0555e76f74ceb8b7ba2593b5",
+        "size_in_bytes": 30930,
+        "sha256_in_prefix": "4e97173930eda7c638f5075005d75188f60ec50c4ee19d7edb9d385ca44cd2b4"
+      },
+      {
+        "_path": "share/man/man5/slapd.backends.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "98a5ca264f7aad95ba4cd8bd18b63734d828a7717b74dbb791c2ee2308435285",
+        "size_in_bytes": 4279,
+        "sha256_in_prefix": "f4a72df8a883ca08529fd726553e26dcc415cebda321008d50fdc98020a0eb68"
+      },
+      {
+        "_path": "share/man/man5/slapd.conf.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "85c551e4ffc76ac62c64cbb8c36f8cd8563d0dc02a05e32df024aca9f30efbe9",
+        "size_in_bytes": 73373,
+        "sha256_in_prefix": "fcc0b83ff0fd1b24844861c5656509edb68f9018bce9b1e9367947720f5dc3f7"
+      },
+      {
+        "_path": "share/man/man5/slapd.overlays.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "f80ec82b00d863c318b394bb53999dcc620b073b7715fa4820da798a190e0638",
+        "size_in_bytes": 6714,
+        "sha256_in_prefix": "d7019166838eb71d214748180e438f1b236536ee558ea013f34026d7c3bb1214"
+      },
+      {
+        "_path": "share/man/man5/slapd.plugin.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "af644bc5e65e444990f3bd4aae2cf904454cb6f28d90878f2d5c9bd952211c42",
+        "size_in_bytes": 5353,
+        "sha256_in_prefix": "9a1dfce0646de5ee8d7ae353ba14bc8a3250b4a231dc77730768a62568a4cf69"
+      },
+      {
+        "_path": "share/man/man5/slapo-accesslog.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e0fa5f291f8abecae77cc33c7f7ce7890a1363831fe799c81eba3b1ab3327dc2",
+        "size_in_bytes": 14092,
+        "sha256_in_prefix": "02c10fb9dfe27b1978f4aaba9ada3d38770e76323c1ba1e2f999a212eee97eb3"
+      },
+      {
+        "_path": "share/man/man5/slapo-auditlog.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "670dc167fa8a07247a399f952f4668563872d12bd6f4cec880938ecfe5587adc",
+        "size_in_bytes": 3784,
+        "sha256_in_prefix": "6f8be63184e29296817fba3ee1c256a30ff015dba1d1ffc65c33344d1b092ee6"
+      },
+      {
+        "_path": "share/man/man5/slapo-autoca.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3555468648adbd5975be0813d89ccee076dca2c7f915ad4b9580a9a68a490c9c",
+        "size_in_bytes": 4549,
+        "sha256_in_prefix": "745ca4823c650c07e8bc2a7b15fbede051c46beaba28c33e3c95abf4b3fd0be0"
+      },
+      {
+        "_path": "share/man/man5/slapo-chain.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b4d337da01493c949ab9df86ea93945c5929c39d249bdd3185b27628ef85defe",
+        "size_in_bytes": 6345,
+        "sha256_in_prefix": "17859d6652fc5908c63fc0bba7a988693b4ce228d7ec198c8710267ee6c48892"
+      },
+      {
+        "_path": "share/man/man5/slapo-collect.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "30bac31cc3b675e07b97d859fbeb1ddd19921859c34fe38c670abb1f74551773",
+        "size_in_bytes": 2261,
+        "sha256_in_prefix": "4274b9ac07247db4ba389be00ac36407e75dc88a61f7c1e359e9fa41d066885b"
+      },
+      {
+        "_path": "share/man/man5/slapo-constraint.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "10a4a57bb545a21e3cd6acc458b88e99481026e3658e44740643b2100d78da6d",
+        "size_in_bytes": 6340,
+        "sha256_in_prefix": "41b23157b2cdac7d6d45816174f4da9e7706f25abf98b127ab152b5c4399338d"
+      },
+      {
+        "_path": "share/man/man5/slapo-dds.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9b4ff6d8f50768671a21b44c7c7e9d3bee80fc841e2ac16aefaf91289596adc3",
+        "size_in_bytes": 7889,
+        "sha256_in_prefix": "c4ffcb1c60f010a58363384af51e723ab2c3a4c7f52a4f58ee7850883b0c0aef"
+      },
+      {
+        "_path": "share/man/man5/slapo-deref.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "40a691f2a015aa75d92c20e7af830247820825b4bb152d77b2ea29cad893975b",
+        "size_in_bytes": 2908,
+        "sha256_in_prefix": "30e2566f9b7d3e5c9320b992213a2c9226048dfb1bec1290453c9e856e089009"
+      },
+      {
+        "_path": "share/man/man5/slapo-dyngroup.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b0b0ef2000263a6e046c5a90429bed968f61cdefd098f675a97a748cc57370fc",
+        "size_in_bytes": 2254,
+        "sha256_in_prefix": "6d48d327933f95c2d63b121fb93687cfc6b6a65c98e9c72425563db02a4cdf06"
+      },
+      {
+        "_path": "share/man/man5/slapo-dynlist.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "98f972815301b4edead9dbab20395ae88a6fe8ebd99e91ee93f740a94d2027a4",
+        "size_in_bytes": 10032,
+        "sha256_in_prefix": "a1a5f95a7f479e582ee3f1aa7d81f9066681af92fc2be24f39f8b54faaaf7ea4"
+      },
+      {
+        "_path": "share/man/man5/slapo-homedir.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "4c7682ec6eb43940fb07009e992bc7da9d2ae6a4b511a305eefa2258a04216c0",
+        "size_in_bytes": 5594,
+        "sha256_in_prefix": "95b9895db882170803349e16f25c0afbddb9fee0a1b9fe3cd6384112aadf9d94"
+      },
+      {
+        "_path": "share/man/man5/slapo-memberof.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "fc87d07dae6e06030c40929ccd92ac2ff881127ca818e1eb074e31b7245375c6",
+        "size_in_bytes": 5761,
+        "sha256_in_prefix": "727f38aff75ee6ce147beadc8e49cc255d394ae6a2a3ae5e79fb1041b3a8e40f"
+      },
+      {
+        "_path": "share/man/man5/slapo-nestgroup.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d878bf004eaaabacf709018ffd445b166c800c213b70fd57ce0ca40f0b1c643c",
+        "size_in_bytes": 3234,
+        "sha256_in_prefix": "0f2c378e8e9eda38487814d13cfb267a1d32c6c8cc77ffa31c44d83156ddd4d3"
+      },
+      {
+        "_path": "share/man/man5/slapo-otp.5",
+        "path_type": "hardlink",
+        "sha256": "98aa40d3bc6f89b5adb07564d1509997a3e6d294888fabae9f3dd4286621e7a7",
+        "size_in_bytes": 4904,
+        "sha256_in_prefix": "98aa40d3bc6f89b5adb07564d1509997a3e6d294888fabae9f3dd4286621e7a7"
+      },
+      {
+        "_path": "share/man/man5/slapo-pbind.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ee4e1ebdb3664196e8fb28b740fc0102a3cba39a2e52341754c1f6c3a51246ee",
+        "size_in_bytes": 1914,
+        "sha256_in_prefix": "0a4dbf444d810ea71aa74f407afd0764312a71b5d1884434eeffb04cd31d0295"
+      },
+      {
+        "_path": "share/man/man5/slapo-pcache.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c2108be2b6e73aebcd985738b3bde3d8aa4302a12a08d2c19116f9890eb9c7e7",
+        "size_in_bytes": 13834,
+        "sha256_in_prefix": "a164d4b84ae7870ff6c3e1e6dacd79883964db9ca61f12d46cb2a9537117362e"
+      },
+      {
+        "_path": "share/man/man5/slapo-ppolicy.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "4b536238dbdf5eef4d367f5265e03bb55ae684fd147d6ded77abcc92fdc6387d",
+        "size_in_bytes": 35893,
+        "sha256_in_prefix": "80a7a4aca2a30e3c15a0804cfd94e7a45ab55de47882ed9f13b4cb4fb6397864"
+      },
+      {
+        "_path": "share/man/man5/slapo-refint.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "08d14209d838f84b33789971b53b27cbb458b028c9823ae7c22b314dd8119d4d",
+        "size_in_bytes": 3405,
+        "sha256_in_prefix": "865bf086b64ed2c9f740ed898e3663abaad87d6a949d6bf13d6d0fca078b4357"
+      },
+      {
+        "_path": "share/man/man5/slapo-remoteauth.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "80472b700c92b97a546c435e359bbfbf1b47cc1ed101434f1ec585e33e526329",
+        "size_in_bytes": 5214,
+        "sha256_in_prefix": "3ea33d052099bd4af684106b5fdf94ca7bed22b5e15324e907b938e9413f9e48"
+      },
+      {
+        "_path": "share/man/man5/slapo-retcode.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "acdabf1a7d29516614708a1a1430aedf0a2118ddf50dfba67c1e739ed4700151",
+        "size_in_bytes": 8528,
+        "sha256_in_prefix": "5cd729632a0250feed1aeff3b98431255a352338f539942561867f469e851db4"
+      },
+      {
+        "_path": "share/man/man5/slapo-rwm.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "f14a52b1bd6e5e214a93b57a1e648e672f0fbc4b75c570a99c055c8c98fad589",
+        "size_in_bytes": 25060,
+        "sha256_in_prefix": "4735bdfe89a984dda222e97eebe667692b28885f9adb8afbd99229cbcf931cda"
+      },
+      {
+        "_path": "share/man/man5/slapo-sock.5",
+        "path_type": "softlink",
+        "sha256": "ca73be2c6e00280077b458258aa85776f3c11fabb1acf892bc94664d0e7f5d1a",
+        "size_in_bytes": 8265
+      },
+      {
+        "_path": "share/man/man5/slapo-sssvlv.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "303a3c4422e94a90a55aee9b5802143e5247fb605aadcffbbd510948d96e61b4",
+        "size_in_bytes": 2815,
+        "sha256_in_prefix": "9347d391ae659eb40a69893a594254b2de053de80a55a3eeb7a85309b880d54f"
+      },
+      {
+        "_path": "share/man/man5/slapo-syncprov.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7f3e8fa252f47c45a6f6a62524556f7297be118c9e858ec4d0dca720005431ca",
+        "size_in_bytes": 3848,
+        "sha256_in_prefix": "96ac5eed9dc2d0ca06837ff8c552f013a7e9802e7d705a7d850a4843a2f255b3"
+      },
+      {
+        "_path": "share/man/man5/slapo-translucent.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "5080969245525b830d0b0530b55573edf9d7f1996795f30340b3834424f0fd0f",
+        "size_in_bytes": 5167,
+        "sha256_in_prefix": "b695a4c2d92a497f89ccc2b02bde9f614a18bf2d66bc4ca9fa1382eef0d5ed36"
+      },
+      {
+        "_path": "share/man/man5/slapo-unique.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "63810a8d1ca35428cb7c8a9441f47c481e502ea29ce1cffe7a3375500f8bb4d3",
+        "size_in_bytes": 6121,
+        "sha256_in_prefix": "acb2b3b9eeae851d03a54136fea4006ceeedde1fb03c03f540745150fda6bf14"
+      },
+      {
+        "_path": "share/man/man5/slapo-valsort.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "0dc6ca154f829bb2cd208c6e2da232cefc3d842f3c0e5b33e6313e99be26991e",
+        "size_in_bytes": 3510,
+        "sha256_in_prefix": "2c10fe732a066fb5d000cf8dfc4cd986992b28d3158a7bb9f9d9d0364b7de005"
+      },
+      {
+        "_path": "share/man/man5/slappw-argon2.5",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "963db319ffccae40b92c86662253a9a7c14621259e9c04534c406f420cc240c5",
+        "size_in_bytes": 3061,
+        "sha256_in_prefix": "adcd79465deb7cc09c39157f29d431f306fe7ee65a51683a32480372300fa364"
+      },
+      {
+        "_path": "share/man/man8/lloadd.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "1fec086a79d5699421bd8befba90aad96f9d178f380cb551174b6cdb1971c42e",
+        "size_in_bytes": 11302,
+        "sha256_in_prefix": "1b5b7f60140a6d776e445ee7d5b414ec3c8dd78bb8ac0af860f645b9f00a38d5"
+      },
+      {
+        "_path": "share/man/man8/slapacl.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "cd64b47efd65183076fb8ac307b9921b0c41ed3dcfeb78fb8205482004904de9",
+        "size_in_bytes": 5352,
+        "sha256_in_prefix": "20a140f16dc4a421a00850cbf7958cadbf5bf68806abde3cb0a8ef7f12633bc7"
+      },
+      {
+        "_path": "share/man/man8/slapadd.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "f7610ce80c254e24e3ec3a71907e8c6cc9dd84a1e31e6c77fd8dd46e41790d80",
+        "size_in_bytes": 6549,
+        "sha256_in_prefix": "df1d29e512216a9c3d908e905fea7c321b825c06d8b07c5f4bd679fbb4d2c710"
+      },
+      {
+        "_path": "share/man/man8/slapauth.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "2ec3fceab7e40bffdad5fe143ca3cc8330c0336a05bf4b4a5bdb4c12a3e4c3cb",
+        "size_in_bytes": 4117,
+        "sha256_in_prefix": "85487baeb8d811975c552b53862da0be13086836320047935b9d332e3ead8535"
+      },
+      {
+        "_path": "share/man/man8/slapcat.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7cd288aba02beef606199e6da5d0c55f10835997a1e850db661f3905d8978b29",
+        "size_in_bytes": 5703,
+        "sha256_in_prefix": "ab4822c3413f30fe515218cf75fa93f0a9a08a04b72b3d096b4342d2b91fff9f"
+      },
+      {
+        "_path": "share/man/man8/slapd.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "594780b3f1d28cbe2a03eb49707815a298221d5ddc896572d55eed93e3031f03",
+        "size_in_bytes": 13996,
+        "sha256_in_prefix": "25531fd7f35cd6b5c1347ee156da7bdea59509e5e7c362a74479995a11d68df0"
+      },
+      {
+        "_path": "share/man/man8/slapdn.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8f3834575e9ed096b9c41d7cc43514e3f6955a37a2b43886711faeef674493f3",
+        "size_in_bytes": 3380,
+        "sha256_in_prefix": "f6b7e5b1003b2dca47bb4c2745be5f7ba62abd20862f40be360f0995d362691d"
+      },
+      {
+        "_path": "share/man/man8/slapindex.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a4469e9b29cecc7ae3822e6faf805accad86b2b8d7f9371b9d79a18ec007a3b8",
+        "size_in_bytes": 5059,
+        "sha256_in_prefix": "82fec0796e887f36c1cdca1b7140db6d4cf84bb25b73038c77c50aff4d6785cf"
+      },
+      {
+        "_path": "share/man/man8/slapmodify.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a61eeb9fdbedae7494104e5ce9df966fc56f283d549157df15a62f957cdef5e7",
+        "size_in_bytes": 6248,
+        "sha256_in_prefix": "a5c57bf796291851a1c5168e821b1b96afdb8aec215d2523f006165acb427b91"
+      },
+      {
+        "_path": "share/man/man8/slappasswd.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "68cb7eebfcf1b7eb9210ec7b6ed2e7446edef03d2c2c5f75ba0322b8b4e0c203",
+        "size_in_bytes": 4824,
+        "sha256_in_prefix": "e6141c7c4ad72f5415bcf92d25f865a4dfb41cddfbe60b7a4075f5b78a7f4aeb"
+      },
+      {
+        "_path": "share/man/man8/slapschema.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d3f39afb5e6d4088b72790f0faaa5969de2983df53dff4371c320ca7a9c65cd1",
+        "size_in_bytes": 5579,
+        "sha256_in_prefix": "a50e1cf871f8b73b736e197059db7d2c950a36b2c8825a8ec1d4573016772eb0"
+      },
+      {
+        "_path": "share/man/man8/slaptest.8",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/openldap_1796648443909/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "cfad4a459db7cf8106a4b247819aef1c7972850b0c888bdc0ed19f0397d142a2",
+        "size_in_bytes": 3723,
+        "sha256_in_prefix": "2b4e191be2226e0d39752d659eee1e2b8bc1546b3ada3a24f95b09b8dfe66a16"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/openldap-2.7.2-hbc21106_1",
+    "type": 1
+  }
+}

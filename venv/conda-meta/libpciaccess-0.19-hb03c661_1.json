@@ -1,0 +1,76 @@
+{
+  "name": "libpciaccess",
+  "version": "0.19",
+  "build": "hb03c661_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libpciaccess-0.19-hb03c661_1.conda",
+  "md5": "35fa2b34bbced424e6976d30f5fde576",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libpciaccess-0.19-hb03c661_1.conda",
+  "sha256": "addc80c69d362a9e6c40305c493139a8e9ee504b2f45a6687dbdaa9da3c6183c",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=14"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1785971678000,
+  "size": 30070,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libpciaccess-0.19-hb03c661_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libpciaccess-0.19-hb03c661_1",
+  "files": [
+    "include/pciaccess.h",
+    "lib/libpciaccess.so",
+    "lib/libpciaccess.so.0",
+    "lib/libpciaccess.so.0.11.1",
+    "lib/pkgconfig/pciaccess.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/pciaccess.h",
+        "path_type": "hardlink",
+        "sha256": "81fb60f5fafa7722ddc55df5f5a38b46d701d21fd2b8a1d2c7a99b06968100c4",
+        "size_in_bytes": 15608,
+        "sha256_in_prefix": "81fb60f5fafa7722ddc55df5f5a38b46d701d21fd2b8a1d2c7a99b06968100c4"
+      },
+      {
+        "_path": "lib/libpciaccess.so",
+        "path_type": "softlink",
+        "sha256": "33146a6439deb869741787c6993eea690c669f308d6f412d8c7509f2aa13a824",
+        "size_in_bytes": 50928
+      },
+      {
+        "_path": "lib/libpciaccess.so.0",
+        "path_type": "softlink",
+        "sha256": "33146a6439deb869741787c6993eea690c669f308d6f412d8c7509f2aa13a824",
+        "size_in_bytes": 50928
+      },
+      {
+        "_path": "lib/libpciaccess.so.0.11.1",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libpciaccess_1785971574545/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "33146a6439deb869741787c6993eea690c669f308d6f412d8c7509f2aa13a824",
+        "size_in_bytes": 50928,
+        "sha256_in_prefix": "cf9d8476d1cc8052f73a1b5302c63b29bcdb34979110101fb2c1f22e25b0af61"
+      },
+      {
+        "_path": "lib/pkgconfig/pciaccess.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libpciaccess_1785971574545/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "55de80c7ca6d6ef53638c8a11f8a0b786b26216d8e40c2f4081242ae7a4c6d4e",
+        "size_in_bytes": 471,
+        "sha256_in_prefix": "3d866186e69d817cdfd1a37e8635de912abfc8a8eed1e99caab568797a71083f"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libpciaccess-0.19-hb03c661_1",
+    "type": 1
+  }
+}

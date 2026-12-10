@@ -87,6 +87,8 @@ La selección se documenta en [seleccion_variables_sfs.csv](../output/resultados
 
 Se comparan `DummyClassifier`, Regresión Logística, Random Forest, Gradient Boosting y SVM. La prioridad es Recall y ROC-AUC funciona como criterio complementario. No se utiliza SMOTE en el flujo final porque el desbalance se resuelve de forma suficiente y más simple mediante `class_weight='balanced'`; así se evita generar observaciones sintéticas en una matriz con variables One-Hot y no se altera el test.
 
+Como sensibilidad adicional se probó un submuestreo real 1:1: 1.486 clientes que permanecen y 1.486 abandonos, sin SMOTE ni duplicación. En test obtuvo Recall 81.55%, Precision 50.50%, F1 62.37% y ROC-AUC 85.17%. El modelo canónico obtuvo Recall 82.89%, Precision 50.65%, F1 62.88% y ROC-AUC 85.13%. El 1:1 reduce Recall CV de 80.69% a 79.47%, elimina 2.645 registros reales de permanencia y no mejora de manera estable el desempeño canónico. Por ello se mantiene el balanceo por pesos.
+
 El modelo final es el **SVM lineal balanceado ajustado por Optuna**. El artefacto vigente conserva el mejor modelo, umbral provisional y métricas test vigentes en [telco_churn_pipeline.joblib](../output/modelos/telco_churn_pipeline.joblib).
 
 PCA y K-Means quedan como comparación exploratoria, no como parte de la decisión operativa: K-Means agrupa por similitud, no predice churn individual, y una separación débil no justifica usar segmentos como política comercial.

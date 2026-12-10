@@ -1,0 +1,296 @@
+{
+  "name": "jupyter_console",
+  "version": "6.6.3",
+  "build": "pyh5ded981_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "jupyter_console-6.6.3-pyh5ded981_2.conda",
+  "md5": "114f999882b8470bb8c88840d98a9d1b",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/jupyter_console-6.6.3-pyh5ded981_2.conda",
+  "sha256": "b07003060806e121a0aed5343e631ec0384e028c3e96cc5a4361ba668630a9a5",
+  "depends": [
+    "python >=3.11",
+    "jupyter_client >=7.0.0",
+    "ipython",
+    "ipykernel >=6.14",
+    "jupyter_core >=4.12,!=5.0.*",
+    "prompt_toolkit >=3.0.30",
+    "pyzmq >=17",
+    "traitlets >=5.4",
+    "pygments",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1795791899000,
+  "size": 28678,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/jupyter_console-6.6.3-pyh5ded981_2.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/jupyter_console-6.6.3-pyh5ded981_2",
+  "files": [
+    "lib/python3.11/site-packages/jupyter_console/__init__.py",
+    "lib/python3.11/site-packages/jupyter_console/__main__.py",
+    "lib/python3.11/site-packages/jupyter_console/_version.py",
+    "lib/python3.11/site-packages/jupyter_console/app.py",
+    "lib/python3.11/site-packages/jupyter_console/completer.py",
+    "lib/python3.11/site-packages/jupyter_console/ptshell.py",
+    "lib/python3.11/site-packages/jupyter_console/tests/__init__.py",
+    "lib/python3.11/site-packages/jupyter_console/tests/conftest.py",
+    "lib/python3.11/site-packages/jupyter_console/tests/test_console.py",
+    "lib/python3.11/site-packages/jupyter_console/tests/test_image_handler.py",
+    "lib/python3.11/site-packages/jupyter_console/tests/writetofile.py",
+    "lib/python3.11/site-packages/jupyter_console/utils.py",
+    "lib/python3.11/site-packages/jupyter_console/zmqhistory.py",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/METADATA",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/RECORD",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/WHEEL",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/entry_points.txt",
+    "lib/python3.11/site-packages/jupyter_console-6.6.3.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/__main__.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/_version.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/app.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/completer.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/ptshell.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/conftest.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/test_console.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/test_image_handler.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/writetofile.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/jupyter_console/__pycache__/zmqhistory.cpython-311.pyc",
+    "bin/jupyter-console"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/jupyter_console/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "78e142ffe395cf30dd545243657ddf4c6e2c38cd7df3f46f49e4351f2a1f8f24",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "78e142ffe395cf30dd545243657ddf4c6e2c38cd7df3f46f49e4351f2a1f8f24"
+      },
+      {
+        "_path": "site-packages/jupyter_console/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "f6c8d514ff6768655ce57590e9e87fe8fa5f8746d83104c5cd01d30bfd0cc67b",
+        "size_in_bytes": 90,
+        "sha256_in_prefix": "f6c8d514ff6768655ce57590e9e87fe8fa5f8746d83104c5cd01d30bfd0cc67b"
+      },
+      {
+        "_path": "site-packages/jupyter_console/_version.py",
+        "path_type": "hardlink",
+        "sha256": "4f2850c8c337229f564ad141076110e16cc54f7ad7d14adafd8f21c4a1838cbd",
+        "size_in_bytes": 443,
+        "sha256_in_prefix": "4f2850c8c337229f564ad141076110e16cc54f7ad7d14adafd8f21c4a1838cbd"
+      },
+      {
+        "_path": "site-packages/jupyter_console/app.py",
+        "path_type": "hardlink",
+        "sha256": "b84dca3fa54afb82a71007de7e659b414fcbb5413bd945c3e17f8aaf9977f150",
+        "size_in_bytes": 5054,
+        "sha256_in_prefix": "b84dca3fa54afb82a71007de7e659b414fcbb5413bd945c3e17f8aaf9977f150"
+      },
+      {
+        "_path": "site-packages/jupyter_console/completer.py",
+        "path_type": "hardlink",
+        "sha256": "3d8d4b27c4bdec5f257006c830f0d62b9f67ef1c5dfc37465136c727652b1506",
+        "size_in_bytes": 1399,
+        "sha256_in_prefix": "3d8d4b27c4bdec5f257006c830f0d62b9f67ef1c5dfc37465136c727652b1506"
+      },
+      {
+        "_path": "site-packages/jupyter_console/ptshell.py",
+        "path_type": "hardlink",
+        "sha256": "7cbef6410e4f8f6f6a25636b5219970eef95c02e8cb22559e87e9a6553e51892",
+        "size_in_bytes": 38655,
+        "sha256_in_prefix": "7cbef6410e4f8f6f6a25636b5219970eef95c02e8cb22559e87e9a6553e51892"
+      },
+      {
+        "_path": "site-packages/jupyter_console/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/jupyter_console/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "5d92086ca822ed978a99a1443ffcd2803363fabb2190c20afab99ced213adc31",
+        "size_in_bytes": 126,
+        "sha256_in_prefix": "5d92086ca822ed978a99a1443ffcd2803363fabb2190c20afab99ced213adc31"
+      },
+      {
+        "_path": "site-packages/jupyter_console/tests/test_console.py",
+        "path_type": "hardlink",
+        "sha256": "1ad1b66a36be3b4101f84b9173dd0c6e57ae5dc40609876909b5b0d66410ec09",
+        "size_in_bytes": 2692,
+        "sha256_in_prefix": "1ad1b66a36be3b4101f84b9173dd0c6e57ae5dc40609876909b5b0d66410ec09"
+      },
+      {
+        "_path": "site-packages/jupyter_console/tests/test_image_handler.py",
+        "path_type": "hardlink",
+        "sha256": "65a0829c1fb1a22359e34e2dd0ef37f4346ed29a1ec1303b79e1da0e6b51b9b2",
+        "size_in_bytes": 3310,
+        "sha256_in_prefix": "65a0829c1fb1a22359e34e2dd0ef37f4346ed29a1ec1303b79e1da0e6b51b9b2"
+      },
+      {
+        "_path": "site-packages/jupyter_console/tests/writetofile.py",
+        "path_type": "hardlink",
+        "sha256": "a92362893f0f020356decaa2f9128bf0042cf096d5dbdc11b0c7f200f08f3ed0",
+        "size_in_bytes": 783,
+        "sha256_in_prefix": "a92362893f0f020356decaa2f9128bf0042cf096d5dbdc11b0c7f200f08f3ed0"
+      },
+      {
+        "_path": "site-packages/jupyter_console/utils.py",
+        "path_type": "hardlink",
+        "sha256": "1f5b1c997f1aeca00213dfe5a1aa2ab79b7d61549155908bc9a4ee07ba0a1f9c",
+        "size_in_bytes": 616,
+        "sha256_in_prefix": "1f5b1c997f1aeca00213dfe5a1aa2ab79b7d61549155908bc9a4ee07ba0a1f9c"
+      },
+      {
+        "_path": "site-packages/jupyter_console/zmqhistory.py",
+        "path_type": "hardlink",
+        "sha256": "6022bbe9901ee739999dadc91fd316c6f61463cbf86054ef930cca6640d3b13c",
+        "size_in_bytes": 3461,
+        "sha256_in_prefix": "6022bbe9901ee739999dadc91fd316c6f61463cbf86054ef930cca6640d3b13c"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "bf2f8c2d2704f752baa13b16e5ee715364a1a5ce4f815701c7187d49e2f2c6b2",
+        "size_in_bytes": 5833,
+        "sha256_in_prefix": "bf2f8c2d2704f752baa13b16e5ee715364a1a5ce4f815701c7187d49e2f2c6b2"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "7e004018110c5068c80a03cc041f8a361a4fed0b77e4028ced6162b220963ab7",
+        "size_in_bytes": 2729,
+        "sha256_in_prefix": "7e004018110c5068c80a03cc041f8a361a4fed0b77e4028ced6162b220963ab7"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0bb109019fd20c527d353c01299fd0bc958ef96a4676b416537faa2fb552156b",
+        "size_in_bytes": 135,
+        "sha256_in_prefix": "0bb109019fd20c527d353c01299fd0bc958ef96a4676b416537faa2fb552156b"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "8601188c99b93c184ee30ade7feef84e28e861196aa91aa8786ec86936985516",
+        "size_in_bytes": 61,
+        "sha256_in_prefix": "8601188c99b93c184ee30ade7feef84e28e861196aa91aa8786ec86936985516"
+      },
+      {
+        "_path": "site-packages/jupyter_console-6.6.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "5ca74e4d2eeb9330b0d129c25f874d3544a13413bc62ae8d367819100d095072",
+        "size_in_bytes": 1588,
+        "sha256_in_prefix": "5ca74e4d2eeb9330b0d129c25f874d3544a13413bc62ae8d367819100d095072"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 297
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 345
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/_version.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 993
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/app.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6479
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/completer.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2185
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/ptshell.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 53981
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 171
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/conftest.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 520
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/test_console.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5131
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/test_image_handler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7782
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/tests/__pycache__/writetofile.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 856
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/utils.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1247
+      },
+      {
+        "_path": "lib/python3.11/site-packages/jupyter_console/__pycache__/zmqhistory.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4115
+      },
+      {
+        "_path": "bin/jupyter-console",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 267
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/jupyter_console-6.6.3-pyh5ded981_2",
+    "type": 1
+  }
+}

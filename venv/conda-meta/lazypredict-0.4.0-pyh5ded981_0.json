@@ -1,0 +1,481 @@
+{
+  "name": "lazypredict",
+  "version": "0.4.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "lazypredict-0.4.0-pyh5ded981_0.conda",
+  "md5": "554ec60f6270b7332b1f811f25f8a968",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/lazypredict-0.4.0-pyh5ded981_0.conda",
+  "sha256": "0e5e3df5c0fe48bd7c761f604903c171ffb334c85f1e5c99d71b35016aba9748",
+  "depends": [
+    "python >=3.11",
+    "click >=7.0",
+    "scikit-learn >=1.2",
+    "pandas >=1.5",
+    "tqdm >=4.0",
+    "joblib >=1.0",
+    "numpy >=1.23",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1793460479000,
+  "size": 75197,
+  "requested_spec": "lazypredict=0.4.0",
+  "package_tarball_full_path": "/opt/conda/pkgs/lazypredict-0.4.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/lazypredict-0.4.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.11/site-packages/lazypredict/Supervised.py",
+    "lib/python3.11/site-packages/lazypredict/TimeSeriesForecasting.py",
+    "lib/python3.11/site-packages/lazypredict/__init__.py",
+    "lib/python3.11/site-packages/lazypredict/_base.py",
+    "lib/python3.11/site-packages/lazypredict/_optional.py",
+    "lib/python3.11/site-packages/lazypredict/_timeout.py",
+    "lib/python3.11/site-packages/lazypredict/cli.py",
+    "lib/python3.11/site-packages/lazypredict/config.py",
+    "lib/python3.11/site-packages/lazypredict/distributed.py",
+    "lib/python3.11/site-packages/lazypredict/ensemble.py",
+    "lib/python3.11/site-packages/lazypredict/exceptions.py",
+    "lib/python3.11/site-packages/lazypredict/explainability.py",
+    "lib/python3.11/site-packages/lazypredict/horizon.py",
+    "lib/python3.11/site-packages/lazypredict/integrations/__init__.py",
+    "lib/python3.11/site-packages/lazypredict/integrations/mlflow.py",
+    "lib/python3.11/site-packages/lazypredict/metrics.py",
+    "lib/python3.11/site-packages/lazypredict/preprocessing.py",
+    "lib/python3.11/site-packages/lazypredict/py.typed",
+    "lib/python3.11/site-packages/lazypredict/search_spaces.py",
+    "lib/python3.11/site-packages/lazypredict/spark.py",
+    "lib/python3.11/site-packages/lazypredict/ts_diagnostics.py",
+    "lib/python3.11/site-packages/lazypredict/ts_preprocessing.py",
+    "lib/python3.11/site-packages/lazypredict/ts_search_spaces.py",
+    "lib/python3.11/site-packages/lazypredict/ts_tuning.py",
+    "lib/python3.11/site-packages/lazypredict/ts_visualization.py",
+    "lib/python3.11/site-packages/lazypredict/tuning.py",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/entry_points.txt",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/lazypredict-0.4.0.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/Supervised.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/TimeSeriesForecasting.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/_base.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/_optional.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/_timeout.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/cli.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/config.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/distributed.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ensemble.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/explainability.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/horizon.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/integrations/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/integrations/__pycache__/mlflow.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/metrics.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/preprocessing.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/search_spaces.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/spark.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ts_diagnostics.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ts_preprocessing.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ts_search_spaces.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ts_tuning.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/ts_visualization.cpython-311.pyc",
+    "lib/python3.11/site-packages/lazypredict/__pycache__/tuning.cpython-311.pyc",
+    "bin/lazypredict"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/lazypredict/Supervised.py",
+        "path_type": "hardlink",
+        "sha256": "85dc1914587fa3dda825f053db0844a5f5bd3a88519365205e386300bdad539b",
+        "size_in_bytes": 26347,
+        "sha256_in_prefix": "85dc1914587fa3dda825f053db0844a5f5bd3a88519365205e386300bdad539b"
+      },
+      {
+        "_path": "site-packages/lazypredict/TimeSeriesForecasting.py",
+        "path_type": "hardlink",
+        "sha256": "a74c1533bc7469e210d3b732c507117b9fc814e5ca4c51f170b414d074b654f9",
+        "size_in_bytes": 82716,
+        "sha256_in_prefix": "a74c1533bc7469e210d3b732c507117b9fc814e5ca4c51f170b414d074b654f9"
+      },
+      {
+        "_path": "site-packages/lazypredict/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8fae9e3d954f60e6ce49f31a0e58fdc35765024048b3d91c8a0134c47cb452be",
+        "size_in_bytes": 780,
+        "sha256_in_prefix": "8fae9e3d954f60e6ce49f31a0e58fdc35765024048b3d91c8a0134c47cb452be"
+      },
+      {
+        "_path": "site-packages/lazypredict/_base.py",
+        "path_type": "hardlink",
+        "sha256": "fb4b2882f5a4d003294209527a80dcdbe43610ff727cf076d8128b12def466d7",
+        "size_in_bytes": 31284,
+        "sha256_in_prefix": "fb4b2882f5a4d003294209527a80dcdbe43610ff727cf076d8128b12def466d7"
+      },
+      {
+        "_path": "site-packages/lazypredict/_optional.py",
+        "path_type": "hardlink",
+        "sha256": "8142d4e850c18f8acd93960d76a7dfa6f7f73f5b7a7d9afbfa5a0a70644cb790",
+        "size_in_bytes": 838,
+        "sha256_in_prefix": "8142d4e850c18f8acd93960d76a7dfa6f7f73f5b7a7d9afbfa5a0a70644cb790"
+      },
+      {
+        "_path": "site-packages/lazypredict/_timeout.py",
+        "path_type": "hardlink",
+        "sha256": "1c5ca54dd37dfe3d391ec0ad8d08737eb2850c8c4f61e549d7071235c3d99226",
+        "size_in_bytes": 1885,
+        "sha256_in_prefix": "1c5ca54dd37dfe3d391ec0ad8d08737eb2850c8c4f61e549d7071235c3d99226"
+      },
+      {
+        "_path": "site-packages/lazypredict/cli.py",
+        "path_type": "hardlink",
+        "sha256": "3596651bb765d2312606aabef0de58d410b1c238594a61c75638335ec558a28e",
+        "size_in_bytes": 2722,
+        "sha256_in_prefix": "3596651bb765d2312606aabef0de58d410b1c238594a61c75638335ec558a28e"
+      },
+      {
+        "_path": "site-packages/lazypredict/config.py",
+        "path_type": "hardlink",
+        "sha256": "23d8f8a3f4b91c874435e002574109118e123631d4b326900d5a4b776994a2b7",
+        "size_in_bytes": 6742,
+        "sha256_in_prefix": "23d8f8a3f4b91c874435e002574109118e123631d4b326900d5a4b776994a2b7"
+      },
+      {
+        "_path": "site-packages/lazypredict/distributed.py",
+        "path_type": "hardlink",
+        "sha256": "fafadaa3df589a3cd14ac50cdbcbf16f8449592491b6aeebb2c33b0784b7d266",
+        "size_in_bytes": 4164,
+        "sha256_in_prefix": "fafadaa3df589a3cd14ac50cdbcbf16f8449592491b6aeebb2c33b0784b7d266"
+      },
+      {
+        "_path": "site-packages/lazypredict/ensemble.py",
+        "path_type": "hardlink",
+        "sha256": "8240c4d12ac7bcdd11784685e1428b7d4c77c004ed2de4b147a6e2569df59cfc",
+        "size_in_bytes": 3492,
+        "sha256_in_prefix": "8240c4d12ac7bcdd11784685e1428b7d4c77c004ed2de4b147a6e2569df59cfc"
+      },
+      {
+        "_path": "site-packages/lazypredict/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "15e45a3683fe615703dabfb04f6f72c3ea5ee27ff0f65e94b7571f21b5202601",
+        "size_in_bytes": 1192,
+        "sha256_in_prefix": "15e45a3683fe615703dabfb04f6f72c3ea5ee27ff0f65e94b7571f21b5202601"
+      },
+      {
+        "_path": "site-packages/lazypredict/explainability.py",
+        "path_type": "hardlink",
+        "sha256": "a4f4876e82e8d7742f475a42a0cb7f62134f35945edb7f7fd0a2235be97a5b16",
+        "size_in_bytes": 6863,
+        "sha256_in_prefix": "a4f4876e82e8d7742f475a42a0cb7f62134f35945edb7f7fd0a2235be97a5b16"
+      },
+      {
+        "_path": "site-packages/lazypredict/horizon.py",
+        "path_type": "hardlink",
+        "sha256": "8bb6854147a0fdb26dec43b33b07bf78ec5d1405b2bba73ca9d1a10e8c0ea27f",
+        "size_in_bytes": 7358,
+        "sha256_in_prefix": "8bb6854147a0fdb26dec43b33b07bf78ec5d1405b2bba73ca9d1a10e8c0ea27f"
+      },
+      {
+        "_path": "site-packages/lazypredict/integrations/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "da5143c84d01a39eb9024653e3ef41f046c78dd85b9882e1c9de489f82a68487",
+        "size_in_bytes": 45,
+        "sha256_in_prefix": "da5143c84d01a39eb9024653e3ef41f046c78dd85b9882e1c9de489f82a68487"
+      },
+      {
+        "_path": "site-packages/lazypredict/integrations/mlflow.py",
+        "path_type": "hardlink",
+        "sha256": "0bf434e4e20bf3a34d96e0ec7160dd79cf4beaa9f274e87d581bd80751a0a07f",
+        "size_in_bytes": 3417,
+        "sha256_in_prefix": "0bf434e4e20bf3a34d96e0ec7160dd79cf4beaa9f274e87d581bd80751a0a07f"
+      },
+      {
+        "_path": "site-packages/lazypredict/metrics.py",
+        "path_type": "hardlink",
+        "sha256": "c6d603499306f41064f030553b8f7a78baea72c28ed4db6a7712465fac32530b",
+        "size_in_bytes": 5384,
+        "sha256_in_prefix": "c6d603499306f41064f030553b8f7a78baea72c28ed4db6a7712465fac32530b"
+      },
+      {
+        "_path": "site-packages/lazypredict/preprocessing.py",
+        "path_type": "hardlink",
+        "sha256": "bee9300504ec319386acee62222d245fa13f33a4535d5e95566a743e346638c1",
+        "size_in_bytes": 10086,
+        "sha256_in_prefix": "bee9300504ec319386acee62222d245fa13f33a4535d5e95566a743e346638c1"
+      },
+      {
+        "_path": "site-packages/lazypredict/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/lazypredict/search_spaces.py",
+        "path_type": "hardlink",
+        "sha256": "80ab166bfab5bc90474c5402f7a0ce1b7999fe5b4d4b3e2329753f2811918205",
+        "size_in_bytes": 7989,
+        "sha256_in_prefix": "80ab166bfab5bc90474c5402f7a0ce1b7999fe5b4d4b3e2329753f2811918205"
+      },
+      {
+        "_path": "site-packages/lazypredict/spark.py",
+        "path_type": "hardlink",
+        "sha256": "7a673b7da29e2bf7a91a1c80add00e50319611f8f15f35d71d985765f717ab1f",
+        "size_in_bytes": 10549,
+        "sha256_in_prefix": "7a673b7da29e2bf7a91a1c80add00e50319611f8f15f35d71d985765f717ab1f"
+      },
+      {
+        "_path": "site-packages/lazypredict/ts_diagnostics.py",
+        "path_type": "hardlink",
+        "sha256": "ddb6ad24fc281a742b23c1232d925094b3de25acb3525b35802de2755fb892f8",
+        "size_in_bytes": 6916,
+        "sha256_in_prefix": "ddb6ad24fc281a742b23c1232d925094b3de25acb3525b35802de2755fb892f8"
+      },
+      {
+        "_path": "site-packages/lazypredict/ts_preprocessing.py",
+        "path_type": "hardlink",
+        "sha256": "3c33212ebd6cb515f55a3679d90a78e3319a5d7d69906bc64c5431a98766a733",
+        "size_in_bytes": 10028,
+        "sha256_in_prefix": "3c33212ebd6cb515f55a3679d90a78e3319a5d7d69906bc64c5431a98766a733"
+      },
+      {
+        "_path": "site-packages/lazypredict/ts_search_spaces.py",
+        "path_type": "hardlink",
+        "sha256": "0a91ca986578a515bc0db4f60a38253c3e8aa07470f57c65853e89720523b363",
+        "size_in_bytes": 8833,
+        "sha256_in_prefix": "0a91ca986578a515bc0db4f60a38253c3e8aa07470f57c65853e89720523b363"
+      },
+      {
+        "_path": "site-packages/lazypredict/ts_tuning.py",
+        "path_type": "hardlink",
+        "sha256": "2f9b46be9deeffbdfc895e3ca1c12a0dbc35ea6f2c98ea5bce897e660b62e694",
+        "size_in_bytes": 12481,
+        "sha256_in_prefix": "2f9b46be9deeffbdfc895e3ca1c12a0dbc35ea6f2c98ea5bce897e660b62e694"
+      },
+      {
+        "_path": "site-packages/lazypredict/ts_visualization.py",
+        "path_type": "hardlink",
+        "sha256": "b60a9d1a7fff6adff52fecc2e9e7eaa04ed2987afa34033eaf5db54b98faf29d",
+        "size_in_bytes": 12930,
+        "sha256_in_prefix": "b60a9d1a7fff6adff52fecc2e9e7eaa04ed2987afa34033eaf5db54b98faf29d"
+      },
+      {
+        "_path": "site-packages/lazypredict/tuning.py",
+        "path_type": "hardlink",
+        "sha256": "fb22047d8aa8e9333dcd6da012a654705eaac79b62be5aaf9dc5c7894c0103d1",
+        "size_in_bytes": 15255,
+        "sha256_in_prefix": "fb22047d8aa8e9333dcd6da012a654705eaac79b62be5aaf9dc5c7894c0103d1"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "85ce458830895352dbd223e12742a6b828272aceea6683e185e40a41790abee8",
+        "size_in_bytes": 26022,
+        "sha256_in_prefix": "85ce458830895352dbd223e12742a6b828272aceea6683e185e40a41790abee8"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d1b0d0641ec61b42a88f546c018326fcec2e9e082a6b8ae21698e52f9cfc3b42",
+        "size_in_bytes": 4441,
+        "sha256_in_prefix": "d1b0d0641ec61b42a88f546c018326fcec2e9e082a6b8ae21698e52f9cfc3b42"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b494329e7910ea5d71f117a6eea2d068030533eeca73692896c49a7f537894ce",
+        "size_in_bytes": 131,
+        "sha256_in_prefix": "b494329e7910ea5d71f117a6eea2d068030533eeca73692896c49a7f537894ce"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "df2833fe69dface0fb2c0b2a8c90172fb9a08a179c13cf60b520b18f32933ca9",
+        "size_in_bytes": 53,
+        "sha256_in_prefix": "df2833fe69dface0fb2c0b2a8c90172fb9a08a179c13cf60b520b18f32933ca9"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "e793821bc7850f194af61316668d818f180fd15b966cec7d90a4af31143c1be2",
+        "size_in_bytes": 1078,
+        "sha256_in_prefix": "e793821bc7850f194af61316668d818f180fd15b966cec7d90a4af31143c1be2"
+      },
+      {
+        "_path": "site-packages/lazypredict-0.4.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8bf9ca4a7d0b4ee126e085b7024fe20e5b5d5b1be7cd1fe91ea8b7c428bbbfb8",
+        "size_in_bytes": 12,
+        "sha256_in_prefix": "8bf9ca4a7d0b4ee126e085b7024fe20e5b5d5b1be7cd1fe91ea8b7c428bbbfb8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/Supervised.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 31519
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/TimeSeriesForecasting.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 104526
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 879
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/_base.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 41625
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/_optional.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1349
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/_timeout.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2912
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/cli.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4410
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/config.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6375
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/distributed.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4781
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ensemble.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5648
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/exceptions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2653
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/explainability.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9015
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/horizon.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10489
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/integrations/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 226
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/integrations/__pycache__/mlflow.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5630
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/metrics.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7565
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/preprocessing.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14599
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/search_spaces.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11194
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/spark.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12111
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ts_diagnostics.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9311
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ts_preprocessing.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15826
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ts_search_spaces.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12288
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ts_tuning.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16288
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/ts_visualization.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21571
+      },
+      {
+        "_path": "lib/python3.11/site-packages/lazypredict/__pycache__/tuning.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22235
+      },
+      {
+        "_path": "bin/lazypredict",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 263
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/lazypredict-0.4.0-pyh5ded981_0",
+    "type": 1
+  },
+  "requested_specs": [
+    "lazypredict=0.4.0"
+  ]
+}

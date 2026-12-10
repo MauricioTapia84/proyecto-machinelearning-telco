@@ -1,0 +1,2755 @@
+{
+  "name": "shap",
+  "version": "0.51.0",
+  "build": "cpu_py311hd1d3739_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "shap-0.51.0-cpu_py311hd1d3739_0.conda",
+  "md5": "ce16cf863406929ee7b2637ac514d712",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/shap-0.51.0-cpu_py311hd1d3739_0.conda",
+  "sha256": "4efc66c73f9073d61bf936057de8b66268932991a5817acb7e349d416bc716b3",
+  "depends": [
+    "typing_extensions",
+    "python",
+    "packaging >20.9",
+    "numpy >=2",
+    "scipy",
+    "scikit-learn",
+    "pandas",
+    "tqdm >=4.27.0",
+    "slicer 0.0.8",
+    "numba >=0.54",
+    "cloudpickle",
+    "libstdcxx >=14",
+    "libgcc >=14",
+    "__glibc >=2.17,<3.0.a0",
+    "numpy >=1.23,<3",
+    "python_abi 3.11.* *_cp311"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1773389111000,
+  "size": 4224678,
+  "requested_spec": "shap=0.51.0",
+  "package_tarball_full_path": "/opt/conda/pkgs/shap-0.51.0-cpu_py311hd1d3739_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/shap-0.51.0-cpu_py311hd1d3739_0",
+  "files": [
+    "etc/conda/test-files/shap/1/tests/README.md",
+    "etc/conda/test-files/shap/1/tests/actions/_action.py",
+    "etc/conda/test-files/shap/1/tests/actions/_optimizer.py",
+    "etc/conda/test-files/shap/1/tests/benchmark/framework.py",
+    "etc/conda/test-files/shap/1/tests/benchmark/perturbation.py",
+    "etc/conda/test-files/shap/1/tests/benchmark/test_imports.py",
+    "etc/conda/test-files/shap/1/tests/conftest.py",
+    "etc/conda/test-files/shap/1/tests/datasets_to_cache.py",
+    "etc/conda/test-files/shap/1/tests/explainers/__init__.py",
+    "etc/conda/test-files/shap/1/tests/explainers/common.py",
+    "etc/conda/test-files/shap/1/tests/explainers/conftest.py",
+    "etc/conda/test-files/shap/1/tests/explainers/other/test_maple.py",
+    "etc/conda/test-files/shap/1/tests/explainers/other/test_ubjson.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_coalition.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_deep.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_exact.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_explainer.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_gpu_tree.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_gradient.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_kernel.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_linear.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_partition.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_permutation.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_sampling.py",
+    "etc/conda/test-files/shap/1/tests/explainers/test_tree.py",
+    "etc/conda/test-files/shap/1/tests/gpu_tree_tests.ipynb",
+    "etc/conda/test-files/shap/1/tests/maskers/__init__.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_composite.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_custom.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_fixed.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_fixed_composite.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_image.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_masker.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_masker_with_explainers.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_output_composite.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_tabular.py",
+    "etc/conda/test-files/shap/1/tests/maskers/test_text.py",
+    "etc/conda/test-files/shap/1/tests/models/test_teacher_forcing_logits.py",
+    "etc/conda/test-files/shap/1/tests/models/test_text_generation.py",
+    "etc/conda/test-files/shap/1/tests/plots/__init__.py",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_local_feature_importance.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_with_clustering.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_with_cohorts_dict.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_beeswarm.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_beeswarm_no_group_remaining.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_circle.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_no_bounds.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_transparent.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_transparent_blue.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_white_blue.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_transparent_blue.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_transparent_red.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_multioutput.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot_interactions.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot_single_instance.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_array_js.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_js.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_plot_negative_sign.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_plot_positive_sign.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_group_difference.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_heatmap.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_heatmap_feature_order.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_labels_per_row_list.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_labels_per_row_ndarray.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_no_labels.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_single.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_categorical.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_custom.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_dotchain.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_interaction.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_multiple_cols_overlay.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input0.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input1.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input2.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_single.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_bar_multiclass.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_bar_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_compact_dot_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_dot_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_layered_violin_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class_legend.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class_legend_decimals.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multiclass_explanation.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot_interaction.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot_twice.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_violin_regression.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_violin_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_with_data.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_with_log_scale.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_violin.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_bounds.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_custom_style.png",
+    "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_legacy.png",
+    "etc/conda/test-files/shap/1/tests/plots/conftest.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_bar.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_beeswarm.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_colors.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_decision.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_dependence.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_dependence_string_features.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_force.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_force_js.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_group_difference.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_heatmap.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_image.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_scatter.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_style.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_summary.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_text.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_utils.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_violin.py",
+    "etc/conda/test-files/shap/1/tests/plots/test_waterfall.py",
+    "etc/conda/test-files/shap/1/tests/test_datasets.py",
+    "etc/conda/test-files/shap/1/tests/test_explanation.py",
+    "etc/conda/test-files/shap/1/tests/test_install.py",
+    "etc/conda/test-files/shap/1/tests/utils/test_clustering.py",
+    "etc/conda/test-files/shap/1/tests/utils/test_general.py",
+    "etc/conda/test-files/shap/1/tests/utils/test_masked_model.py",
+    "lib/python3.11/site-packages/_kernel_lib.cpython-311-x86_64-linux-gnu.so",
+    "lib/python3.11/site-packages/shap/__init__.py",
+    "lib/python3.11/site-packages/shap/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/__pycache__/_explanation.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/__pycache__/_serializable.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/__pycache__/_version.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/__pycache__/datasets.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/__pycache__/links.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/_cext.cpython-311-x86_64-linux-gnu.so",
+    "lib/python3.11/site-packages/shap/_explanation.py",
+    "lib/python3.11/site-packages/shap/_serializable.py",
+    "lib/python3.11/site-packages/shap/_version.py",
+    "lib/python3.11/site-packages/shap/actions/__init__.py",
+    "lib/python3.11/site-packages/shap/actions/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/actions/__pycache__/_action.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/actions/__pycache__/_optimizer.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/actions/_action.py",
+    "lib/python3.11/site-packages/shap/actions/_optimizer.py",
+    "lib/python3.11/site-packages/shap/benchmark/__init__.py",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/_compute.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/_explanation_error.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/_result.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/_sequential.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/experiments.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/framework.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/measures.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/methods.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/metrics.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/models.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/__pycache__/plots.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/benchmark/_compute.py",
+    "lib/python3.11/site-packages/shap/benchmark/_explanation_error.py",
+    "lib/python3.11/site-packages/shap/benchmark/_result.py",
+    "lib/python3.11/site-packages/shap/benchmark/_sequential.py",
+    "lib/python3.11/site-packages/shap/benchmark/experiments.py",
+    "lib/python3.11/site-packages/shap/benchmark/framework.py",
+    "lib/python3.11/site-packages/shap/benchmark/measures.py",
+    "lib/python3.11/site-packages/shap/benchmark/methods.py",
+    "lib/python3.11/site-packages/shap/benchmark/metrics.py",
+    "lib/python3.11/site-packages/shap/benchmark/models.py",
+    "lib/python3.11/site-packages/shap/benchmark/plots.py",
+    "lib/python3.11/site-packages/shap/cext/_cext.cc",
+    "lib/python3.11/site-packages/shap/cext/_cext_gpu.cc",
+    "lib/python3.11/site-packages/shap/cext/_cext_gpu.cu",
+    "lib/python3.11/site-packages/shap/cext/gpu_treeshap.h",
+    "lib/python3.11/site-packages/shap/cext/tree_shap.h",
+    "lib/python3.11/site-packages/shap/datasets.py",
+    "lib/python3.11/site-packages/shap/explainers/__init__.py",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_additive.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_coalition.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_exact.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_explainer.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_gpu_tree.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_gradient.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_kernel.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_linear.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_partition.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_permutation.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_sampling.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/_tree.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/pytree.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/__pycache__/tf_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/_additive.py",
+    "lib/python3.11/site-packages/shap/explainers/_coalition.py",
+    "lib/python3.11/site-packages/shap/explainers/_deep/__init__.py",
+    "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_pytorch.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_tf.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/_deep/deep_pytorch.py",
+    "lib/python3.11/site-packages/shap/explainers/_deep/deep_tf.py",
+    "lib/python3.11/site-packages/shap/explainers/_deep/deep_utils.py",
+    "lib/python3.11/site-packages/shap/explainers/_exact.py",
+    "lib/python3.11/site-packages/shap/explainers/_explainer.py",
+    "lib/python3.11/site-packages/shap/explainers/_gpu_tree.py",
+    "lib/python3.11/site-packages/shap/explainers/_gradient.py",
+    "lib/python3.11/site-packages/shap/explainers/_kernel.py",
+    "lib/python3.11/site-packages/shap/explainers/_kernel_lib.pyx",
+    "lib/python3.11/site-packages/shap/explainers/_linear.py",
+    "lib/python3.11/site-packages/shap/explainers/_partition.py",
+    "lib/python3.11/site-packages/shap/explainers/_permutation.py",
+    "lib/python3.11/site-packages/shap/explainers/_sampling.py",
+    "lib/python3.11/site-packages/shap/explainers/_tree.py",
+    "lib/python3.11/site-packages/shap/explainers/other/__init__.py",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_coefficient.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_lime.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_maple.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_random.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_treegain.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_ubjson.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/explainers/other/_coefficient.py",
+    "lib/python3.11/site-packages/shap/explainers/other/_lime.py",
+    "lib/python3.11/site-packages/shap/explainers/other/_maple.py",
+    "lib/python3.11/site-packages/shap/explainers/other/_random.py",
+    "lib/python3.11/site-packages/shap/explainers/other/_treegain.py",
+    "lib/python3.11/site-packages/shap/explainers/other/_ubjson.py",
+    "lib/python3.11/site-packages/shap/explainers/pytree.py",
+    "lib/python3.11/site-packages/shap/explainers/tf_utils.py",
+    "lib/python3.11/site-packages/shap/links.py",
+    "lib/python3.11/site-packages/shap/maskers/__init__.py",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_composite.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_fixed.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_fixed_composite.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_image.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_masker.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_output_composite.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_tabular.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/__pycache__/_text.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/maskers/_composite.py",
+    "lib/python3.11/site-packages/shap/maskers/_fixed.py",
+    "lib/python3.11/site-packages/shap/maskers/_fixed_composite.py",
+    "lib/python3.11/site-packages/shap/maskers/_image.py",
+    "lib/python3.11/site-packages/shap/maskers/_masker.py",
+    "lib/python3.11/site-packages/shap/maskers/_output_composite.py",
+    "lib/python3.11/site-packages/shap/maskers/_tabular.py",
+    "lib/python3.11/site-packages/shap/maskers/_text.py",
+    "lib/python3.11/site-packages/shap/models/__init__.py",
+    "lib/python3.11/site-packages/shap/models/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/__pycache__/_model.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/__pycache__/_teacher_forcing.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/__pycache__/_text_generation.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/__pycache__/_topk_lm.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/__pycache__/_transformers_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/models/_model.py",
+    "lib/python3.11/site-packages/shap/models/_teacher_forcing.py",
+    "lib/python3.11/site-packages/shap/models/_text_generation.py",
+    "lib/python3.11/site-packages/shap/models/_topk_lm.py",
+    "lib/python3.11/site-packages/shap/models/_transformers_pipeline.py",
+    "lib/python3.11/site-packages/shap/plots/__init__.py",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_bar.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_beeswarm.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_benchmark.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_decision.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_embedding.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_force.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_force_matplotlib.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_group_difference.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_heatmap.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_image.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_labels.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_monitoring.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_partial_dependence.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_scatter.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_style.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_text.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_violin.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/__pycache__/_waterfall.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/_bar.py",
+    "lib/python3.11/site-packages/shap/plots/_beeswarm.py",
+    "lib/python3.11/site-packages/shap/plots/_benchmark.py",
+    "lib/python3.11/site-packages/shap/plots/_decision.py",
+    "lib/python3.11/site-packages/shap/plots/_embedding.py",
+    "lib/python3.11/site-packages/shap/plots/_force.py",
+    "lib/python3.11/site-packages/shap/plots/_force_matplotlib.py",
+    "lib/python3.11/site-packages/shap/plots/_group_difference.py",
+    "lib/python3.11/site-packages/shap/plots/_heatmap.py",
+    "lib/python3.11/site-packages/shap/plots/_image.py",
+    "lib/python3.11/site-packages/shap/plots/_labels.py",
+    "lib/python3.11/site-packages/shap/plots/_monitoring.py",
+    "lib/python3.11/site-packages/shap/plots/_partial_dependence.py",
+    "lib/python3.11/site-packages/shap/plots/_scatter.py",
+    "lib/python3.11/site-packages/shap/plots/_style.py",
+    "lib/python3.11/site-packages/shap/plots/_text.py",
+    "lib/python3.11/site-packages/shap/plots/_utils.py",
+    "lib/python3.11/site-packages/shap/plots/_violin.py",
+    "lib/python3.11/site-packages/shap/plots/_waterfall.py",
+    "lib/python3.11/site-packages/shap/plots/colors/__init__.py",
+    "lib/python3.11/site-packages/shap/plots/colors/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/colors/__pycache__/_colorconv.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/colors/__pycache__/_colors.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/plots/colors/_colorconv.py",
+    "lib/python3.11/site-packages/shap/plots/colors/_colors.py",
+    "lib/python3.11/site-packages/shap/plots/resources/bundle.js",
+    "lib/python3.11/site-packages/shap/plots/resources/logoSmallGray.png",
+    "lib/python3.11/site-packages/shap/utils/__init__.py",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_clustering.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_general.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_keras.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_legacy.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_masked_model.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_show_progress.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_types.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/_warnings.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/image.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/__pycache__/transformers.cpython-311.pyc",
+    "lib/python3.11/site-packages/shap/utils/_clustering.py",
+    "lib/python3.11/site-packages/shap/utils/_exceptions.py",
+    "lib/python3.11/site-packages/shap/utils/_general.py",
+    "lib/python3.11/site-packages/shap/utils/_keras.py",
+    "lib/python3.11/site-packages/shap/utils/_legacy.py",
+    "lib/python3.11/site-packages/shap/utils/_masked_model.py",
+    "lib/python3.11/site-packages/shap/utils/_show_progress.py",
+    "lib/python3.11/site-packages/shap/utils/_types.py",
+    "lib/python3.11/site-packages/shap/utils/_warnings.py",
+    "lib/python3.11/site-packages/shap/utils/image.py",
+    "lib/python3.11/site-packages/shap/utils/transformers.py",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/shap-0.51.0.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/README.md",
+        "path_type": "hardlink",
+        "sha256": "03ffe32256c52dfba60a1067e23bc64dc4eb1dbdea0a207eb732926ca41b7262",
+        "size_in_bytes": 614,
+        "sha256_in_prefix": "03ffe32256c52dfba60a1067e23bc64dc4eb1dbdea0a207eb732926ca41b7262"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/actions/_action.py",
+        "path_type": "hardlink",
+        "sha256": "f94e5e959ebf7285fbc22db8da59754c9905fd66326388bc60fd00b0bf37eedf",
+        "size_in_bytes": 681,
+        "sha256_in_prefix": "f94e5e959ebf7285fbc22db8da59754c9905fd66326388bc60fd00b0bf37eedf"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/actions/_optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "ececdfb923505e576d32c067983506c14f8ca1bbf7fb2dac699c5b0a84bcd101",
+        "size_in_bytes": 2889,
+        "sha256_in_prefix": "ececdfb923505e576d32c067983506c14f8ca1bbf7fb2dac699c5b0a84bcd101"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/benchmark/framework.py",
+        "path_type": "hardlink",
+        "sha256": "1a59e0c9d808cca6899f7cb5e5293d308596376e12d60f2078587e4e954408ad",
+        "size_in_bytes": 1880,
+        "sha256_in_prefix": "1a59e0c9d808cca6899f7cb5e5293d308596376e12d60f2078587e4e954408ad"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/benchmark/perturbation.py",
+        "path_type": "hardlink",
+        "sha256": "1de366682b7d5a91f18cfce19b5f2069dbf2e607905f4672964fc1c0ad8d3762",
+        "size_in_bytes": 2053,
+        "sha256_in_prefix": "1de366682b7d5a91f18cfce19b5f2069dbf2e607905f4672964fc1c0ad8d3762"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/benchmark/test_imports.py",
+        "path_type": "hardlink",
+        "sha256": "136b7bd469232e3998393d0f7508f88f1997c58370e245e9a7e61f4c07066c47",
+        "size_in_bytes": 153,
+        "sha256_in_prefix": "136b7bd469232e3998393d0f7508f88f1997c58370e245e9a7e61f4c07066c47"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "2c8750f31aa51a5128fa3e0e4ba5835d04d654ce0537191e7c6f8bfd223200ee",
+        "size_in_bytes": 2312,
+        "sha256_in_prefix": "2c8750f31aa51a5128fa3e0e4ba5835d04d654ce0537191e7c6f8bfd223200ee"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/datasets_to_cache.py",
+        "path_type": "hardlink",
+        "sha256": "f9ca0fed1637a2228bfdefc440799bc6fbcffe66c5e03b82181c8edf2a1aff45",
+        "size_in_bytes": 2128,
+        "sha256_in_prefix": "f9ca0fed1637a2228bfdefc440799bc6fbcffe66c5e03b82181c8edf2a1aff45"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6f4c9a5f451753c830273285df4272671cb96433c01752b78bbc775f6f587a65",
+        "size_in_bytes": 50,
+        "sha256_in_prefix": "6f4c9a5f451753c830273285df4272671cb96433c01752b78bbc775f6f587a65"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/common.py",
+        "path_type": "hardlink",
+        "sha256": "eb258035ce7d8487911966688226a67ee5fbf8e091b3963c51b9375cedbf3907",
+        "size_in_bytes": 4865,
+        "sha256_in_prefix": "eb258035ce7d8487911966688226a67ee5fbf8e091b3963c51b9375cedbf3907"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "48a26ab6ae75b6c39f44089faa3789daea26c15d7426c336a3673651420928be",
+        "size_in_bytes": 2542,
+        "sha256_in_prefix": "48a26ab6ae75b6c39f44089faa3789daea26c15d7426c336a3673651420928be"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/other/test_maple.py",
+        "path_type": "hardlink",
+        "sha256": "f9dca91f145e8a823f52be8c8beba67349304134233c621f9b481f0108756a42",
+        "size_in_bytes": 437,
+        "sha256_in_prefix": "f9dca91f145e8a823f52be8c8beba67349304134233c621f9b481f0108756a42"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/other/test_ubjson.py",
+        "path_type": "hardlink",
+        "sha256": "9b4f7e90d0b808f7024443543e1fec96017cfac243f310a29b0bcbfe74a84c35",
+        "size_in_bytes": 4302,
+        "sha256_in_prefix": "9b4f7e90d0b808f7024443543e1fec96017cfac243f310a29b0bcbfe74a84c35"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_coalition.py",
+        "path_type": "hardlink",
+        "sha256": "a2390af88270743a6a76a7c0b6e71d146f9a802ecdb9b05e2654f8ac3890ed12",
+        "size_in_bytes": 3206,
+        "sha256_in_prefix": "a2390af88270743a6a76a7c0b6e71d146f9a802ecdb9b05e2654f8ac3890ed12"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_deep.py",
+        "path_type": "hardlink",
+        "sha256": "748bf00be005df8374ca3dc7350da889f275a2f10f64c19b2f5157d85d6ed3b3",
+        "size_in_bytes": 26497,
+        "sha256_in_prefix": "748bf00be005df8374ca3dc7350da889f275a2f10f64c19b2f5157d85d6ed3b3"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_exact.py",
+        "path_type": "hardlink",
+        "sha256": "d10fe5b182442d7ec1819871d7477e7e2366425a9a74762a03fe886ab5fe5db2",
+        "size_in_bytes": 2313,
+        "sha256_in_prefix": "d10fe5b182442d7ec1819871d7477e7e2366425a9a74762a03fe886ab5fe5db2"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_explainer.py",
+        "path_type": "hardlink",
+        "sha256": "800067c45a4a578004222dede5eb2ec67018445e958f32a7acb847959e9f4d5e",
+        "size_in_bytes": 3815,
+        "sha256_in_prefix": "800067c45a4a578004222dede5eb2ec67018445e958f32a7acb847959e9f4d5e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_gpu_tree.py",
+        "path_type": "hardlink",
+        "sha256": "c3fab060bd8f2170144bb936ab17061dec2c82815e3d1fe59e86e020925ced9f",
+        "size_in_bytes": 9094,
+        "sha256_in_prefix": "c3fab060bd8f2170144bb936ab17061dec2c82815e3d1fe59e86e020925ced9f"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_gradient.py",
+        "path_type": "hardlink",
+        "sha256": "f171601fc1259ca062aebfd8d7ef3c7f1701d8f972756cb9e1ab07fa60cd8ad3",
+        "size_in_bytes": 17414,
+        "sha256_in_prefix": "f171601fc1259ca062aebfd8d7ef3c7f1701d8f972756cb9e1ab07fa60cd8ad3"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_kernel.py",
+        "path_type": "hardlink",
+        "sha256": "f3d50e045a3347648f2cd65ef3d1672cc3497a3af808220549c70122cdb046de",
+        "size_in_bytes": 15787,
+        "sha256_in_prefix": "f3d50e045a3347648f2cd65ef3d1672cc3497a3af808220549c70122cdb046de"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_linear.py",
+        "path_type": "hardlink",
+        "sha256": "4c4b96f3d6131ecd006ba4c198f32729aec0193481acc5c2433c919446ee1296",
+        "size_in_bytes": 9254,
+        "sha256_in_prefix": "4c4b96f3d6131ecd006ba4c198f32729aec0193481acc5c2433c919446ee1296"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_partition.py",
+        "path_type": "hardlink",
+        "sha256": "cd29580accb1b2837a335fdba24c33de1cbc6ec3d1db92ad68cd1cd48728f0a7",
+        "size_in_bytes": 2823,
+        "sha256_in_prefix": "cd29580accb1b2837a335fdba24c33de1cbc6ec3d1db92ad68cd1cd48728f0a7"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_permutation.py",
+        "path_type": "hardlink",
+        "sha256": "b92ed06d4b4f013e24fa7d51cdb8b42539ef45ca14601932acf831abe3bcb9b7",
+        "size_in_bytes": 3315,
+        "sha256_in_prefix": "b92ed06d4b4f013e24fa7d51cdb8b42539ef45ca14601932acf831abe3bcb9b7"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_sampling.py",
+        "path_type": "hardlink",
+        "sha256": "f8d8f9d0caa887b76f2706f9c48fcce13f354dc3ef25b63a6fc49c86814fd83d",
+        "size_in_bytes": 1992,
+        "sha256_in_prefix": "f8d8f9d0caa887b76f2706f9c48fcce13f354dc3ef25b63a6fc49c86814fd83d"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/explainers/test_tree.py",
+        "path_type": "hardlink",
+        "sha256": "8915c7144085bc7dd126525b3f9e39e6f36d13c1b23edae516e66cc81cb0d120",
+        "size_in_bytes": 115643,
+        "sha256_in_prefix": "8915c7144085bc7dd126525b3f9e39e6f36d13c1b23edae516e66cc81cb0d120"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/gpu_tree_tests.ipynb",
+        "path_type": "hardlink",
+        "sha256": "c55eabb845b8477a292720348ce303ad6a127a62bb69e08cfa74c18e0348bc42",
+        "size_in_bytes": 15303,
+        "sha256_in_prefix": "c55eabb845b8477a292720348ce303ad6a127a62bb69e08cfa74c18e0348bc42"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_composite.py",
+        "path_type": "hardlink",
+        "sha256": "e5807643b894c88ac5ec4b21cfb210c6878558fedbc5689721e75c17e333d8e0",
+        "size_in_bytes": 7817,
+        "sha256_in_prefix": "e5807643b894c88ac5ec4b21cfb210c6878558fedbc5689721e75c17e333d8e0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_custom.py",
+        "path_type": "hardlink",
+        "sha256": "5bba84973d6c5818a8a66bded916acedf39787cc4cd48ba057622de9c9ada70e",
+        "size_in_bytes": 602,
+        "sha256_in_prefix": "5bba84973d6c5818a8a66bded916acedf39787cc4cd48ba057622de9c9ada70e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_fixed.py",
+        "path_type": "hardlink",
+        "sha256": "2f1063aee0518e1b82d4289bc08a007d57b1cb8877fca718aafb9b45dec94457",
+        "size_in_bytes": 2199,
+        "sha256_in_prefix": "2f1063aee0518e1b82d4289bc08a007d57b1cb8877fca718aafb9b45dec94457"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_fixed_composite.py",
+        "path_type": "hardlink",
+        "sha256": "af51ae62e100d9009951c8b8fda9c8bb8ae73a5925ce46b00c81325c8eeec1fa",
+        "size_in_bytes": 2031,
+        "sha256_in_prefix": "af51ae62e100d9009951c8b8fda9c8bb8ae73a5925ce46b00c81325c8eeec1fa"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_image.py",
+        "path_type": "hardlink",
+        "sha256": "58c256d7dc2c50b8128d4e7badfd958573cb28457351983ba8be745591a2a63f",
+        "size_in_bytes": 4201,
+        "sha256_in_prefix": "58c256d7dc2c50b8128d4e7badfd958573cb28457351983ba8be745591a2a63f"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_masker.py",
+        "path_type": "hardlink",
+        "sha256": "6d0a6501e788af1d74b40923f2124a1303853cf51abf1bdc5f4431c67198d658",
+        "size_in_bytes": 2005,
+        "sha256_in_prefix": "6d0a6501e788af1d74b40923f2124a1303853cf51abf1bdc5f4431c67198d658"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_masker_with_explainers.py",
+        "path_type": "hardlink",
+        "sha256": "68d0a7b8188da4d6b09ed693a371f9736322a2689aa901b849cc7382599e8276",
+        "size_in_bytes": 6200,
+        "sha256_in_prefix": "68d0a7b8188da4d6b09ed693a371f9736322a2689aa901b849cc7382599e8276"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_output_composite.py",
+        "path_type": "hardlink",
+        "sha256": "fe7347407f4f9ec9a316ec833ecfada52c36372aa5063677877ecae709137efa",
+        "size_in_bytes": 6644,
+        "sha256_in_prefix": "fe7347407f4f9ec9a316ec833ecfada52c36372aa5063677877ecae709137efa"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_tabular.py",
+        "path_type": "hardlink",
+        "sha256": "ad6cee58e47469692ffe28fabda9076a17c3f29d06da393d72dcc4f1a76a9b3e",
+        "size_in_bytes": 7779,
+        "sha256_in_prefix": "ad6cee58e47469692ffe28fabda9076a17c3f29d06da393d72dcc4f1a76a9b3e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/maskers/test_text.py",
+        "path_type": "hardlink",
+        "sha256": "f43acc728862e635702aa4e03b84f56e5f2df0ba04837e8b59cdf55ff45fe57c",
+        "size_in_bytes": 11691,
+        "sha256_in_prefix": "f43acc728862e635702aa4e03b84f56e5f2df0ba04837e8b59cdf55ff45fe57c"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/models/test_teacher_forcing_logits.py",
+        "path_type": "hardlink",
+        "sha256": "735f6a4b43a601c2b2eb023e1bacf8110dbcfbc5a0a5595647570583c3056b7c",
+        "size_in_bytes": 3832,
+        "sha256_in_prefix": "735f6a4b43a601c2b2eb023e1bacf8110dbcfbc5a0a5595647570583c3056b7c"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/models/test_text_generation.py",
+        "path_type": "hardlink",
+        "sha256": "83869af6dfaeee2af8985f0d7b7768c9ac74785b55f9c53e8fa33ba2633d3336",
+        "size_in_bytes": 1836,
+        "sha256_in_prefix": "83869af6dfaeee2af8985f0d7b7768c9ac74785b55f9c53e8fa33ba2633d3336"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3eb17b299e4c81227a44c264411f509958b72abab43033ff9089ae2172900174",
+        "size_in_bytes": 507,
+        "sha256_in_prefix": "3eb17b299e4c81227a44c264411f509958b72abab43033ff9089ae2172900174"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar.png",
+        "path_type": "hardlink",
+        "sha256": "a3d6b831dd78fb92295725d73d90692577154a54c114a3d55938f8921920120a",
+        "size_in_bytes": 40047,
+        "sha256_in_prefix": "a3d6b831dd78fb92295725d73d90692577154a54c114a3d55938f8921920120a"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_local_feature_importance.png",
+        "path_type": "hardlink",
+        "sha256": "6d8c56c1e9ac1be191a1e877870ea139a9cff6098f899ac13f6173ad46e6fe65",
+        "size_in_bytes": 45828,
+        "sha256_in_prefix": "6d8c56c1e9ac1be191a1e877870ea139a9cff6098f899ac13f6173ad46e6fe65"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_with_clustering.png",
+        "path_type": "hardlink",
+        "sha256": "301917dc744b7111efa71d51985ceb9b5d75abb94b241b6ecfc44d8ae8ad9057",
+        "size_in_bytes": 51592,
+        "sha256_in_prefix": "301917dc744b7111efa71d51985ceb9b5d75abb94b241b6ecfc44d8ae8ad9057"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_bar_with_cohorts_dict.png",
+        "path_type": "hardlink",
+        "sha256": "dfe75da53da6f5066062bef2798b63bcfb8a6a534da8130dd527c90964427646",
+        "size_in_bytes": 33429,
+        "sha256_in_prefix": "dfe75da53da6f5066062bef2798b63bcfb8a6a534da8130dd527c90964427646"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_beeswarm.png",
+        "path_type": "hardlink",
+        "sha256": "e97a078e29b3c6bad7ef91cf2a12169eaa3ab0b2cb8fdbb6346634908b757136",
+        "size_in_bytes": 69996,
+        "sha256_in_prefix": "e97a078e29b3c6bad7ef91cf2a12169eaa3ab0b2cb8fdbb6346634908b757136"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_beeswarm_no_group_remaining.png",
+        "path_type": "hardlink",
+        "sha256": "ce729fdfa95cc2ff50baa1d33ea1c9bcd8fc67fc37f9df1e9d1acf0322908f41",
+        "size_in_bytes": 69848,
+        "sha256_in_prefix": "ce729fdfa95cc2ff50baa1d33ea1c9bcd8fc67fc37f9df1e9d1acf0322908f41"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue.png",
+        "path_type": "hardlink",
+        "sha256": "cd3e1556e9f06779ae2748ec01e76b97ed6987cd38def7b58de58fecce206783",
+        "size_in_bytes": 1050,
+        "sha256_in_prefix": "cd3e1556e9f06779ae2748ec01e76b97ed6987cd38def7b58de58fecce206783"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_circle.png",
+        "path_type": "hardlink",
+        "sha256": "e597d96b85d359559316b8d10cf453de5766ad939d0dc6e21922929c261ced86",
+        "size_in_bytes": 1153,
+        "sha256_in_prefix": "e597d96b85d359559316b8d10cf453de5766ad939d0dc6e21922929c261ced86"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_no_bounds.png",
+        "path_type": "hardlink",
+        "sha256": "61f6f17494ddb7a8fd1af1764de81388a4409bd6a635fcf0f4f7fb20d29c4ba9",
+        "size_in_bytes": 992,
+        "sha256_in_prefix": "61f6f17494ddb7a8fd1af1764de81388a4409bd6a635fcf0f4f7fb20d29c4ba9"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_blue_transparent.png",
+        "path_type": "hardlink",
+        "sha256": "746e9d634ebcc4e17f6ee9b43849fb3b920c32bcf168e9b8fe062c55260c61a4",
+        "size_in_bytes": 878,
+        "sha256_in_prefix": "746e9d634ebcc4e17f6ee9b43849fb3b920c32bcf168e9b8fe062c55260c61a4"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_transparent_blue.png",
+        "path_type": "hardlink",
+        "sha256": "e31d489f48e035a5397dcc4b06419a3cf0910b02b219fdb3db1831a5d57d7444",
+        "size_in_bytes": 946,
+        "sha256_in_prefix": "e31d489f48e035a5397dcc4b06419a3cf0910b02b219fdb3db1831a5d57d7444"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_red_white_blue.png",
+        "path_type": "hardlink",
+        "sha256": "bd57bed1983c7aa70ba0773c93d8ff0e0d18467bca1fda660ff1a2f1ecf05687",
+        "size_in_bytes": 860,
+        "sha256_in_prefix": "bd57bed1983c7aa70ba0773c93d8ff0e0d18467bca1fda660ff1a2f1ecf05687"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_transparent_blue.png",
+        "path_type": "hardlink",
+        "sha256": "248c7f42d24537a13f4b3ca94a1bb53236ef1a98bdc5e9bc9ab57d227a3680d1",
+        "size_in_bytes": 849,
+        "sha256_in_prefix": "248c7f42d24537a13f4b3ca94a1bb53236ef1a98bdc5e9bc9ab57d227a3680d1"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_colormaps_transparent_red.png",
+        "path_type": "hardlink",
+        "sha256": "c69f65a5de461338519742269c7e9b3a176795cf9b8bf1c91f556114fb0f3874",
+        "size_in_bytes": 859,
+        "sha256_in_prefix": "c69f65a5de461338519742269c7e9b3a176795cf9b8bf1c91f556114fb0f3874"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_multioutput.png",
+        "path_type": "hardlink",
+        "sha256": "4d9ee1fb18e06e2fce78f35117909c95621ad7b440dfdd6a22a27c9fe0bf19a5",
+        "size_in_bytes": 48734,
+        "sha256_in_prefix": "4d9ee1fb18e06e2fce78f35117909c95621ad7b440dfdd6a22a27c9fe0bf19a5"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot.png",
+        "path_type": "hardlink",
+        "sha256": "2d17a6a41f6f7dca52228d0df0d861cfaf2709bf65c3495e95a598cdfc37e386",
+        "size_in_bytes": 72456,
+        "sha256_in_prefix": "2d17a6a41f6f7dca52228d0df0d861cfaf2709bf65c3495e95a598cdfc37e386"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot_interactions.png",
+        "path_type": "hardlink",
+        "sha256": "fe15aa019bad5de8ec45e0313c1ec71eeb4fa0e907c9791367e475462e056ed0",
+        "size_in_bytes": 116137,
+        "sha256_in_prefix": "fe15aa019bad5de8ec45e0313c1ec71eeb4fa0e907c9791367e475462e056ed0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_decision_plot_single_instance.png",
+        "path_type": "hardlink",
+        "sha256": "c6d9a5030aa0d8250a3d1f44d1cda55a50ac5d598e3794608fc6693b95bd05f0",
+        "size_in_bytes": 54585,
+        "sha256_in_prefix": "c6d9a5030aa0d8250a3d1f44d1cda55a50ac5d598e3794608fc6693b95bd05f0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_array_js.png",
+        "path_type": "hardlink",
+        "sha256": "1e49873e866b55793f2e1dfde260d3fe7f4ab4db6768d3e71c61fd2ab536099f",
+        "size_in_bytes": 25822,
+        "sha256_in_prefix": "1e49873e866b55793f2e1dfde260d3fe7f4ab4db6768d3e71c61fd2ab536099f"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_js.png",
+        "path_type": "hardlink",
+        "sha256": "186cf3694a061721ba14ec925fec28ff60c8c5ea5b808425c3e0e41f46b7edbb",
+        "size_in_bytes": 28004,
+        "sha256_in_prefix": "186cf3694a061721ba14ec925fec28ff60c8c5ea5b808425c3e0e41f46b7edbb"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_plot_negative_sign.png",
+        "path_type": "hardlink",
+        "sha256": "78505193c55e34090c1a484cb70c0d4e7c95eb4c303bfc25c75084d6d2cf82c9",
+        "size_in_bytes": 14719,
+        "sha256_in_prefix": "78505193c55e34090c1a484cb70c0d4e7c95eb4c303bfc25c75084d6d2cf82c9"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_force_plot_positive_sign.png",
+        "path_type": "hardlink",
+        "sha256": "a539674829399fb46aad23f092f1699902bd00a762308bb03677d201133a3a5f",
+        "size_in_bytes": 13600,
+        "sha256_in_prefix": "a539674829399fb46aad23f092f1699902bd00a762308bb03677d201133a3a5f"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_group_difference.png",
+        "path_type": "hardlink",
+        "sha256": "9c20b8852d90bfd08e38c63c54a304e62f9170f4e07d0829af4258d84da2e8ae",
+        "size_in_bytes": 34104,
+        "sha256_in_prefix": "9c20b8852d90bfd08e38c63c54a304e62f9170f4e07d0829af4258d84da2e8ae"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_heatmap.png",
+        "path_type": "hardlink",
+        "sha256": "6ffba2248e6e7b162b4685d2317df558cdb9c32cb2780f09668d0a840118ed93",
+        "size_in_bytes": 54402,
+        "sha256_in_prefix": "6ffba2248e6e7b162b4685d2317df558cdb9c32cb2780f09668d0a840118ed93"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_heatmap_feature_order.png",
+        "path_type": "hardlink",
+        "sha256": "f67c01e7eb82453b329b55a88b815c16243caae4efa10d12e05d358dd6e988d8",
+        "size_in_bytes": 42631,
+        "sha256_in_prefix": "f67c01e7eb82453b329b55a88b815c16243caae4efa10d12e05d358dd6e988d8"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi.png",
+        "path_type": "hardlink",
+        "sha256": "fa32e1d94ba66db9fed762502e26c3248b64f944537adb79ebf295c042fc07dc",
+        "size_in_bytes": 343506,
+        "sha256_in_prefix": "fa32e1d94ba66db9fed762502e26c3248b64f944537adb79ebf295c042fc07dc"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_labels_per_row_list.png",
+        "path_type": "hardlink",
+        "sha256": "5dd3665f11c3b10dd15ad88e4ff1cc9c985bfa7c2d14aa41765a79dad603a02e",
+        "size_in_bytes": 350953,
+        "sha256_in_prefix": "5dd3665f11c3b10dd15ad88e4ff1cc9c985bfa7c2d14aa41765a79dad603a02e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_labels_per_row_ndarray.png",
+        "path_type": "hardlink",
+        "sha256": "5dd3665f11c3b10dd15ad88e4ff1cc9c985bfa7c2d14aa41765a79dad603a02e",
+        "size_in_bytes": 350953,
+        "sha256_in_prefix": "5dd3665f11c3b10dd15ad88e4ff1cc9c985bfa7c2d14aa41765a79dad603a02e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_multi_no_labels.png",
+        "path_type": "hardlink",
+        "sha256": "f4088277ecb7d9a7bd57ec550b52e1ca7ced092ea61c15c002643fb390adb1de",
+        "size_in_bytes": 346908,
+        "sha256_in_prefix": "f4088277ecb7d9a7bd57ec550b52e1ca7ced092ea61c15c002643fb390adb1de"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_image_single.png",
+        "path_type": "hardlink",
+        "sha256": "d04e95bf4090eb84df54b4d4c992b68f4a06ebd5308af4687cc85396fa21d3cd",
+        "size_in_bytes": 261494,
+        "sha256_in_prefix": "d04e95bf4090eb84df54b4d4c992b68f4a06ebd5308af4687cc85396fa21d3cd"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_categorical.png",
+        "path_type": "hardlink",
+        "sha256": "589137ad89f19a66f9bbd026d7c05462d585be297422e6775d13125aa525af51",
+        "size_in_bytes": 31658,
+        "sha256_in_prefix": "589137ad89f19a66f9bbd026d7c05462d585be297422e6775d13125aa525af51"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_custom.png",
+        "path_type": "hardlink",
+        "sha256": "b3732dd927ac598dc2e3f7742a22e1b7ba38c9e62996ee6ccfbd2eb1f6f0df77",
+        "size_in_bytes": 30737,
+        "sha256_in_prefix": "b3732dd927ac598dc2e3f7742a22e1b7ba38c9e62996ee6ccfbd2eb1f6f0df77"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_dotchain.png",
+        "path_type": "hardlink",
+        "sha256": "5a65807a50ce892d9998d376108cec353848026107db8317551ebfd3686d917a",
+        "size_in_bytes": 20919,
+        "sha256_in_prefix": "5a65807a50ce892d9998d376108cec353848026107db8317551ebfd3686d917a"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_interaction.png",
+        "path_type": "hardlink",
+        "sha256": "937f84c2a3d5c3e6a1b840e3b134c6b2fd0fc43e204033f8e4e4bb32004736f1",
+        "size_in_bytes": 37498,
+        "sha256_in_prefix": "937f84c2a3d5c3e6a1b840e3b134c6b2fd0fc43e204033f8e4e4bb32004736f1"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_multiple_cols_overlay.png",
+        "path_type": "hardlink",
+        "sha256": "6160027ab241d0142a9c6b3c980eefe4315b2ee27cfffe98456799f1579e5934",
+        "size_in_bytes": 31672,
+        "sha256_in_prefix": "6160027ab241d0142a9c6b3c980eefe4315b2ee27cfffe98456799f1579e5934"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input0.png",
+        "path_type": "hardlink",
+        "sha256": "9b95f0dd231c38b4b25f80f9ab46b16ef0790b28ad9a00f218e0d706dc052323",
+        "size_in_bytes": 15029,
+        "sha256_in_prefix": "9b95f0dd231c38b4b25f80f9ab46b16ef0790b28ad9a00f218e0d706dc052323"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input1.png",
+        "path_type": "hardlink",
+        "sha256": "789270a6b8c6b99bea663f20e0022dd94b50a4c874ab744bd5b73e138e1bdc70",
+        "size_in_bytes": 14352,
+        "sha256_in_prefix": "789270a6b8c6b99bea663f20e0022dd94b50a4c874ab744bd5b73e138e1bdc70"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_plot_value_input_input2.png",
+        "path_type": "hardlink",
+        "sha256": "9e14fe95b9d1f8178a62493d4b6ca692096bddb4a2958f6e5267ee03d3141df8",
+        "size_in_bytes": 15054,
+        "sha256_in_prefix": "9e14fe95b9d1f8178a62493d4b6ca692096bddb4a2958f6e5267ee03d3141df8"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_scatter_single.png",
+        "path_type": "hardlink",
+        "sha256": "66a365e161dd2abb67f6c5923610e5abdec7cf20197377a83435a3f83d3a0ab7",
+        "size_in_bytes": 18742,
+        "sha256_in_prefix": "66a365e161dd2abb67f6c5923610e5abdec7cf20197377a83435a3f83d3a0ab7"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary.png",
+        "path_type": "hardlink",
+        "sha256": "af08a4f929714e335a70ecdfb656c15461aa3b02a841859a28e0e7c10a6b48bb",
+        "size_in_bytes": 22259,
+        "sha256_in_prefix": "af08a4f929714e335a70ecdfb656c15461aa3b02a841859a28e0e7c10a6b48bb"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_bar_multiclass.png",
+        "path_type": "hardlink",
+        "sha256": "87b11042e9d51fc1d9b4b3a03f8189c436d8b8b0ad0963cbbeaa290212bc5a66",
+        "size_in_bytes": 27139,
+        "sha256_in_prefix": "87b11042e9d51fc1d9b4b3a03f8189c436d8b8b0ad0963cbbeaa290212bc5a66"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_bar_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "8b6303cca05fa72ca97ee82144d87dd2234a7e81dd2de771dc363982444483e2",
+        "size_in_bytes": 22274,
+        "sha256_in_prefix": "8b6303cca05fa72ca97ee82144d87dd2234a7e81dd2de771dc363982444483e2"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_compact_dot_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "c851bc7fa25cfb86c0cb3c7d576cd030647b77b3f44448ba8f048e54a1c9e2e9",
+        "size_in_bytes": 210900,
+        "sha256_in_prefix": "c851bc7fa25cfb86c0cb3c7d576cd030647b77b3f44448ba8f048e54a1c9e2e9"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_dot_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "eb0d84b9e1335f45eaa4402d64699246c371a0febb6a7d4e2c39caa304232644",
+        "size_in_bytes": 33323,
+        "sha256_in_prefix": "eb0d84b9e1335f45eaa4402d64699246c371a0febb6a7d4e2c39caa304232644"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_layered_violin_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "fd23a39e202d1aedcc1054ec4ce6d4bd28d301a618c5fed74779178661bb2cd0",
+        "size_in_bytes": 80003,
+        "sha256_in_prefix": "fd23a39e202d1aedcc1054ec4ce6d4bd28d301a618c5fed74779178661bb2cd0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class.png",
+        "path_type": "hardlink",
+        "sha256": "8aef2eece3be2c69779dd524d13960ec6552c9561ab01a51f772eed1e5076e6b",
+        "size_in_bytes": 27212,
+        "sha256_in_prefix": "8aef2eece3be2c69779dd524d13960ec6552c9561ab01a51f772eed1e5076e6b"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class_legend.png",
+        "path_type": "hardlink",
+        "sha256": "8388f44225a12b5c90559fd759f5917928cbfabbeb8a29789f64f9e0a94958ef",
+        "size_in_bytes": 30579,
+        "sha256_in_prefix": "8388f44225a12b5c90559fd759f5917928cbfabbeb8a29789f64f9e0a94958ef"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multi_class_legend_decimals.png",
+        "path_type": "hardlink",
+        "sha256": "d5cda807d8d87bddff44519245327b6af082aa09d758203c7c03b4c3c1075867",
+        "size_in_bytes": 30771,
+        "sha256_in_prefix": "d5cda807d8d87bddff44519245327b6af082aa09d758203c7c03b4c3c1075867"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_multiclass_explanation.png",
+        "path_type": "hardlink",
+        "sha256": "d38ab7a43cfc25b8d5ac8d4f328ec58cfe2a52ec5aff65557e1fa01051ee22ba",
+        "size_in_bytes": 27121,
+        "sha256_in_prefix": "d38ab7a43cfc25b8d5ac8d4f328ec58cfe2a52ec5aff65557e1fa01051ee22ba"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot.png",
+        "path_type": "hardlink",
+        "sha256": "18e2b0dc2ea6f6d3859a64c47bab05e0f48a0de4ecf98ca07bb41d9069f546b2",
+        "size_in_bytes": 69927,
+        "sha256_in_prefix": "18e2b0dc2ea6f6d3859a64c47bab05e0f48a0de4ecf98ca07bb41d9069f546b2"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot_interaction.png",
+        "path_type": "hardlink",
+        "sha256": "9fa8a81c8958f5570a0fbe2aae9e1fdd8f990330ce4eb231d51e5b3e1be347d0",
+        "size_in_bytes": 143758,
+        "sha256_in_prefix": "9fa8a81c8958f5570a0fbe2aae9e1fdd8f990330ce4eb231d51e5b3e1be347d0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_plot_twice.png",
+        "path_type": "hardlink",
+        "sha256": "cb92807cdbbd3fbad31a738b6f23638f4e28224a527fbbf9d023a704c99b8588",
+        "size_in_bytes": 76397,
+        "sha256_in_prefix": "cb92807cdbbd3fbad31a738b6f23638f4e28224a527fbbf9d023a704c99b8588"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_violin_regression.png",
+        "path_type": "hardlink",
+        "sha256": "49baeba9e85cc03973d454a9c9181c11c8c3fab6628b2b84ea01feb72085dbd1",
+        "size_in_bytes": 28841,
+        "sha256_in_prefix": "49baeba9e85cc03973d454a9c9181c11c8c3fab6628b2b84ea01feb72085dbd1"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_violin_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "faed4ad338b5fbac66569c0d7042a5edde9cc702105e216de9467127fef06a8e",
+        "size_in_bytes": 39078,
+        "sha256_in_prefix": "faed4ad338b5fbac66569c0d7042a5edde9cc702105e216de9467127fef06a8e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_with_data.png",
+        "path_type": "hardlink",
+        "sha256": "eb0d84b9e1335f45eaa4402d64699246c371a0febb6a7d4e2c39caa304232644",
+        "size_in_bytes": 33323,
+        "sha256_in_prefix": "eb0d84b9e1335f45eaa4402d64699246c371a0febb6a7d4e2c39caa304232644"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_summary_with_log_scale.png",
+        "path_type": "hardlink",
+        "sha256": "b6c1fab6dfce6143e7a6c983b83f798716736f55bf251daad8207bd3e09df7df",
+        "size_in_bytes": 21493,
+        "sha256_in_prefix": "b6c1fab6dfce6143e7a6c983b83f798716736f55bf251daad8207bd3e09df7df"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_violin.png",
+        "path_type": "hardlink",
+        "sha256": "a3c617b8a37fb260c49fe4131ed4121349fe55092816e220156646e2d7a608bb",
+        "size_in_bytes": 48053,
+        "sha256_in_prefix": "a3c617b8a37fb260c49fe4131ed4121349fe55092816e220156646e2d7a608bb"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall.png",
+        "path_type": "hardlink",
+        "sha256": "e7fa879c84f89517017afbc2eb73a09f6afdb3f7a6968e045f1d1a37983ac51f",
+        "size_in_bytes": 50612,
+        "sha256_in_prefix": "e7fa879c84f89517017afbc2eb73a09f6afdb3f7a6968e045f1d1a37983ac51f"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_bounds.png",
+        "path_type": "hardlink",
+        "sha256": "6092f7eb1bd120505dabd748cab30ddce38b6baa56c80183d50c960b239059ff",
+        "size_in_bytes": 51413,
+        "sha256_in_prefix": "6092f7eb1bd120505dabd748cab30ddce38b6baa56c80183d50c960b239059ff"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_custom_style.png",
+        "path_type": "hardlink",
+        "sha256": "c3a5b991ce0261b35eb28bba975cb8ad7511da0b80fa78c060ef35795cc4758a",
+        "size_in_bytes": 49279,
+        "sha256_in_prefix": "c3a5b991ce0261b35eb28bba975cb8ad7511da0b80fa78c060ef35795cc4758a"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/baseline/test_waterfall_legacy.png",
+        "path_type": "hardlink",
+        "sha256": "b30ac4454745bea919ffe7f71aac6b99c879dd7eb9fe7ab1d827e3442b33dcb1",
+        "size_in_bytes": 42947,
+        "sha256_in_prefix": "b30ac4454745bea919ffe7f71aac6b99c879dd7eb9fe7ab1d827e3442b33dcb1"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "46c9accc62a1c9ea1f9206ae1703d2574bd40b07782b65f18f524871496e0dac",
+        "size_in_bytes": 877,
+        "sha256_in_prefix": "46c9accc62a1c9ea1f9206ae1703d2574bd40b07782b65f18f524871496e0dac"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_bar.py",
+        "path_type": "hardlink",
+        "sha256": "3a6b82fb84205c1855b8ad7c8dbedac3f15335622c2a0e69254d1995a9b61ec4",
+        "size_in_bytes": 3462,
+        "sha256_in_prefix": "3a6b82fb84205c1855b8ad7c8dbedac3f15335622c2a0e69254d1995a9b61ec4"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_beeswarm.py",
+        "path_type": "hardlink",
+        "sha256": "fc8042b5fd83dc4a384fd83b509e66cbbf7bdf35b9583c85608192ea32108215",
+        "size_in_bytes": 3336,
+        "sha256_in_prefix": "fc8042b5fd83dc4a384fd83b509e66cbbf7bdf35b9583c85608192ea32108215"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_colors.py",
+        "path_type": "hardlink",
+        "sha256": "9fe9e23ea804369a733aeb5259ecb10baaf05662b91f532e443748fb076f02c4",
+        "size_in_bytes": 1403,
+        "sha256_in_prefix": "9fe9e23ea804369a733aeb5259ecb10baaf05662b91f532e443748fb076f02c4"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_decision.py",
+        "path_type": "hardlink",
+        "sha256": "39877f0c67c1e461ddfbf3a1f30d83be21eb2d54bb448767c18843b77c858890",
+        "size_in_bytes": 18178,
+        "sha256_in_prefix": "39877f0c67c1e461ddfbf3a1f30d83be21eb2d54bb448767c18843b77c858890"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_dependence.py",
+        "path_type": "hardlink",
+        "sha256": "7ed72395e077bb99550872ad28c2c866cfea3ecab9bb4ccf8e84254101886b73",
+        "size_in_bytes": 1262,
+        "sha256_in_prefix": "7ed72395e077bb99550872ad28c2c866cfea3ecab9bb4ccf8e84254101886b73"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_dependence_string_features.py",
+        "path_type": "hardlink",
+        "sha256": "52a6f2474b77ad7b6075fbbd77c2e210678aaac36d18e67bbaa2f3db30c18682",
+        "size_in_bytes": 2714,
+        "sha256_in_prefix": "52a6f2474b77ad7b6075fbbd77c2e210678aaac36d18e67bbaa2f3db30c18682"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_force.py",
+        "path_type": "hardlink",
+        "sha256": "78e4d01baa4e19546eed066ce5633ee94b6434e3d13f346546e285c15dabeae5",
+        "size_in_bytes": 3802,
+        "sha256_in_prefix": "78e4d01baa4e19546eed066ce5633ee94b6434e3d13f346546e285c15dabeae5"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_force_js.py",
+        "path_type": "hardlink",
+        "sha256": "07d1b10ef2b2ccda1c4e4ed16dd0f3d4acfa7757642ee30bfb2080c827f807d9",
+        "size_in_bytes": 6353,
+        "sha256_in_prefix": "07d1b10ef2b2ccda1c4e4ed16dd0f3d4acfa7757642ee30bfb2080c827f807d9"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_group_difference.py",
+        "path_type": "hardlink",
+        "sha256": "3ac6f9f60c2d641938a792bdaad3d189c265bb1431ecd2ffba6b5c21dff4da6e",
+        "size_in_bytes": 556,
+        "sha256_in_prefix": "3ac6f9f60c2d641938a792bdaad3d189c265bb1431ecd2ffba6b5c21dff4da6e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_heatmap.py",
+        "path_type": "hardlink",
+        "sha256": "a03df002b1b4bf64a582d1f7c1b51c1c1ad6681a19dca5c3f12fffbc5848a5b2",
+        "size_in_bytes": 745,
+        "sha256_in_prefix": "a03df002b1b4bf64a582d1f7c1b51c1c1ad6681a19dca5c3f12fffbc5848a5b2"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_image.py",
+        "path_type": "hardlink",
+        "sha256": "05d9cbf55152c2702b4b3458f2091e74fa54111b853454eb1eea138e996221e5",
+        "size_in_bytes": 4789,
+        "sha256_in_prefix": "05d9cbf55152c2702b4b3458f2091e74fa54111b853454eb1eea138e996221e5"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_scatter.py",
+        "path_type": "hardlink",
+        "sha256": "56bdab31c750a49f549bae8d2e8391b93ce906cc1b57f71b4d9883a02b8ece7e",
+        "size_in_bytes": 3737,
+        "sha256_in_prefix": "56bdab31c750a49f549bae8d2e8391b93ce906cc1b57f71b4d9883a02b8ece7e"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_style.py",
+        "path_type": "hardlink",
+        "sha256": "48d6ec81e470fc05d7cbfba1d6e95a5c6a36135412110689f8bc62ba05e71b8a",
+        "size_in_bytes": 2340,
+        "sha256_in_prefix": "48d6ec81e470fc05d7cbfba1d6e95a5c6a36135412110689f8bc62ba05e71b8a"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_summary.py",
+        "path_type": "hardlink",
+        "sha256": "42e0e5c108406520749791e19687d8fbbdc9519c907355a28150c5b3f98ce8be",
+        "size_in_bytes": 10130,
+        "sha256_in_prefix": "42e0e5c108406520749791e19687d8fbbdc9519c907355a28150c5b3f98ce8be"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_text.py",
+        "path_type": "hardlink",
+        "sha256": "086d29747f7d673e871287dfb40309223fef275c67d868718545f7748edfa985",
+        "size_in_bytes": 1030,
+        "sha256_in_prefix": "086d29747f7d673e871287dfb40309223fef275c67d868718545f7748edfa985"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "0176340a4426c018f46b4daeffa61167fba0ab3aea2b6ef0cf034430d313b523",
+        "size_in_bytes": 582,
+        "sha256_in_prefix": "0176340a4426c018f46b4daeffa61167fba0ab3aea2b6ef0cf034430d313b523"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_violin.py",
+        "path_type": "hardlink",
+        "sha256": "be3ce8166f01e0b175b53ec40d86ffc7b178c0dcbbdf47e680ffea8147490095",
+        "size_in_bytes": 3187,
+        "sha256_in_prefix": "be3ce8166f01e0b175b53ec40d86ffc7b178c0dcbbdf47e680ffea8147490095"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/plots/test_waterfall.py",
+        "path_type": "hardlink",
+        "sha256": "029c946732a0757e33e442a3690375e9c6020e6cc09f704b1d390b3e8996cfd9",
+        "size_in_bytes": 3781,
+        "sha256_in_prefix": "029c946732a0757e33e442a3690375e9c6020e6cc09f704b1d390b3e8996cfd9"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/test_datasets.py",
+        "path_type": "hardlink",
+        "sha256": "60fc84c689bea850ff207126c0801e2f13d12dfa31b705c2cba0b78ba0ae2da0",
+        "size_in_bytes": 4698,
+        "sha256_in_prefix": "60fc84c689bea850ff207126c0801e2f13d12dfa31b705c2cba0b78ba0ae2da0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/test_explanation.py",
+        "path_type": "hardlink",
+        "sha256": "31f32e255157476886916a8501d0b4cdc383496a91efb831934dd3d64c33662c",
+        "size_in_bytes": 7390,
+        "sha256_in_prefix": "31f32e255157476886916a8501d0b4cdc383496a91efb831934dd3d64c33662c"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/test_install.py",
+        "path_type": "hardlink",
+        "sha256": "8c682ef3185535741a4cfea5752c7956cdf9f356d1f6849401f1af4e2be162d0",
+        "size_in_bytes": 559,
+        "sha256_in_prefix": "8c682ef3185535741a4cfea5752c7956cdf9f356d1f6849401f1af4e2be162d0"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/utils/test_clustering.py",
+        "path_type": "hardlink",
+        "sha256": "4ea551063efbbeddf6f79907d0a89f6618a523f9a54456c0d9c8b25d5b866705",
+        "size_in_bytes": 1336,
+        "sha256_in_prefix": "4ea551063efbbeddf6f79907d0a89f6618a523f9a54456c0d9c8b25d5b866705"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/utils/test_general.py",
+        "path_type": "hardlink",
+        "sha256": "90b520165080d0de7c17f55215fe008e14e0962aacbcfb84d13c4070a5929372",
+        "size_in_bytes": 3785,
+        "sha256_in_prefix": "90b520165080d0de7c17f55215fe008e14e0962aacbcfb84d13c4070a5929372"
+      },
+      {
+        "_path": "etc/conda/test-files/shap/1/tests/utils/test_masked_model.py",
+        "path_type": "hardlink",
+        "sha256": "c3847a44e375bfcefdaf9296d98ad4d12ef4938db12cba812d7b7d58a63b9686",
+        "size_in_bytes": 628,
+        "sha256_in_prefix": "c3847a44e375bfcefdaf9296d98ad4d12ef4938db12cba812d7b7d58a63b9686"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/_kernel_lib.cpython-311-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "efab64650879325a2fcaac207a0aaf384054457d9794b731e3b9715df74abbc5",
+        "size_in_bytes": 187720,
+        "sha256_in_prefix": "efab64650879325a2fcaac207a0aaf384054457d9794b731e3b9715df74abbc5"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9b80d0c913f1d79bbe920cbaa69facc432cdd3bb0a7d4141774d4b1b92ec17cf",
+        "size_in_bytes": 4665,
+        "sha256_in_prefix": "9b80d0c913f1d79bbe920cbaa69facc432cdd3bb0a7d4141774d4b1b92ec17cf"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6d52c050917a8ac4971dd54391db18c9527b85b0e207595e21a02cca89b837c7",
+        "size_in_bytes": 4990,
+        "sha256_in_prefix": "6d52c050917a8ac4971dd54391db18c9527b85b0e207595e21a02cca89b837c7"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/_explanation.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "74ad9512f59a907b45c7c8a983d5f579ce32e681e6c0dec67ea79de0170d32d0",
+        "size_in_bytes": 52035,
+        "sha256_in_prefix": "74ad9512f59a907b45c7c8a983d5f579ce32e681e6c0dec67ea79de0170d32d0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/_serializable.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "856b7a273cca47152ca5860655cefa5c8684344870cbc667cf583b7649eec478",
+        "size_in_bytes": 12426,
+        "sha256_in_prefix": "856b7a273cca47152ca5860655cefa5c8684344870cbc667cf583b7649eec478"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/_version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dc76fe625aec7fc32583f2074228082f8157c1d2eb22d49383372893fd02d7eb",
+        "size_in_bytes": 1115,
+        "sha256_in_prefix": "dc76fe625aec7fc32583f2074228082f8157c1d2eb22d49383372893fd02d7eb"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/datasets.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f4ea54c79e221ed5c59d58f31bdbcbf19080b1f2666f6b3d87e69861602410e2",
+        "size_in_bytes": 30701,
+        "sha256_in_prefix": "f4ea54c79e221ed5c59d58f31bdbcbf19080b1f2666f6b3d87e69861602410e2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/__pycache__/links.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b75043433815a6f93a7f8121419bdb9cd07875077a5cb4cc1303e960096d946",
+        "size_in_bytes": 1686,
+        "sha256_in_prefix": "9b75043433815a6f93a7f8121419bdb9cd07875077a5cb4cc1303e960096d946"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/_cext.cpython-311-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "ef2cb6f7465b3053e27358ca7db05460cd7dbe79c10fc1bd0f80fb7b11e75f59",
+        "size_in_bytes": 59408,
+        "sha256_in_prefix": "ef2cb6f7465b3053e27358ca7db05460cd7dbe79c10fc1bd0f80fb7b11e75f59"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/_explanation.py",
+        "path_type": "hardlink",
+        "sha256": "29fc02ad519c992970a27387cb2489ce420c10cf841d5aeb97e32b95b707c49f",
+        "size_in_bytes": 38620,
+        "sha256_in_prefix": "29fc02ad519c992970a27387cb2489ce420c10cf841d5aeb97e32b95b707c49f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/_serializable.py",
+        "path_type": "hardlink",
+        "sha256": "81e5eb659320f11d6471585e6cf9cb8e0d6f60604405fe273680d6a8176d2f9d",
+        "size_in_bytes": 8808,
+        "sha256_in_prefix": "81e5eb659320f11d6471585e6cf9cb8e0d6f60604405fe273680d6a8176d2f9d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/_version.py",
+        "path_type": "hardlink",
+        "sha256": "feba1a3b5aab196195da4bc7f38c6bf0fc047b82c7f23deab821e57b854d3f86",
+        "size_in_bytes": 706,
+        "sha256_in_prefix": "feba1a3b5aab196195da4bc7f38c6bf0fc047b82c7f23deab821e57b854d3f86"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "930bd4257a967d994be8e59582ea0e43de31e52f1d72029c3b059829de39bea0",
+        "size_in_bytes": 50,
+        "sha256_in_prefix": "930bd4257a967d994be8e59582ea0e43de31e52f1d72029c3b059829de39bea0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "95ab74d7d5297479494f6b73d986b7152990141836b80ec7ada494895ca9e90d",
+        "size_in_bytes": 498,
+        "sha256_in_prefix": "95ab74d7d5297479494f6b73d986b7152990141836b80ec7ada494895ca9e90d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/__pycache__/_action.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ec1b87a61a50749fdd763e43ebe0e8006e4c319e9d1ad8e21d51ccf336db0a71",
+        "size_in_bytes": 1498,
+        "sha256_in_prefix": "ec1b87a61a50749fdd763e43ebe0e8006e4c319e9d1ad8e21d51ccf336db0a71"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/__pycache__/_optimizer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "75f841bc9a08430f1c9473327eecb6167fe9213d3ce8c95553d27d38dee6862d",
+        "size_in_bytes": 4873,
+        "sha256_in_prefix": "75f841bc9a08430f1c9473327eecb6167fe9213d3ce8c95553d27d38dee6862d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/_action.py",
+        "path_type": "hardlink",
+        "sha256": "cb9cf83d45fc35ed9b941c4adb93a9c311999a51080d768c739dbcaf3770942f",
+        "size_in_bytes": 384,
+        "sha256_in_prefix": "cb9cf83d45fc35ed9b941c4adb93a9c311999a51080d768c739dbcaf3770942f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/actions/_optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "ae9d0dcaed626e5125001b89aa626df4e0a2954702ba20cb9e6748cc6eb5e3d9",
+        "size_in_bytes": 3627,
+        "sha256_in_prefix": "ae9d0dcaed626e5125001b89aa626df4e0a2954702ba20cb9e6748cc6eb5e3d9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3816e33ca5d9b9a1157429b083e17ea0fbaff0fac96bc11c1222684126433496",
+        "size_in_bytes": 301,
+        "sha256_in_prefix": "3816e33ca5d9b9a1157429b083e17ea0fbaff0fac96bc11c1222684126433496"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "eb053e3c7cff216ed43bc326def9b2d253de4919f3b03becb48f8a28e8893baf",
+        "size_in_bytes": 738,
+        "sha256_in_prefix": "eb053e3c7cff216ed43bc326def9b2d253de4919f3b03becb48f8a28e8893baf"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/_compute.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cf79833d968834fcd985dd7ac8c5cbb788906abbc18412c34a05d69dce6c32f5",
+        "size_in_bytes": 1131,
+        "sha256_in_prefix": "cf79833d968834fcd985dd7ac8c5cbb788906abbc18412c34a05d69dce6c32f5"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/_explanation_error.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bc76039f5c43f7172cfd86eb56c60d06844696c62a67ffc6855af894e06cc35d",
+        "size_in_bytes": 10375,
+        "sha256_in_prefix": "bc76039f5c43f7172cfd86eb56c60d06844696c62a67ffc6855af894e06cc35d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/_result.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "da6ffac963a24e9148bb8e19f2abe18cd6e8cd69be414d29be4248e1ef800d25",
+        "size_in_bytes": 2001,
+        "sha256_in_prefix": "da6ffac963a24e9148bb8e19f2abe18cd6e8cd69be414d29be4248e1ef800d25"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/_sequential.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "69a200f25bef912c3f28b452a4d7ec941690998560f3df9449570283f6b3e297",
+        "size_in_bytes": 17440,
+        "sha256_in_prefix": "69a200f25bef912c3f28b452a4d7ec941690998560f3df9449570283f6b3e297"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/experiments.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fe544ff77376d2e451c7ab04ce6eaf920a1a248b31f9fa6b179147598bf6c382",
+        "size_in_bytes": 18745,
+        "sha256_in_prefix": "fe544ff77376d2e451c7ab04ce6eaf920a1a248b31f9fa6b179147598bf6c382"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/framework.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "da673b08764e13b8e399b433d6d16f7ed3a8d630c9e74f9be2f7a8a26b8a06c8",
+        "size_in_bytes": 6976,
+        "sha256_in_prefix": "da673b08764e13b8e399b433d6d16f7ed3a8d630c9e74f9be2f7a8a26b8a06c8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/measures.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "28d924a5fc97c5f053b83be6cfdd4a2813a96509531c8be2c2160628fb4b7791",
+        "size_in_bytes": 24914,
+        "sha256_in_prefix": "28d924a5fc97c5f053b83be6cfdd4a2813a96509531c8be2c2160628fb4b7791"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/methods.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "920ed9ec584608761c4165485a84db4c1f40cf3440c90a849af60b1db2db29c4",
+        "size_in_bytes": 9280,
+        "sha256_in_prefix": "920ed9ec584608761c4165485a84db4c1f40cf3440c90a849af60b1db2db29c4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/metrics.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a2e95029a87129c7c2ff168474b3ab1d33e1804c9942313072f7c090e1b0b4cf",
+        "size_in_bytes": 39011,
+        "sha256_in_prefix": "a2e95029a87129c7c2ff168474b3ab1d33e1804c9942313072f7c090e1b0b4cf"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/models.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6882d1e9001ee45717b661a7b1dafa78decced8563832fc0a3e1d9691a8c14d3",
+        "size_in_bytes": 11220,
+        "sha256_in_prefix": "6882d1e9001ee45717b661a7b1dafa78decced8563832fc0a3e1d9691a8c14d3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/__pycache__/plots.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "64679a3e62b49a4ad90348b9bb8302d6323341483462d97c576b197e5cc982c3",
+        "size_in_bytes": 25591,
+        "sha256_in_prefix": "64679a3e62b49a4ad90348b9bb8302d6323341483462d97c576b197e5cc982c3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/_compute.py",
+        "path_type": "hardlink",
+        "sha256": "ff33b152a883b59fa6b37c0ad0863786e548037a9120b153543a62d1531a9cc9",
+        "size_in_bytes": 285,
+        "sha256_in_prefix": "ff33b152a883b59fa6b37c0ad0863786e548037a9120b153543a62d1531a9cc9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/_explanation_error.py",
+        "path_type": "hardlink",
+        "sha256": "a299b0c8faec24059b01bd74297dd21fc7773c7ede9999662bbb7b55b20cbd67",
+        "size_in_bytes": 8288,
+        "sha256_in_prefix": "a299b0c8faec24059b01bd74297dd21fc7773c7ede9999662bbb7b55b20cbd67"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/_result.py",
+        "path_type": "hardlink",
+        "sha256": "eb18988abb2bb1d6c5d98944942143695c3574b65ab3f07e3e28d2c1a5abb01c",
+        "size_in_bytes": 1069,
+        "sha256_in_prefix": "eb18988abb2bb1d6c5d98944942143695c3574b65ab3f07e3e28d2c1a5abb01c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/_sequential.py",
+        "path_type": "hardlink",
+        "sha256": "46ad147858f401c158d9bd69285138bab97b51425eaf3c070b94f00803775a12",
+        "size_in_bytes": 13361,
+        "sha256_in_prefix": "46ad147858f401c158d9bd69285138bab97b51425eaf3c070b94f00803775a12"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/experiments.py",
+        "path_type": "hardlink",
+        "sha256": "3aabf260cb4ab4f1020ce71f9226949e32ae2216ead7362e09758c54d8e8c974",
+        "size_in_bytes": 14005,
+        "sha256_in_prefix": "3aabf260cb4ab4f1020ce71f9226949e32ae2216ead7362e09758c54d8e8c974"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/framework.py",
+        "path_type": "hardlink",
+        "sha256": "38d320d7718869e7e8a391a0b358a75e2d38c5211c69b1ae6196e9437f236894",
+        "size_in_bytes": 3944,
+        "sha256_in_prefix": "38d320d7718869e7e8a391a0b358a75e2d38c5211c69b1ae6196e9437f236894"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/measures.py",
+        "path_type": "hardlink",
+        "sha256": "87b5a6f92e5da21eb69afe6d4b047aaad4e6eba8df09d52cbcacc8b713a370cb",
+        "size_in_bytes": 18687,
+        "sha256_in_prefix": "87b5a6f92e5da21eb69afe6d4b047aaad4e6eba8df09d52cbcacc8b713a370cb"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/methods.py",
+        "path_type": "hardlink",
+        "sha256": "9a6b8f21b8dce7d38681b207fd6c28b5c1f24a6bba2fb85ae4cc99ee312bdec3",
+        "size_in_bytes": 4255,
+        "sha256_in_prefix": "9a6b8f21b8dce7d38681b207fd6c28b5c1f24a6bba2fb85ae4cc99ee312bdec3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/metrics.py",
+        "path_type": "hardlink",
+        "sha256": "59ee5a592466eb3411f4883be38e45be42071085e199e0a32619bb6edffc3446",
+        "size_in_bytes": 31477,
+        "sha256_in_prefix": "59ee5a592466eb3411f4883be38e45be42071085e199e0a32619bb6edffc3446"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/models.py",
+        "path_type": "hardlink",
+        "sha256": "2471caaaa65bda395622483db7a4acc5b2cbdbb485e555b2181ea2517a97d40d",
+        "size_in_bytes": 6336,
+        "sha256_in_prefix": "2471caaaa65bda395622483db7a4acc5b2cbdbb485e555b2181ea2517a97d40d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/benchmark/plots.py",
+        "path_type": "hardlink",
+        "sha256": "e1f4af9a3a731d54f095a4aea2afc78039c626ef01b9efe60b170af9bb03e4f6",
+        "size_in_bytes": 24632,
+        "sha256_in_prefix": "e1f4af9a3a731d54f095a4aea2afc78039c626ef01b9efe60b170af9bb03e4f6"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/cext/_cext.cc",
+        "path_type": "hardlink",
+        "sha256": "de56036c5d058b06fe78217d95e0a255e6a59987c10fc372d7dbe51e383e5b5f",
+        "size_in_bytes": 27382,
+        "sha256_in_prefix": "de56036c5d058b06fe78217d95e0a255e6a59987c10fc372d7dbe51e383e5b5f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/cext/_cext_gpu.cc",
+        "path_type": "hardlink",
+        "sha256": "2e45c3e91ecf6b8009c48b5f7fcf040bfec0ae34e2ad15c8d51ee454450b2a1d",
+        "size_in_bytes": 8474,
+        "sha256_in_prefix": "2e45c3e91ecf6b8009c48b5f7fcf040bfec0ae34e2ad15c8d51ee454450b2a1d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/cext/_cext_gpu.cu",
+        "path_type": "hardlink",
+        "sha256": "686b65daf266c1d0574ee212113c35de5be429a784a55d2f1aa18d25148042ba",
+        "size_in_bytes": 15022,
+        "sha256_in_prefix": "686b65daf266c1d0574ee212113c35de5be429a784a55d2f1aa18d25148042ba"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/cext/gpu_treeshap.h",
+        "path_type": "hardlink",
+        "sha256": "e136ee3414596392b5c54f0df3ca9bd9cbcf8322615f4b1f837d58fc4e1c5b4c",
+        "size_in_bytes": 63039,
+        "sha256_in_prefix": "e136ee3414596392b5c54f0df3ca9bd9cbcf8322615f4b1f837d58fc4e1c5b4c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/cext/tree_shap.h",
+        "path_type": "hardlink",
+        "sha256": "5453cb9ee20376a842cd3f5099c22118732f537ae8593062c7df13ea3661f73a",
+        "size_in_bytes": 59066,
+        "sha256_in_prefix": "5453cb9ee20376a842cd3f5099c22118732f537ae8593062c7df13ea3661f73a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/datasets.py",
+        "path_type": "hardlink",
+        "sha256": "3101559f62839fa4970d253a9f4b00cdccb4e9d21554420b793553cac605a26f",
+        "size_in_bytes": 23094,
+        "sha256_in_prefix": "3101559f62839fa4970d253a9f4b00cdccb4e9d21554420b793553cac605a26f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "48a79ed6a7d58392c98047eccae430112b5eaec32d334b7a3437fde2b7947b48",
+        "size_in_bytes": 1193,
+        "sha256_in_prefix": "48a79ed6a7d58392c98047eccae430112b5eaec32d334b7a3437fde2b7947b48"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "65b0918a5f43595d5041219e038b85a4c318624985cc1a01e9a3b0263f46269b",
+        "size_in_bytes": 1518,
+        "sha256_in_prefix": "65b0918a5f43595d5041219e038b85a4c318624985cc1a01e9a3b0263f46269b"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_additive.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "be80e95ca440c3c0fb528dc585744b0b77be01e10dc15f30f5f0a6cd10a8132d",
+        "size_in_bytes": 7878,
+        "sha256_in_prefix": "be80e95ca440c3c0fb528dc585744b0b77be01e10dc15f30f5f0a6cd10a8132d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_coalition.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7972ffc2dc47b23a0fa450ed69d5e7d71d5430b7e6b6cca9014496c263b4c96e",
+        "size_in_bytes": 28553,
+        "sha256_in_prefix": "7972ffc2dc47b23a0fa450ed69d5e7d71d5430b7e6b6cca9014496c263b4c96e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_exact.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e3c5d324c214d70a4032b183994b9ffb3c573e59ef03e4b1159756bf0dcee62e",
+        "size_in_bytes": 20112,
+        "sha256_in_prefix": "e3c5d324c214d70a4032b183994b9ffb3c573e59ef03e4b1159756bf0dcee62e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_explainer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1eadeffbf81f3606c55cac79a306cf5554e0e65de556e5805c49947c41c30cc9",
+        "size_in_bytes": 28553,
+        "sha256_in_prefix": "1eadeffbf81f3606c55cac79a306cf5554e0e65de556e5805c49947c41c30cc9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_gpu_tree.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1d855c71976002c510ea82a1e3ea73f6bfc59c804191f2480a039955d1f8c26",
+        "size_in_bytes": 8517,
+        "sha256_in_prefix": "f1d855c71976002c510ea82a1e3ea73f6bfc59c804191f2480a039955d1f8c26"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_gradient.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2638e0d43ac21f72666fecf43d6bec5eadab468dab5bdd8dbb472069d0ebcffc",
+        "size_in_bytes": 42877,
+        "sha256_in_prefix": "2638e0d43ac21f72666fecf43d6bec5eadab468dab5bdd8dbb472069d0ebcffc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_kernel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2c04e9e343f07c9a3167f0643b17cc41a1f4e9a1c1b56343e854e037549d7c14",
+        "size_in_bytes": 48439,
+        "sha256_in_prefix": "2c04e9e343f07c9a3167f0643b17cc41a1f4e9a1c1b56343e854e037549d7c14"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_linear.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "65406c0ce9e982a3b00544f9acfa129336df4bec40f7688317959756abdbe7c8",
+        "size_in_bytes": 27658,
+        "sha256_in_prefix": "65406c0ce9e982a3b00544f9acfa129336df4bec40f7688317959756abdbe7c8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_partition.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ef4658bf31898d5a313b33e261679a492c2520554b10a5ff2ce994e948c933c",
+        "size_in_bytes": 27719,
+        "sha256_in_prefix": "2ef4658bf31898d5a313b33e261679a492c2520554b10a5ff2ce994e948c933c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_permutation.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ad82b43f87c9784a2b6d14f22bcf8ee216e2e686c6dd317fd5a370bb486d6e53",
+        "size_in_bytes": 12867,
+        "sha256_in_prefix": "ad82b43f87c9784a2b6d14f22bcf8ee216e2e686c6dd317fd5a370bb486d6e53"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_sampling.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "59a5c6f4377064b75a95ffe36b89d1069ca637d98c195e56ec03c23b311ce607",
+        "size_in_bytes": 13349,
+        "sha256_in_prefix": "59a5c6f4377064b75a95ffe36b89d1069ca637d98c195e56ec03c23b311ce607"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/_tree.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1c2976781f49d720f294157ae996f6265962f8af5b0f94ab8ac4a96b3a51189c",
+        "size_in_bytes": 134499,
+        "sha256_in_prefix": "1c2976781f49d720f294157ae996f6265962f8af5b0f94ab8ac4a96b3a51189c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/pytree.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "52df5cbacba2c5a3784221b9e4ab9df9f62a2f3a91ca594a9009f3577a8a97a3",
+        "size_in_bytes": 16932,
+        "sha256_in_prefix": "52df5cbacba2c5a3784221b9e4ab9df9f62a2f3a91ca594a9009f3577a8a97a3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/__pycache__/tf_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "72fd1ef1bc86f2b11008d3ff7cd1fab5e5907411d14160eaaa7ff705cd1b3ca7",
+        "size_in_bytes": 5096,
+        "sha256_in_prefix": "72fd1ef1bc86f2b11008d3ff7cd1fab5e5907411d14160eaaa7ff705cd1b3ca7"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_additive.py",
+        "path_type": "hardlink",
+        "sha256": "254a10c51af315ca0aee4f0bc58219cf2c181e460effbed94a5cec8dca63c3cc",
+        "size_in_bytes": 9375,
+        "sha256_in_prefix": "254a10c51af315ca0aee4f0bc58219cf2c181e460effbed94a5cec8dca63c3cc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_coalition.py",
+        "path_type": "hardlink",
+        "sha256": "fcae56869799d4de0fc40263205c9a91d03ddbd0f9be5789ffc80fe8d6b9751e",
+        "size_in_bytes": 21607,
+        "sha256_in_prefix": "fcae56869799d4de0fc40263205c9a91d03ddbd0f9be5789ffc80fe8d6b9751e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "31f6496511a73ae245863ac284927466508fa6c2b64a9aab69f57b5649c0afc0",
+        "size_in_bytes": 8066,
+        "sha256_in_prefix": "31f6496511a73ae245863ac284927466508fa6c2b64a9aab69f57b5649c0afc0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bb0875d3ab93ca2bfa60660251778e808be5bf1c32087462e7c8f7204bb4860d",
+        "size_in_bytes": 9323,
+        "sha256_in_prefix": "bb0875d3ab93ca2bfa60660251778e808be5bf1c32087462e7c8f7204bb4860d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_pytorch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0ac919e3fb60dcda87f5e01c78ba364faaa540dbaa05d39f0873c7189ef7bdee",
+        "size_in_bytes": 24849,
+        "sha256_in_prefix": "0ac919e3fb60dcda87f5e01c78ba364faaa540dbaa05d39f0873c7189ef7bdee"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_tf.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "914f4fd3596555cbe658d0a7d6c5624881160e44b52f79a8abfa0ffadf416690",
+        "size_in_bytes": 50563,
+        "sha256_in_prefix": "914f4fd3596555cbe658d0a7d6c5624881160e44b52f79a8abfa0ffadf416690"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/__pycache__/deep_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d635886c5fa76a75755e20462e88b63c42cc2a27d91cb6a693fcbc7e53d7577a",
+        "size_in_bytes": 2497,
+        "sha256_in_prefix": "d635886c5fa76a75755e20462e88b63c42cc2a27d91cb6a693fcbc7e53d7577a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/deep_pytorch.py",
+        "path_type": "hardlink",
+        "sha256": "a40f475a071807071dce2fab323366a4d7f5814306df6503d668cbd8bf482322",
+        "size_in_bytes": 15961,
+        "sha256_in_prefix": "a40f475a071807071dce2fab323366a4d7f5814306df6503d668cbd8bf482322"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/deep_tf.py",
+        "path_type": "hardlink",
+        "sha256": "c7c5c1b3d864b4e7b96463a328e04a5e36cbe1e633c9d272834d269f41f473b7",
+        "size_in_bytes": 35043,
+        "sha256_in_prefix": "c7c5c1b3d864b4e7b96463a328e04a5e36cbe1e633c9d272834d269f41f473b7"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_deep/deep_utils.py",
+        "path_type": "hardlink",
+        "sha256": "acd352a68ee4937f86c7a7e38e2a99a1aa46dae86b5d3ebdb19b55d98308f185",
+        "size_in_bytes": 1367,
+        "sha256_in_prefix": "acd352a68ee4937f86c7a7e38e2a99a1aa46dae86b5d3ebdb19b55d98308f185"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_exact.py",
+        "path_type": "hardlink",
+        "sha256": "ab376f8afea2fde06103660f4bd08ae43afe42514eda829aac3ecdfeb2fe03cc",
+        "size_in_bytes": 18339,
+        "sha256_in_prefix": "ab376f8afea2fde06103660f4bd08ae43afe42514eda829aac3ecdfeb2fe03cc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_explainer.py",
+        "path_type": "hardlink",
+        "sha256": "8f88668096b45b01ff16e53c97c34f4d85a225d4b4375083ae960896a77ef145",
+        "size_in_bytes": 26958,
+        "sha256_in_prefix": "8f88668096b45b01ff16e53c97c34f4d85a225d4b4375083ae960896a77ef145"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_gpu_tree.py",
+        "path_type": "hardlink",
+        "sha256": "150a27bfa01e8422f9f9affaf8a4679e5f262e3e17ab321dbfb26e1299d7985b",
+        "size_in_bytes": 7006,
+        "sha256_in_prefix": "150a27bfa01e8422f9f9affaf8a4679e5f262e3e17ab321dbfb26e1299d7985b"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_gradient.py",
+        "path_type": "hardlink",
+        "sha256": "8d17b8413bff7b29e132709c62d4f9c5f6cfe19a84acb5c71121ac74ae63f561",
+        "size_in_bytes": 32538,
+        "sha256_in_prefix": "8d17b8413bff7b29e132709c62d4f9c5f6cfe19a84acb5c71121ac74ae63f561"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_kernel.py",
+        "path_type": "hardlink",
+        "sha256": "02a877907586f3a5cc603e527eb9996e7cf1283ee25b16b75c2a8a1cb58a7463",
+        "size_in_bytes": 37109,
+        "sha256_in_prefix": "02a877907586f3a5cc603e527eb9996e7cf1283ee25b16b75c2a8a1cb58a7463"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_kernel_lib.pyx",
+        "path_type": "hardlink",
+        "sha256": "3bf26dd0443d4aa12293910670d9178359223c14d12b6c231738c6f88513152f",
+        "size_in_bytes": 767,
+        "sha256_in_prefix": "3bf26dd0443d4aa12293910670d9178359223c14d12b6c231738c6f88513152f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_linear.py",
+        "path_type": "hardlink",
+        "sha256": "492de59e21837461760715f50ee6281f8edc129e2b1eba7008e7e1b07097ce8c",
+        "size_in_bytes": 21684,
+        "sha256_in_prefix": "492de59e21837461760715f50ee6281f8edc129e2b1eba7008e7e1b07097ce8c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_partition.py",
+        "path_type": "hardlink",
+        "sha256": "30a4e7fac6747fc26aa162df8159e6b99b439f061475ab73a2e7c56dbb567068",
+        "size_in_bytes": 34641,
+        "sha256_in_prefix": "30a4e7fac6747fc26aa162df8159e6b99b439f061475ab73a2e7c56dbb567068"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_permutation.py",
+        "path_type": "hardlink",
+        "sha256": "b8d9218df7f9e1e0595ea21ce733dc1c28cce0e6bd44b8ae5dbb6fdf05010295",
+        "size_in_bytes": 12629,
+        "sha256_in_prefix": "b8d9218df7f9e1e0595ea21ce733dc1c28cce0e6bd44b8ae5dbb6fdf05010295"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_sampling.py",
+        "path_type": "hardlink",
+        "sha256": "07120955cd6a0c6502a2b87e3cfc536d4f5125731486b0911c318f0990b0efd1",
+        "size_in_bytes": 9996,
+        "sha256_in_prefix": "07120955cd6a0c6502a2b87e3cfc536d4f5125731486b0911c318f0990b0efd1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/_tree.py",
+        "path_type": "hardlink",
+        "sha256": "8b7df4bac9f42c98bce7dc4566565424757cb10cc2f15a122a7266236ee01326",
+        "size_in_bytes": 119963,
+        "sha256_in_prefix": "8b7df4bac9f42c98bce7dc4566565424757cb10cc2f15a122a7266236ee01326"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8d57b4334a284f9ab89dbfa1daf382932e5a24c47d5c15626395f8575a75ab66",
+        "size_in_bytes": 279,
+        "sha256_in_prefix": "8d57b4334a284f9ab89dbfa1daf382932e5a24c47d5c15626395f8575a75ab66"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "184cec4692fb1739b6205c2c076cf6857b970b106ce0c2bd71ca7aa99a9b4c91",
+        "size_in_bytes": 803,
+        "sha256_in_prefix": "184cec4692fb1739b6205c2c076cf6857b970b106ce0c2bd71ca7aa99a9b4c91"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_coefficient.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "17d3b41532c378e0ee60f36b4d8cfef979732bc796b0b4f50856a152a1b54503",
+        "size_in_bytes": 1581,
+        "sha256_in_prefix": "17d3b41532c378e0ee60f36b4d8cfef979732bc796b0b4f50856a152a1b54503"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_lime.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1e0ccf0ddce9e4a73fb12791b85a61db91d640c59a0f456ae779fad1fee2c3e",
+        "size_in_bytes": 4650,
+        "sha256_in_prefix": "f1e0ccf0ddce9e4a73fb12791b85a61db91d640c59a0f456ae779fad1fee2c3e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_maple.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "be92689e5cf9c8f20592fe7f47e59193f6aeca935caea0c0b667a5175622a40d",
+        "size_in_bytes": 14700,
+        "sha256_in_prefix": "be92689e5cf9c8f20592fe7f47e59193f6aeca935caea0c0b667a5175622a40d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_random.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a3f15069b17df7ad6f4e755cfcbe9c51f7d4f043215dbe7b576c51ab6c2facd",
+        "size_in_bytes": 3623,
+        "sha256_in_prefix": "4a3f15069b17df7ad6f4e755cfcbe9c51f7d4f043215dbe7b576c51ab6c2facd"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_treegain.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "580f1d94c9b617a2da56b9108243a0467222fb77b9e2141d498dccf1a30f5dc6",
+        "size_in_bytes": 2920,
+        "sha256_in_prefix": "580f1d94c9b617a2da56b9108243a0467222fb77b9e2141d498dccf1a30f5dc6"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/__pycache__/_ubjson.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7b0abfd9bbf5ac17439ad44f4436e87537ccd71d27c47e30dec2afe9d4163d27",
+        "size_in_bytes": 8083,
+        "sha256_in_prefix": "7b0abfd9bbf5ac17439ad44f4436e87537ccd71d27c47e30dec2afe9d4163d27"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_coefficient.py",
+        "path_type": "hardlink",
+        "sha256": "6a9fd263fb14f8290f3b4cfeba5740429141e851ee82c8fc1f29f062b1b1be1b",
+        "size_in_bytes": 516,
+        "sha256_in_prefix": "6a9fd263fb14f8290f3b4cfeba5740429141e851ee82c8fc1f29f062b1b1be1b"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_lime.py",
+        "path_type": "hardlink",
+        "sha256": "07bd5127ffd49c79b912fd2765b81d2af8ab1a016010deaea93be31a169215bd",
+        "size_in_bytes": 2604,
+        "sha256_in_prefix": "07bd5127ffd49c79b912fd2765b81d2af8ab1a016010deaea93be31a169215bd"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_maple.py",
+        "path_type": "hardlink",
+        "sha256": "54ae71a52f444a2feaefebb4105b60c22b2474b90b3c3f150f60c78bbc83fa28",
+        "size_in_bytes": 11586,
+        "sha256_in_prefix": "54ae71a52f444a2feaefebb4105b60c22b2474b90b3c3f150f60c78bbc83fa28"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_random.py",
+        "path_type": "hardlink",
+        "sha256": "3cba35dc1851626ab0af509927be1ff2a7419d981cee105e78928c92f889366e",
+        "size_in_bytes": 3373,
+        "sha256_in_prefix": "3cba35dc1851626ab0af509927be1ff2a7419d981cee105e78928c92f889366e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_treegain.py",
+        "path_type": "hardlink",
+        "sha256": "74903b0f9b0e67ad819d220dc96efef91d8ac7d083fefd8c57b364d71370a063",
+        "size_in_bytes": 1309,
+        "sha256_in_prefix": "74903b0f9b0e67ad819d220dc96efef91d8ac7d083fefd8c57b364d71370a063"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/other/_ubjson.py",
+        "path_type": "hardlink",
+        "sha256": "248a09649b9033206a6fa3a58de090d5eeb4694eed1d51ddd617ef7eb4b761ec",
+        "size_in_bytes": 6214,
+        "sha256_in_prefix": "248a09649b9033206a6fa3a58de090d5eeb4694eed1d51ddd617ef7eb4b761ec"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/pytree.py",
+        "path_type": "hardlink",
+        "sha256": "6268bb35cdc149256de1d379e1b8eda2ac431142f822abc313e917f222c56563",
+        "size_in_bytes": 21054,
+        "sha256_in_prefix": "6268bb35cdc149256de1d379e1b8eda2ac431142f822abc313e917f222c56563"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/explainers/tf_utils.py",
+        "path_type": "hardlink",
+        "sha256": "59a37654e6c22b1da4c565926665d6b1a9c7fd5096cb46e0bede103f2ab99864",
+        "size_in_bytes": 2805,
+        "sha256_in_prefix": "59a37654e6c22b1da4c565926665d6b1a9c7fd5096cb46e0bede103f2ab99864"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/links.py",
+        "path_type": "hardlink",
+        "sha256": "a5d93d756ee8ae7047ce3b6b843896b6d2ae467bf115e48c4bde832ae19abd06",
+        "size_in_bytes": 816,
+        "sha256_in_prefix": "a5d93d756ee8ae7047ce3b6b843896b6d2ae467bf115e48c4bde832ae19abd06"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ba411d65766d1e707b78afa6ec846e4279c8147b660f129d69bcfdaf6e3b4726",
+        "size_in_bytes": 462,
+        "sha256_in_prefix": "ba411d65766d1e707b78afa6ec846e4279c8147b660f129d69bcfdaf6e3b4726"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "46e30c5f8f09254a9963d5791a0c298bd3f89f413f170432afc8f5500b93a152",
+        "size_in_bytes": 1024,
+        "sha256_in_prefix": "46e30c5f8f09254a9963d5791a0c298bd3f89f413f170432afc8f5500b93a152"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_composite.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1f4744cc66b17f7e40a97447fea86448b6edf3e42a25e8ca91ce366cd1675870",
+        "size_in_bytes": 8278,
+        "sha256_in_prefix": "1f4744cc66b17f7e40a97447fea86448b6edf3e42a25e8ca91ce366cd1675870"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_fixed.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8e4918f521a89a4ba7be70afc802d7c9ff87b193d3f1ef278dec8a91ee203827",
+        "size_in_bytes": 2423,
+        "sha256_in_prefix": "8e4918f521a89a4ba7be70afc802d7c9ff87b193d3f1ef278dec8a91ee203827"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_fixed_composite.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5c93c100d26f83d41e1af6e9a6d67d34cb6e26bfa96f3da5cfcf5b4730e56e1c",
+        "size_in_bytes": 4196,
+        "sha256_in_prefix": "5c93c100d26f83d41e1af6e9a6d67d34cb6e26bfa96f3da5cfcf5b4730e56e1c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_image.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "aff78fb4e4fb6d2098f2aa25d7038245a252d2289d1da933ac5165cf4dc37e36",
+        "size_in_bytes": 12645,
+        "sha256_in_prefix": "aff78fb4e4fb6d2098f2aa25d7038245a252d2289d1da933ac5165cf4dc37e36"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_masker.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c79cfa99f21842c0a25bbb89e5e81c9e3b9518bf1c294ccf5556a162cde6e71e",
+        "size_in_bytes": 2292,
+        "sha256_in_prefix": "c79cfa99f21842c0a25bbb89e5e81c9e3b9518bf1c294ccf5556a162cde6e71e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_output_composite.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0f82be01e98225af96c6d920775e4ca02b5e0f868bb40c6239287b887663635f",
+        "size_in_bytes": 4411,
+        "sha256_in_prefix": "0f82be01e98225af96c6d920775e4ca02b5e0f868bb40c6239287b887663635f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_tabular.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2a3f88bad9c6e205ae6efa37b56ec06c855abc4e7fe3aa93ec92641c44fcd8af",
+        "size_in_bytes": 17421,
+        "sha256_in_prefix": "2a3f88bad9c6e205ae6efa37b56ec06c855abc4e7fe3aa93ec92641c44fcd8af"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/__pycache__/_text.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e2ac60908f0244a4054abfeff312c38d186362b185190d20d2b5e0f3373bfdf",
+        "size_in_bytes": 27029,
+        "sha256_in_prefix": "9e2ac60908f0244a4054abfeff312c38d186362b185190d20d2b5e0f3373bfdf"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_composite.py",
+        "path_type": "hardlink",
+        "sha256": "2f2375967e67ad977b08bb423fefa6de7b68f540dc32fb9a4c0b1fb82586e298",
+        "size_in_bytes": 5804,
+        "sha256_in_prefix": "2f2375967e67ad977b08bb423fefa6de7b68f540dc32fb9a4c0b1fb82586e298"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_fixed.py",
+        "path_type": "hardlink",
+        "sha256": "32d528265dd35e34e83ec15a887c8c334aec3124804a8e5e5169854286fee2d4",
+        "size_in_bytes": 1202,
+        "sha256_in_prefix": "32d528265dd35e34e83ec15a887c8c334aec3124804a8e5e5169854286fee2d4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_fixed_composite.py",
+        "path_type": "hardlink",
+        "sha256": "a15d6346edafa63c7dfc171e8d81aa00e088cec3c66a973d2f82671c0010c13c",
+        "size_in_bytes": 2488,
+        "sha256_in_prefix": "a15d6346edafa63c7dfc171e8d81aa00e088cec3c66a973d2f82671c0010c13c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_image.py",
+        "path_type": "hardlink",
+        "sha256": "d9b5dbc862cf29fe9156cd5d4697310860f4f71683af9a4648ee8249400eee0f",
+        "size_in_bytes": 9239,
+        "sha256_in_prefix": "d9b5dbc862cf29fe9156cd5d4697310860f4f71683af9a4648ee8249400eee0f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_masker.py",
+        "path_type": "hardlink",
+        "sha256": "4084410f4c2c28126c582b8245921331e9131219fccd108bf0482d6cdb272e6a",
+        "size_in_bytes": 1196,
+        "sha256_in_prefix": "4084410f4c2c28126c582b8245921331e9131219fccd108bf0482d6cdb272e6a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_output_composite.py",
+        "path_type": "hardlink",
+        "sha256": "c20e865c3f71bac2b402ce67231d7abb0ead727254ca816b442bfbcc2cd66a87",
+        "size_in_bytes": 2743,
+        "sha256_in_prefix": "c20e865c3f71bac2b402ce67231d7abb0ead727254ca816b442bfbcc2cd66a87"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_tabular.py",
+        "path_type": "hardlink",
+        "sha256": "1b3b4f9eec96d8dea9f9c5dce9be24d76ca09b70bf291f409373027feb6822b0",
+        "size_in_bytes": 14546,
+        "sha256_in_prefix": "1b3b4f9eec96d8dea9f9c5dce9be24d76ca09b70bf291f409373027feb6822b0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/maskers/_text.py",
+        "path_type": "hardlink",
+        "sha256": "d4b5f4874159c1c22882b7a7d6095c2f9253ad774b28e38f9b86756089d69ce9",
+        "size_in_bytes": 21714,
+        "sha256_in_prefix": "d4b5f4874159c1c22882b7a7d6095c2f9253ad774b28e38f9b86756089d69ce9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "54dad3127bd370e9283ac7cf4651cd8923e3bb55db513098cb85d1d0b62532c9",
+        "size_in_bytes": 316,
+        "sha256_in_prefix": "54dad3127bd370e9283ac7cf4651cd8923e3bb55db513098cb85d1d0b62532c9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b237149073156d883969271dcd4e71cc1f2292553e5fa8dc193608eb6fca83b",
+        "size_in_bytes": 809,
+        "sha256_in_prefix": "9b237149073156d883969271dcd4e71cc1f2292553e5fa8dc193608eb6fca83b"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/_model.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c24b966305164af6663ef05a52350defe9a2ace827ed8c97518a1e610967f6b1",
+        "size_in_bytes": 4274,
+        "sha256_in_prefix": "c24b966305164af6663ef05a52350defe9a2ace827ed8c97518a1e610967f6b1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/_teacher_forcing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d2b1846176526f244a9ba43d17ae5817ff8a26068dbdd530741ee443a9c13c8a",
+        "size_in_bytes": 22296,
+        "sha256_in_prefix": "d2b1846176526f244a9ba43d17ae5817ff8a26068dbdd530741ee443a9c13c8a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/_text_generation.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3dc74ab588499b68a54912ecdcf48412965f692ecf95d36bfd875794cec0aa29",
+        "size_in_bytes": 12238,
+        "sha256_in_prefix": "3dc74ab588499b68a54912ecdcf48412965f692ecf95d36bfd875794cec0aa29"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/_topk_lm.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "35ad29400c79609fc4ccce4b4ad7ab86b8999bf911b515b4e8448f33d7cb98ff",
+        "size_in_bytes": 14741,
+        "sha256_in_prefix": "35ad29400c79609fc4ccce4b4ad7ab86b8999bf911b515b4e8448f33d7cb98ff"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/__pycache__/_transformers_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "72a17a03cb43974c9295d0cdc4358ef5feee618c580aac0c69d9ecba9faefd56",
+        "size_in_bytes": 3889,
+        "sha256_in_prefix": "72a17a03cb43974c9295d0cdc4358ef5feee618c580aac0c69d9ecba9faefd56"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/_model.py",
+        "path_type": "hardlink",
+        "sha256": "0db89bd23780ad6ac28fe4b37923c18bd21bad9e7a8bb85052dc419f016a4875",
+        "size_in_bytes": 1819,
+        "sha256_in_prefix": "0db89bd23780ad6ac28fe4b37923c18bd21bad9e7a8bb85052dc419f016a4875"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/_teacher_forcing.py",
+        "path_type": "hardlink",
+        "sha256": "b7856884bbc1cfbddbcb0d6a924119f52a21b1beadaf319057680bcb6b6e80b8",
+        "size_in_bytes": 19555,
+        "sha256_in_prefix": "b7856884bbc1cfbddbcb0d6a924119f52a21b1beadaf319057680bcb6b6e80b8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/_text_generation.py",
+        "path_type": "hardlink",
+        "sha256": "b9e35d47814c118cde7b5c6f3c5f413857f9a75e4a15238fdb920077462a9606",
+        "size_in_bytes": 10037,
+        "sha256_in_prefix": "b9e35d47814c118cde7b5c6f3c5f413857f9a75e4a15238fdb920077462a9606"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/_topk_lm.py",
+        "path_type": "hardlink",
+        "sha256": "9bc4a22901d4e94018aa274a429a6ed259aadde5e02f7d3ff7c4c9caefdf30a2",
+        "size_in_bytes": 10398,
+        "sha256_in_prefix": "9bc4a22901d4e94018aa274a429a6ed259aadde5e02f7d3ff7c4c9caefdf30a2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/models/_transformers_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "90ef1ed149955efb9465d3826ca3168f55242f8bf30fe9244f0e3df6ed1152cc",
+        "size_in_bytes": 1751,
+        "sha256_in_prefix": "90ef1ed149955efb9465d3826ca3168f55242f8bf30fe9244f0e3df6ed1152cc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7a0de2d91385534d300a456d844164d8ce3a144f5d1fa4bca43235bc4283f981",
+        "size_in_bytes": 1006,
+        "sha256_in_prefix": "7a0de2d91385534d300a456d844164d8ce3a144f5d1fa4bca43235bc4283f981"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7f2379f2ba0836e8d46811d4412f51c7a169d2269aebf8920d2175784f4a5921",
+        "size_in_bytes": 1730,
+        "sha256_in_prefix": "7f2379f2ba0836e8d46811d4412f51c7a169d2269aebf8920d2175784f4a5921"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_bar.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a28c2961d5f9b6fbd5e4a5d47f74dab7d7c7cfd0a32a15c723bac970665e1234",
+        "size_in_bytes": 24655,
+        "sha256_in_prefix": "a28c2961d5f9b6fbd5e4a5d47f74dab7d7c7cfd0a32a15c723bac970665e1234"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_beeswarm.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6d39a9572bbf3c11a26af9e250479172f20cc322236658f6d78221f426f62923",
+        "size_in_bytes": 51709,
+        "sha256_in_prefix": "6d39a9572bbf3c11a26af9e250479172f20cc322236658f6d78221f426f62923"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_benchmark.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dba7f163e153ac9c72a1ca599b77d8eaa989b9318d4f2f73dad2b0ab57b0df72",
+        "size_in_bytes": 12776,
+        "sha256_in_prefix": "dba7f163e153ac9c72a1ca599b77d8eaa989b9318d4f2f73dad2b0ab57b0df72"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_decision.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e6c4bbeddda3e96771b1627a22e67f49f2b223d4bc6ecaf20b0b11ad293529f",
+        "size_in_bytes": 29418,
+        "sha256_in_prefix": "9e6c4bbeddda3e96771b1627a22e67f49f2b223d4bc6ecaf20b0b11ad293529f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_embedding.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1a9db7a6645e40f36779b8d9dc90b8f2ec729ab8ee37e4dcb6c922b01c5f5d8f",
+        "size_in_bytes": 4562,
+        "sha256_in_prefix": "1a9db7a6645e40f36779b8d9dc90b8f2ec729ab8ee37e4dcb6c922b01c5f5d8f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_force.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "18444d7757b7c8d202ce9e4ae452206504ec273de3f929ad988818b9057e33d2",
+        "size_in_bytes": 30117,
+        "sha256_in_prefix": "18444d7757b7c8d202ce9e4ae452206504ec273de3f929ad988818b9057e33d2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_force_matplotlib.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "03cd2fa0b29242642eb14c3b8687f426c1a1f39b943b1b9da9ef4cb8a1ad3f9a",
+        "size_in_bytes": 18580,
+        "sha256_in_prefix": "03cd2fa0b29242642eb14c3b8687f426c1a1f39b943b1b9da9ef4cb8a1ad3f9a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_group_difference.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b6b106a1979a4d54929d9a8240b5f20529c3a5baba82339d8f2fb3139ed175f",
+        "size_in_bytes": 5598,
+        "sha256_in_prefix": "9b6b106a1979a4d54929d9a8240b5f20529c3a5baba82339d8f2fb3139ed175f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_heatmap.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "be424a1618826ef2bb0f5d6624e914d440a8e10f0ab5f320ad1c17e63983cc55",
+        "size_in_bytes": 9596,
+        "sha256_in_prefix": "be424a1618826ef2bb0f5d6624e914d440a8e10f0ab5f320ad1c17e63983cc55"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_image.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0b2a154a7dd33d347eb9b239df7b390488ae0ca2b1845f937b1ec601a867f1c4",
+        "size_in_bytes": 35016,
+        "sha256_in_prefix": "0b2a154a7dd33d347eb9b239df7b390488ae0ca2b1845f937b1ec601a867f1c4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_labels.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "448431f74a751ff686673dabd3c448bb7c151c93bc25030db7e4c6da3322949f",
+        "size_in_bytes": 992,
+        "sha256_in_prefix": "448431f74a751ff686673dabd3c448bb7c151c93bc25030db7e4c6da3322949f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_monitoring.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "01f1247aa79ca1b1d70dc93d9a4943b8013e95a70d4cf51a535d8f8f597dacf3",
+        "size_in_bytes": 5532,
+        "sha256_in_prefix": "01f1247aa79ca1b1d70dc93d9a4943b8013e95a70d4cf51a535d8f8f597dacf3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_partial_dependence.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7694069e44dd227ef60802f396c014023adef1a4757e16c9e154f9e685f7929f",
+        "size_in_bytes": 12545,
+        "sha256_in_prefix": "7694069e44dd227ef60802f396c014023adef1a4757e16c9e154f9e685f7929f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_scatter.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f0fca329e1cb2c05b8ab18e72e509e1f01fbeef569ef477228301dbc7561f3ba",
+        "size_in_bytes": 43402,
+        "sha256_in_prefix": "f0fca329e1cb2c05b8ab18e72e509e1f01fbeef569ef477228301dbc7561f3ba"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_style.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "64b0cda4143bc8e8318e3d8cfea9b6d686f7d4491092dfa0c3be1a3997b33fb4",
+        "size_in_bytes": 5859,
+        "sha256_in_prefix": "64b0cda4143bc8e8318e3d8cfea9b6d686f7d4491092dfa0c3be1a3997b33fb4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_text.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "423ef64338b6d616e07f094c37bde15ae414c4e81abcad267f17e2377a016cfe",
+        "size_in_bytes": 71252,
+        "sha256_in_prefix": "423ef64338b6d616e07f094c37bde15ae414c4e81abcad267f17e2377a016cfe"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "85bce2e7ba55617aa9f19ad724587496ba23196f8621287d558ec4042ae3e659",
+        "size_in_bytes": 12872,
+        "sha256_in_prefix": "85bce2e7ba55617aa9f19ad724587496ba23196f8621287d558ec4042ae3e659"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_violin.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2084a52b0f8bba42f9f82a08f2f5262253987d53fde202ee7f2ae2c43d406c22",
+        "size_in_bytes": 20934,
+        "sha256_in_prefix": "2084a52b0f8bba42f9f82a08f2f5262253987d53fde202ee7f2ae2c43d406c22"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/__pycache__/_waterfall.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "76cd1a08fe902df20c93e7ab9a089914aaa07b6e03638fda398939ea80792190",
+        "size_in_bytes": 35975,
+        "sha256_in_prefix": "76cd1a08fe902df20c93e7ab9a089914aaa07b6e03638fda398939ea80792190"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_bar.py",
+        "path_type": "hardlink",
+        "sha256": "4d8ae9ae4ed3bc86439340f60e7b41f319e226bb3cf962ae6ebace28cc659439",
+        "size_in_bytes": 19093,
+        "sha256_in_prefix": "4d8ae9ae4ed3bc86439340f60e7b41f319e226bb3cf962ae6ebace28cc659439"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_beeswarm.py",
+        "path_type": "hardlink",
+        "sha256": "cb83eec706ce7c36a386a89fbf798e9c68c929163e22d3df970690a915e7ce01",
+        "size_in_bytes": 48469,
+        "sha256_in_prefix": "cb83eec706ce7c36a386a89fbf798e9c68c929163e22d3df970690a915e7ce01"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_benchmark.py",
+        "path_type": "hardlink",
+        "sha256": "212865ef20985feb3e2f6e7a1e8400c7bb5e90955bc6ec4ef82494a503e760bc",
+        "size_in_bytes": 9558,
+        "sha256_in_prefix": "212865ef20985feb3e2f6e7a1e8400c7bb5e90955bc6ec4ef82494a503e760bc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_decision.py",
+        "path_type": "hardlink",
+        "sha256": "7b0798c1f60b7da60a64ac26fbe8ba4d9420843e420b12c878cd2c79e401828e",
+        "size_in_bytes": 26378,
+        "sha256_in_prefix": "7b0798c1f60b7da60a64ac26fbe8ba4d9420843e420b12c878cd2c79e401828e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_embedding.py",
+        "path_type": "hardlink",
+        "sha256": "3569a111272264f1b5f61006db8380a8c5212f4c39143a1fca1a3363c91d7ab0",
+        "size_in_bytes": 2657,
+        "sha256_in_prefix": "3569a111272264f1b5f61006db8380a8c5212f4c39143a1fca1a3363c91d7ab0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_force.py",
+        "path_type": "hardlink",
+        "sha256": "b0db2638eb9c013b428277bec39a5a4324704d17e0eda16edf70eec8659dc567",
+        "size_in_bytes": 21000,
+        "sha256_in_prefix": "b0db2638eb9c013b428277bec39a5a4324704d17e0eda16edf70eec8659dc567"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_force_matplotlib.py",
+        "path_type": "hardlink",
+        "sha256": "50c6df215b03b3cef969908c0d67ab70a9765442b1445f6ee514f447c82beda4",
+        "size_in_bytes": 13468,
+        "sha256_in_prefix": "50c6df215b03b3cef969908c0d67ab70a9765442b1445f6ee514f447c82beda4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_group_difference.py",
+        "path_type": "hardlink",
+        "sha256": "629c3918c16c93ffde5a20e3ee5527c74fa0e56d6b8f3222f095c8c81af35012",
+        "size_in_bytes": 2977,
+        "sha256_in_prefix": "629c3918c16c93ffde5a20e3ee5527c74fa0e56d6b8f3222f095c8c81af35012"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_heatmap.py",
+        "path_type": "hardlink",
+        "sha256": "7d63088e30e968d0fc258dd7975ab1bdc093ddad7509879e4f82ec0fe0374417",
+        "size_in_bytes": 7291,
+        "sha256_in_prefix": "7d63088e30e968d0fc258dd7975ab1bdc093ddad7509879e4f82ec0fe0374417"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_image.py",
+        "path_type": "hardlink",
+        "sha256": "69a40cd7668ecd08526c4fa0f30163fe5a3eba06e2fe968340186ef1427c7436",
+        "size_in_bytes": 25803,
+        "sha256_in_prefix": "69a40cd7668ecd08526c4fa0f30163fe5a3eba06e2fe968340186ef1427c7436"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_labels.py",
+        "path_type": "hardlink",
+        "sha256": "6d8bf31fc1aa5c328538511a54f48f4b50a7a5fcba3b37f89d8ee690b541dc74",
+        "size_in_bytes": 610,
+        "sha256_in_prefix": "6d8bf31fc1aa5c328538511a54f48f4b50a7a5fcba3b37f89d8ee690b541dc74"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_monitoring.py",
+        "path_type": "hardlink",
+        "sha256": "33347744575c5b047abf7344e1ae392834abd33659ea190eba92109525d32de4",
+        "size_in_bytes": 2717,
+        "sha256_in_prefix": "33347744575c5b047abf7344e1ae392834abd33659ea190eba92109525d32de4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_partial_dependence.py",
+        "path_type": "hardlink",
+        "sha256": "9a8e8df353f525520e67f5704319994546fb3fe3a4dacbc7e860952f1488c182",
+        "size_in_bytes": 9430,
+        "sha256_in_prefix": "9a8e8df353f525520e67f5704319994546fb3fe3a4dacbc7e860952f1488c182"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_scatter.py",
+        "path_type": "hardlink",
+        "sha256": "370d51f155f0eef2ff134877749cb7a5dc429992e0a48b4ff781788b43ad23ab",
+        "size_in_bytes": 34080,
+        "sha256_in_prefix": "370d51f155f0eef2ff134877749cb7a5dc429992e0a48b4ff781788b43ad23ab"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_style.py",
+        "path_type": "hardlink",
+        "sha256": "03f72bb590f20f9e1f0710a710dc1d9749eb43a4d4e3122d9ea85974d890ae2b",
+        "size_in_bytes": 4444,
+        "sha256_in_prefix": "03f72bb590f20f9e1f0710a710dc1d9749eb43a4d4e3122d9ea85974d890ae2b"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_text.py",
+        "path_type": "hardlink",
+        "sha256": "941ee0b8b6032d8139b9df015906a4d943df60fcf4bbb5732d91afcfd4747d9e",
+        "size_in_bytes": 61205,
+        "sha256_in_prefix": "941ee0b8b6032d8139b9df015906a4d943df60fcf4bbb5732d91afcfd4747d9e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "001b355848c0c3315b7b646466f083340ec13413b55d6f4c5a77bb1da838ba11",
+        "size_in_bytes": 9740,
+        "sha256_in_prefix": "001b355848c0c3315b7b646466f083340ec13413b55d6f4c5a77bb1da838ba11"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_violin.py",
+        "path_type": "hardlink",
+        "sha256": "88854caed16921a73ce226bdb94a768b594e5b858927be638597173b6d37f2f0",
+        "size_in_bytes": 18283,
+        "sha256_in_prefix": "88854caed16921a73ce226bdb94a768b594e5b858927be638597173b6d37f2f0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/_waterfall.py",
+        "path_type": "hardlink",
+        "sha256": "ba9845a2043296b0da1621a4526e69eced256a5313b1b66eaed2d401a1585ba4",
+        "size_in_bytes": 28630,
+        "sha256_in_prefix": "ba9845a2043296b0da1621a4526e69eced256a5313b1b66eaed2d401a1585ba4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0ae71db342dc481fb964dd65f73cc48444e70c71fadaa6520f222478ec244f37",
+        "size_in_bytes": 603,
+        "sha256_in_prefix": "0ae71db342dc481fb964dd65f73cc48444e70c71fadaa6520f222478ec244f37"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d362e4d79118880a605286c54b954f9fec5acbe306302bb3accc42e59cc01a2",
+        "size_in_bytes": 1011,
+        "sha256_in_prefix": "9d362e4d79118880a605286c54b954f9fec5acbe306302bb3accc42e59cc01a2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/__pycache__/_colorconv.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea897cdf6b9049896efcee194bcc10e811163a9fd33d268d15c0f4a238ed69bc",
+        "size_in_bytes": 7273,
+        "sha256_in_prefix": "ea897cdf6b9049896efcee194bcc10e811163a9fd33d268d15c0f4a238ed69bc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/__pycache__/_colors.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e86227d31375dc23e61afb95af5713c7eed1c572b28cb93af137cbde2eb56153",
+        "size_in_bytes": 7044,
+        "sha256_in_prefix": "e86227d31375dc23e61afb95af5713c7eed1c572b28cb93af137cbde2eb56153"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/_colorconv.py",
+        "path_type": "hardlink",
+        "sha256": "170a22363b185e20ae6054f7dc54d41455bffa88d2ef1819c020bf1ec1d3f5d1",
+        "size_in_bytes": 6838,
+        "sha256_in_prefix": "170a22363b185e20ae6054f7dc54d41455bffa88d2ef1819c020bf1ec1d3f5d1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/colors/_colors.py",
+        "path_type": "hardlink",
+        "sha256": "386d6772a104c4283211858b66845e7186a6cb068bbc2e883f32a828e40479dc",
+        "size_in_bytes": 4649,
+        "sha256_in_prefix": "386d6772a104c4283211858b66845e7186a6cb068bbc2e883f32a828e40479dc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/resources/bundle.js",
+        "path_type": "hardlink",
+        "sha256": "9e2cdb56c9f64a5810856e945809f161d4195e89769912c0b4dd2920478f6d2e",
+        "size_in_bytes": 352801,
+        "sha256_in_prefix": "9e2cdb56c9f64a5810856e945809f161d4195e89769912c0b4dd2920478f6d2e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/plots/resources/logoSmallGray.png",
+        "path_type": "hardlink",
+        "sha256": "23b5003ba78efb682197ba96d80564a67ecb5e443ff3255238587d5fc690aa37",
+        "size_in_bytes": 570,
+        "sha256_in_prefix": "23b5003ba78efb682197ba96d80564a67ecb5e443ff3255238587d5fc690aa37"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0bfe81d5d4a464e2e9247664690db659865aee444b85c035a1a91b9b4a99aeac",
+        "size_in_bytes": 973,
+        "sha256_in_prefix": "0bfe81d5d4a464e2e9247664690db659865aee444b85c035a1a91b9b4a99aeac"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a4ad9e1544112b8492a932b7bb625bfb8ac45bad880d07fa5d06ac5ee25f3c04",
+        "size_in_bytes": 1410,
+        "sha256_in_prefix": "a4ad9e1544112b8492a932b7bb625bfb8ac45bad880d07fa5d06ac5ee25f3c04"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_clustering.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9165a4d04e1d62bee89662f9d7a56b2cf744d315ffe955246b62c996a93256a6",
+        "size_in_bytes": 15806,
+        "sha256_in_prefix": "9165a4d04e1d62bee89662f9d7a56b2cf744d315ffe955246b62c996a93256a6"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_exceptions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8bf59b49f8304d12474d9da2ca2b593aff721d68482fc6c1052d031d080d5030",
+        "size_in_bytes": 2572,
+        "sha256_in_prefix": "8bf59b49f8304d12474d9da2ca2b593aff721d68482fc6c1052d031d080d5030"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_general.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "788230a352fd7e4c9fbd4cc7e199b0cc6fcb1da060471635b18a9abc839984ac",
+        "size_in_bytes": 20209,
+        "sha256_in_prefix": "788230a352fd7e4c9fbd4cc7e199b0cc6fcb1da060471635b18a9abc839984ac"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_keras.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "26a657e45ceb15d5efcd83b146913a29f2ff89351b999737fe7edb42c3c255ac",
+        "size_in_bytes": 3839,
+        "sha256_in_prefix": "26a657e45ceb15d5efcd83b146913a29f2ff89351b999737fe7edb42c3c255ac"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_legacy.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d0e0afd67ba338c17aa5086737efb38af7bb93242e36f3a1081672cd062176b1",
+        "size_in_bytes": 17266,
+        "sha256_in_prefix": "d0e0afd67ba338c17aa5086737efb38af7bb93242e36f3a1081672cd062176b1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_masked_model.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5cd44480a49897776fd26820fbfa03a4c753b3c1d0bec8f8dc19b427d52e7bf3",
+        "size_in_bytes": 23713,
+        "sha256_in_prefix": "5cd44480a49897776fd26820fbfa03a4c753b3c1d0bec8f8dc19b427d52e7bf3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_show_progress.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "89d4ad9f840039561980cba77c8b6409de57d8462708dfe77b1aadcd7ccfdb31",
+        "size_in_bytes": 3252,
+        "sha256_in_prefix": "89d4ad9f840039561980cba77c8b6409de57d8462708dfe77b1aadcd7ccfdb31"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_types.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcb36f6207145a01d65248ba2cf675e1088f2fb7f516dde34e2a0b8ab21e8570",
+        "size_in_bytes": 1024,
+        "sha256_in_prefix": "dcb36f6207145a01d65248ba2cf675e1088f2fb7f516dde34e2a0b8ab21e8570"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/_warnings.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d272eb8f48d42d407802baf88735a426f367dc853b2a1ce29155a8919d4170e3",
+        "size_in_bytes": 749,
+        "sha256_in_prefix": "d272eb8f48d42d407802baf88735a426f367dc853b2a1ce29155a8919d4170e3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/image.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f041011dfa42221543a6d67e48a3d8e3166e0626cbf20cfcef4573f1eeded301",
+        "size_in_bytes": 8176,
+        "sha256_in_prefix": "f041011dfa42221543a6d67e48a3d8e3166e0626cbf20cfcef4573f1eeded301"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/__pycache__/transformers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fa3b2f8fd7c892592cfcbb65817d6d5a1224dd257bd56eebda46146eb30ea0ae",
+        "size_in_bytes": 3911,
+        "sha256_in_prefix": "fa3b2f8fd7c892592cfcbb65817d6d5a1224dd257bd56eebda46146eb30ea0ae"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_clustering.py",
+        "path_type": "hardlink",
+        "sha256": "71b4bdd3d3bd9586c5bd40229e8cd90c0970949173a1a13e550e3bad7e3d9a05",
+        "size_in_bytes": 11814,
+        "sha256_in_prefix": "71b4bdd3d3bd9586c5bd40229e8cd90c0970949173a1a13e550e3bad7e3d9a05"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "bd582f1e9866db4bb2d35f10a699d85576e648a3a7f3038ba5678316e910ef7a",
+        "size_in_bytes": 639,
+        "sha256_in_prefix": "bd582f1e9866db4bb2d35f10a699d85576e648a3a7f3038ba5678316e910ef7a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_general.py",
+        "path_type": "hardlink",
+        "sha256": "c0c5c4bda15d70f05bd4b0aab84ad1f44b7d7db69514484821d1823aa608f41a",
+        "size_in_bytes": 12575,
+        "sha256_in_prefix": "c0c5c4bda15d70f05bd4b0aab84ad1f44b7d7db69514484821d1823aa608f41a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_keras.py",
+        "path_type": "hardlink",
+        "sha256": "ee3775e10e9f87bfd7c67a141e1e16d168eb6cf7b6980b316cd8e2b2be39ebe2",
+        "size_in_bytes": 2394,
+        "sha256_in_prefix": "ee3775e10e9f87bfd7c67a141e1e16d168eb6cf7b6980b316cd8e2b2be39ebe2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_legacy.py",
+        "path_type": "hardlink",
+        "sha256": "e9bb795f8bce93b05fd5007e3abcf43f9daa8feb0db428c08aa4328bd9e87ce9",
+        "size_in_bytes": 8538,
+        "sha256_in_prefix": "e9bb795f8bce93b05fd5007e3abcf43f9daa8feb0db428c08aa4328bd9e87ce9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_masked_model.py",
+        "path_type": "hardlink",
+        "sha256": "fd73cafa59268e14b5f5616d4214fe0d14ddd260ca58babf3f2d91c615a4a121",
+        "size_in_bytes": 19761,
+        "sha256_in_prefix": "fd73cafa59268e14b5f5616d4214fe0d14ddd260ca58babf3f2d91c615a4a121"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_show_progress.py",
+        "path_type": "hardlink",
+        "sha256": "e77f7f027430dbe07b1bf06470ed0491a9ac921b3cab3b6fec8b75e5ea1fd170",
+        "size_in_bytes": 1622,
+        "sha256_in_prefix": "e77f7f027430dbe07b1bf06470ed0491a9ac921b3cab3b6fec8b75e5ea1fd170"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_types.py",
+        "path_type": "hardlink",
+        "sha256": "5d91bb3d725fcfd99c5c69bbb1e9bd965bf839702cbd2d11bc96173ad19f926d",
+        "size_in_bytes": 323,
+        "sha256_in_prefix": "5d91bb3d725fcfd99c5c69bbb1e9bd965bf839702cbd2d11bc96173ad19f926d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/_warnings.py",
+        "path_type": "hardlink",
+        "sha256": "3204305af3d1b1a4fa532c1b68e8ec5d331c02add9f6d6a1772f39ff0ee47c16",
+        "size_in_bytes": 123,
+        "sha256_in_prefix": "3204305af3d1b1a4fa532c1b68e8ec5d331c02add9f6d6a1772f39ff0ee47c16"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/image.py",
+        "path_type": "hardlink",
+        "sha256": "1d848bc8b4011d709e3e167e9caa32a900ec1b967549f027e53d3ce31f63de34",
+        "size_in_bytes": 5309,
+        "sha256_in_prefix": "1d848bc8b4011d709e3e167e9caa32a900ec1b967549f027e53d3ce31f63de34"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap/utils/transformers.py",
+        "path_type": "hardlink",
+        "sha256": "d25b18b1a87fe7c94c599a94b73d13734448b4636469dd22897b12c928e9e2ff",
+        "size_in_bytes": 3631,
+        "sha256_in_prefix": "d25b18b1a87fe7c94c599a94b73d13734448b4636469dd22897b12c928e9e2ff"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "b1dadba326ac91f1538313daf6ca2d2e61ab2830941a18bb37e330d8e6f0ae97",
+        "size_in_bytes": 25860,
+        "sha256_in_prefix": "b1dadba326ac91f1538313daf6ca2d2e61ab2830941a18bb37e330d8e6f0ae97"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "5d3fcc0bb99db514a88801e1c69de74ba06348d799c0fca6d7035dced7e9a0ff",
+        "size_in_bytes": 14985,
+        "sha256_in_prefix": "5d3fcc0bb99db514a88801e1c69de74ba06348d799c0fca6d7035dced7e9a0ff"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "90e1396025b793c1f250aa3654821f6549db9db572f75987d666d0384b489851",
+        "size_in_bytes": 104,
+        "sha256_in_prefix": "90e1396025b793c1f250aa3654821f6549db9db572f75987d666d0384b489851"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "24fd4b644fb2602ff1291f2009468e2b10a2be77bbee1d4dbd7d4def27a58346",
+        "size_in_bytes": 115,
+        "sha256_in_prefix": "24fd4b644fb2602ff1291f2009468e2b10a2be77bbee1d4dbd7d4def27a58346"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cf5c26305c632e5451b6eed7e0964a36c4cec1102f0c6467db063b3483a19127",
+        "size_in_bytes": 1081,
+        "sha256_in_prefix": "cf5c26305c632e5451b6eed7e0964a36c4cec1102f0c6467db063b3483a19127"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/shap-0.51.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "be2657dd388aaf7d6ea2e7ef50d76cfcf12425a423f6421956a1e479302e4d4e",
+        "size_in_bytes": 17,
+        "sha256_in_prefix": "be2657dd388aaf7d6ea2e7ef50d76cfcf12425a423f6421956a1e479302e4d4e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/shap-0.51.0-cpu_py311hd1d3739_0",
+    "type": 1
+  },
+  "requested_specs": [
+    "shap=0.51.0"
+  ]
+}

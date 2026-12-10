@@ -1,0 +1,59 @@
+{
+  "name": "libpython",
+  "version": "3.11.17",
+  "build": "ha57cdbe_2_cpython",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libpython-3.11.17-ha57cdbe_2_cpython.conda",
+  "md5": "cb04e9b70b164bd183486d383730cd02",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libpython-3.11.17-ha57cdbe_2_cpython.conda",
+  "sha256": "0ea77899926834769e1878e319615d1af1735127941456a646aa255f0b09043b",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "Python-2.0",
+  "timestamp": 1791911003000,
+  "size": 7820542,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libpython-3.11.17-ha57cdbe_2_cpython.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libpython-3.11.17-ha57cdbe_2_cpython",
+  "files": [
+    "lib/libpython3.11.so",
+    "lib/libpython3.11.so.1.0",
+    "lib/libpython3.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libpython3.11.so",
+        "path_type": "softlink",
+        "sha256": "4ff736d6de431548ccf2a009173649c91048a84f9f1849880041fdc50dcc72e0",
+        "size_in_bytes": 25841592
+      },
+      {
+        "_path": "lib/libpython3.11.so.1.0",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/python-split_1791909181428/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "4ff736d6de431548ccf2a009173649c91048a84f9f1849880041fdc50dcc72e0",
+        "size_in_bytes": 25841592,
+        "sha256_in_prefix": "0883c5fef576925090361d438aefaa038f3ee778266c83e0fee78f1745dced03"
+      },
+      {
+        "_path": "lib/libpython3.so",
+        "path_type": "hardlink",
+        "sha256": "17a5ea8c4d08680dc1ce22b8760502fb911013eff474518e6c4b5dd2d5d660af",
+        "size_in_bytes": 14920,
+        "sha256_in_prefix": "17a5ea8c4d08680dc1ce22b8760502fb911013eff474518e6c4b5dd2d5d660af"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libpython-3.11.17-ha57cdbe_2_cpython",
+    "type": 1
+  }
+}

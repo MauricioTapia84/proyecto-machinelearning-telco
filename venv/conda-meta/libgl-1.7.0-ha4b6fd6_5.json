@@ -1,0 +1,50 @@
+{
+  "name": "libgl",
+  "version": "1.7.0",
+  "build": "ha4b6fd6_5",
+  "build_number": 5,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libgl-1.7.0-ha4b6fd6_5.conda",
+  "md5": "81141db127a106eb5a91df69a29c9918",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-1.7.0-ha4b6fd6_5.conda",
+  "sha256": "7b2e7e31e8a4f5a01c45ecadcd8aa68c8f733b035240bc7ba9881835ef4bf7b4",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libglvnd 1.7.0 ha4b6fd6_5",
+    "libglx 1.7.0 ha4b6fd6_5"
+  ],
+  "constrains": [],
+  "license": "LicenseRef-libglvnd",
+  "timestamp": 1787310049000,
+  "size": 131988,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libgl-1.7.0-ha4b6fd6_5.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libgl-1.7.0-ha4b6fd6_5",
+  "files": [
+    "lib/libGL.so.1",
+    "lib/libGL.so.1.7.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libGL.so.1",
+        "path_type": "softlink",
+        "sha256": "3929382b3712189d005f2c8496d7eee27d63817a4af858a84db12feae3bd29a3",
+        "size_in_bytes": 727544
+      },
+      {
+        "_path": "lib/libGL.so.1.7.0",
+        "path_type": "hardlink",
+        "sha256": "3929382b3712189d005f2c8496d7eee27d63817a4af858a84db12feae3bd29a3",
+        "size_in_bytes": 727544,
+        "sha256_in_prefix": "3929382b3712189d005f2c8496d7eee27d63817a4af858a84db12feae3bd29a3"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libgl-1.7.0-ha4b6fd6_5",
+    "type": 1
+  }
+}

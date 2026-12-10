@@ -1,0 +1,77 @@
+{
+  "name": "brotli",
+  "version": "1.2.1",
+  "build": "h505cf86_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "brotli-1.2.1-h505cf86_1.conda",
+  "md5": "a7f3124ba39281097cf8fa98531a1c2f",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/brotli-1.2.1-h505cf86_1.conda",
+  "sha256": "798c1c548204219c36741e061a1bac3db9345b2b5be4530bf78bdd039a781f94",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "brotli-bin 1.2.1 h9908984_1",
+    "libbrotlidec 1.2.1 ha411449_1",
+    "libbrotlienc 1.2.1 h018ffa1_1",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1794870590000,
+  "size": 20895,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/brotli-1.2.1-h505cf86_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/brotli-1.2.1-h505cf86_1",
+  "files": [
+    "include/brotli/decode.h",
+    "include/brotli/encode.h",
+    "include/brotli/port.h",
+    "include/brotli/shared_dictionary.h",
+    "include/brotli/types.h"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/brotli/decode.h",
+        "path_type": "hardlink",
+        "sha256": "e2f5fdc3ae41e6b7e8986538e421ae79c095541bacf32f2bbfccf8e056405444",
+        "size_in_bytes": 16759,
+        "sha256_in_prefix": "e2f5fdc3ae41e6b7e8986538e421ae79c095541bacf32f2bbfccf8e056405444"
+      },
+      {
+        "_path": "include/brotli/encode.h",
+        "path_type": "hardlink",
+        "sha256": "f1842e38da557efac517a35f1b27d288d464a723ef50316d3d20fe03f6046c06",
+        "size_in_bytes": 20068,
+        "sha256_in_prefix": "f1842e38da557efac517a35f1b27d288d464a723ef50316d3d20fe03f6046c06"
+      },
+      {
+        "_path": "include/brotli/port.h",
+        "path_type": "hardlink",
+        "sha256": "72b484d7a2561f3a9ad35ebd0d4f97f7a2d9863b619782ada5b083a4b6f40df5",
+        "size_in_bytes": 11439,
+        "sha256_in_prefix": "72b484d7a2561f3a9ad35ebd0d4f97f7a2d9863b619782ada5b083a4b6f40df5"
+      },
+      {
+        "_path": "include/brotli/shared_dictionary.h",
+        "path_type": "hardlink",
+        "sha256": "86230f0aaf533044d85d92f84b5aec8b7e4e231d4b64b098604083e7866e8097",
+        "size_in_bytes": 3535,
+        "sha256_in_prefix": "86230f0aaf533044d85d92f84b5aec8b7e4e231d4b64b098604083e7866e8097"
+      },
+      {
+        "_path": "include/brotli/types.h",
+        "path_type": "hardlink",
+        "sha256": "ebbd136dc411cc8167636d6f54b66ad0c234dc18989265c37a28c242eaae2efd",
+        "size_in_bytes": 2651,
+        "sha256_in_prefix": "ebbd136dc411cc8167636d6f54b66ad0c234dc18989265c37a28c242eaae2efd"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/brotli-1.2.1-h505cf86_1",
+    "type": 1
+  }
+}

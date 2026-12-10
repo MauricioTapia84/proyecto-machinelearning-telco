@@ -1,0 +1,101 @@
+{
+  "name": "xorg-libxtst",
+  "version": "1.2.6",
+  "build": "h7cc23a3_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xorg-libxtst-1.2.6-h7cc23a3_0.conda",
+  "md5": "05e756ed9e8b2358591d47f6b8939db4",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xorg-libxtst-1.2.6-h7cc23a3_0.conda",
+  "sha256": "9d8e7a2db860da3f362284650b447a96688b834bdb3122707b04bae512a1a178",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "xorg-libx11 >=1.8.13,<2.0a0",
+    "xorg-libxext >=1.3.7,<2.0a0",
+    "xorg-libxi >=1.8.3,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1792204941000,
+  "size": 34918,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xorg-libxtst-1.2.6-h7cc23a3_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xorg-libxtst-1.2.6-h7cc23a3_0",
+  "files": [
+    "include/X11/extensions/XTest.h",
+    "include/X11/extensions/record.h",
+    "lib/libXtst.so",
+    "lib/libXtst.so.6",
+    "lib/libXtst.so.6.1.0",
+    "lib/pkgconfig/xtst.pc",
+    "share/doc/libXtst/recordlib.xml",
+    "share/doc/libXtst/xtestlib.xml"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/X11/extensions/XTest.h",
+        "path_type": "hardlink",
+        "sha256": "a414a0c6932131e6a128c8b74d293c7be396b51ca89419d040f4ac17cb31b925",
+        "size_in_bytes": 3451,
+        "sha256_in_prefix": "a414a0c6932131e6a128c8b74d293c7be396b51ca89419d040f4ac17cb31b925"
+      },
+      {
+        "_path": "include/X11/extensions/record.h",
+        "path_type": "hardlink",
+        "sha256": "744232d2fa7c64d158ef3bd535fe723c0f55d9cb1bebf65408d385002efc391c",
+        "size_in_bytes": 4738,
+        "sha256_in_prefix": "744232d2fa7c64d158ef3bd535fe723c0f55d9cb1bebf65408d385002efc391c"
+      },
+      {
+        "_path": "lib/libXtst.so",
+        "path_type": "softlink",
+        "sha256": "f4897f0cf14519f622b6b299a1cd2b8ebbb8a9a5f3af8f0fc21ce05d84524392",
+        "size_in_bytes": 30744
+      },
+      {
+        "_path": "lib/libXtst.so.6",
+        "path_type": "softlink",
+        "sha256": "f4897f0cf14519f622b6b299a1cd2b8ebbb8a9a5f3af8f0fc21ce05d84524392",
+        "size_in_bytes": 30744
+      },
+      {
+        "_path": "lib/libXtst.so.6.1.0",
+        "path_type": "hardlink",
+        "sha256": "f4897f0cf14519f622b6b299a1cd2b8ebbb8a9a5f3af8f0fc21ce05d84524392",
+        "size_in_bytes": 30744,
+        "sha256_in_prefix": "f4897f0cf14519f622b6b299a1cd2b8ebbb8a9a5f3af8f0fc21ce05d84524392"
+      },
+      {
+        "_path": "lib/pkgconfig/xtst.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xorg-libxtst_1792204838643/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7c76817f81be64a5de125b136cf6747ea32b47c7870262e648ece2ae38f4254d",
+        "size_in_bytes": 508,
+        "sha256_in_prefix": "d1b6411994c16cc52bec2f4360b93f749620496215c165f6b4da8f4becfb3334"
+      },
+      {
+        "_path": "share/doc/libXtst/recordlib.xml",
+        "path_type": "hardlink",
+        "sha256": "69e23eecd778b24c4cf2f7bc24c05ea5dc93a34e7753a653646e91ed24334493",
+        "size_in_bytes": 54087,
+        "sha256_in_prefix": "69e23eecd778b24c4cf2f7bc24c05ea5dc93a34e7753a653646e91ed24334493"
+      },
+      {
+        "_path": "share/doc/libXtst/xtestlib.xml",
+        "path_type": "hardlink",
+        "sha256": "5c3d3b3f5d7b6a84080adcb3f5eed7bfa63518c7b719b98152da43644c0ce5ac",
+        "size_in_bytes": 16593,
+        "sha256_in_prefix": "5c3d3b3f5d7b6a84080adcb3f5eed7bfa63518c7b719b98152da43644c0ce5ac"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xorg-libxtst-1.2.6-h7cc23a3_0",
+    "type": 1
+  }
+}

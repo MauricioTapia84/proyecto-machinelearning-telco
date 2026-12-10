@@ -1,0 +1,249 @@
+{
+  "name": "terminado",
+  "version": "0.19.0",
+  "build": "pyh53cf698_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "terminado-0.19.0-pyh53cf698_0.conda",
+  "md5": "e0c2e226668fe55edee55d9a8bf5dfa9",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda",
+  "sha256": "76d6a447866367f0649e12f72c953fa8eebee1864f389041e1e10003339c18d7",
+  "depends": [
+    "__unix",
+    "ptyprocess",
+    "python >=3.11",
+    "tornado >=6.1.0",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-2-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1796844824000,
+  "size": 35714,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/terminado-0.19.0-pyh53cf698_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/terminado-0.19.0-pyh53cf698_0",
+  "files": [
+    "etc/conda/test-files/terminado/1/tests/__init__.py",
+    "etc/conda/test-files/terminado/1/tests/basic_test.py",
+    "etc/conda/test-files/terminado/1/tests/fork_hazards_test.py",
+    "etc/conda/test-files/terminado/1/tests/spawn_test.py",
+    "lib/python3.11/site-packages/terminado/__init__.py",
+    "lib/python3.11/site-packages/terminado/_spawn.py",
+    "lib/python3.11/site-packages/terminado/_spawn_helper.py",
+    "lib/python3.11/site-packages/terminado/_static/terminado.js",
+    "lib/python3.11/site-packages/terminado/_version.py",
+    "lib/python3.11/site-packages/terminado/management.py",
+    "lib/python3.11/site-packages/terminado/py.typed",
+    "lib/python3.11/site-packages/terminado/uimod_embed.js",
+    "lib/python3.11/site-packages/terminado/uimodule.py",
+    "lib/python3.11/site-packages/terminado/websocket.py",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/terminado-0.19.0.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/terminado/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/_spawn.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/_spawn_helper.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/_version.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/management.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/uimodule.cpython-311.pyc",
+    "lib/python3.11/site-packages/terminado/__pycache__/websocket.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/terminado/1/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/terminado/1/tests/basic_test.py",
+        "path_type": "hardlink",
+        "sha256": "160b2de705a4de03baed9fcec9482bbb41868784c9f4e2d7bc652b524f8db383",
+        "size_in_bytes": 12412,
+        "sha256_in_prefix": "160b2de705a4de03baed9fcec9482bbb41868784c9f4e2d7bc652b524f8db383"
+      },
+      {
+        "_path": "etc/conda/test-files/terminado/1/tests/fork_hazards_test.py",
+        "path_type": "hardlink",
+        "sha256": "4bf9a859c0275433bd247d71fd8bd0fe871ac00d1286ae5b1e7ec16886dc823a",
+        "size_in_bytes": 3792,
+        "sha256_in_prefix": "4bf9a859c0275433bd247d71fd8bd0fe871ac00d1286ae5b1e7ec16886dc823a"
+      },
+      {
+        "_path": "etc/conda/test-files/terminado/1/tests/spawn_test.py",
+        "path_type": "hardlink",
+        "sha256": "8020967e43f2d196c093899c9f099bfc511f08d5d52102b9380dee2387de9549",
+        "size_in_bytes": 18190,
+        "sha256_in_prefix": "8020967e43f2d196c093899c9f099bfc511f08d5d52102b9380dee2387de9549"
+      },
+      {
+        "_path": "site-packages/terminado/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "89bccec0b56fe55432092801a90552d8114f361645e7825bbe4f84d8621c739f",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "89bccec0b56fe55432092801a90552d8114f361645e7825bbe4f84d8621c739f"
+      },
+      {
+        "_path": "site-packages/terminado/_spawn.py",
+        "path_type": "hardlink",
+        "sha256": "9b10826094a3b679a9f49bb9790cc7fd5dbdb45c3f0826f00c42cda4a3fc9715",
+        "size_in_bytes": 13961,
+        "sha256_in_prefix": "9b10826094a3b679a9f49bb9790cc7fd5dbdb45c3f0826f00c42cda4a3fc9715"
+      },
+      {
+        "_path": "site-packages/terminado/_spawn_helper.py",
+        "path_type": "hardlink",
+        "sha256": "20211be56578baf3dcf1d29336f8ba0bac48b32702ba3b4f2d06bceb78983f99",
+        "size_in_bytes": 4645,
+        "sha256_in_prefix": "20211be56578baf3dcf1d29336f8ba0bac48b32702ba3b4f2d06bceb78983f99"
+      },
+      {
+        "_path": "site-packages/terminado/_static/terminado.js",
+        "path_type": "hardlink",
+        "sha256": "182a0c22e1ac956589528de0a7ef9d12c9f3d153d3222ff995a0bf72e84f6664",
+        "size_in_bytes": 1114,
+        "sha256_in_prefix": "182a0c22e1ac956589528de0a7ef9d12c9f3d153d3222ff995a0bf72e84f6664"
+      },
+      {
+        "_path": "site-packages/terminado/_version.py",
+        "path_type": "hardlink",
+        "sha256": "a8cc7cb06e3c7a6f0eab26e124d0000d73d2691d2a3320f2e6c49ac592d895a0",
+        "size_in_bytes": 58,
+        "sha256_in_prefix": "a8cc7cb06e3c7a6f0eab26e124d0000d73d2691d2a3320f2e6c49ac592d895a0"
+      },
+      {
+        "_path": "site-packages/terminado/management.py",
+        "path_type": "hardlink",
+        "sha256": "491f47ebbfa9e9f79e6f64f5a4de023b2eee169ca9d6b7babb6433afe27e465c",
+        "size_in_bytes": 16360,
+        "sha256_in_prefix": "491f47ebbfa9e9f79e6f64f5a4de023b2eee169ca9d6b7babb6433afe27e465c"
+      },
+      {
+        "_path": "site-packages/terminado/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/terminado/uimod_embed.js",
+        "path_type": "hardlink",
+        "sha256": "0361993ac1f20d61380b28cd919e511aff080ebe2b01becbbe05afb17a44bbcd",
+        "size_in_bytes": 785,
+        "sha256_in_prefix": "0361993ac1f20d61380b28cd919e511aff080ebe2b01becbbe05afb17a44bbcd"
+      },
+      {
+        "_path": "site-packages/terminado/uimodule.py",
+        "path_type": "hardlink",
+        "sha256": "2d45e416cd159d747a9c167e3e08b4314e91fec7bb94cb5ce4ede97f2bdcbf8f",
+        "size_in_bytes": 1209,
+        "sha256_in_prefix": "2d45e416cd159d747a9c167e3e08b4314e91fec7bb94cb5ce4ede97f2bdcbf8f"
+      },
+      {
+        "_path": "site-packages/terminado/websocket.py",
+        "path_type": "hardlink",
+        "sha256": "7de81772dd396ea279605babadefc51e591e7c28d12b6af03df6a032a023db0d",
+        "size_in_bytes": 5535,
+        "sha256_in_prefix": "7de81772dd396ea279605babadefc51e591e7c28d12b6af03df6a032a023db0d"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "3018807cbebd6b4a7f7578e8fa53d19c13110d24fb64e321fdf7894e90b88b42",
+        "size_in_bytes": 6363,
+        "sha256_in_prefix": "3018807cbebd6b4a7f7578e8fa53d19c13110d24fb64e321fdf7894e90b88b42"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "8a26285d826b4e86f42ccb2783ba5f0cb37d7f68e10c6e246a50c4470d33d459",
+        "size_in_bytes": 1756,
+        "sha256_in_prefix": "8a26285d826b4e86f42ccb2783ba5f0cb37d7f68e10c6e246a50c4470d33d459"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "038e1d0f22bf5678ad3204fdaddb4a249f0ff5bae978ea9c60d40df0f6ffa42c",
+        "size_in_bytes": 129,
+        "sha256_in_prefix": "038e1d0f22bf5678ad3204fdaddb4a249f0ff5bae978ea9c60d40df0f6ffa42c"
+      },
+      {
+        "_path": "site-packages/terminado-0.19.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "b38817ed2bf43224f06a27155039897cf337201c1a07ca02199a35f59b656941",
+        "size_in_bytes": 1401,
+        "sha256_in_prefix": "b38817ed2bf43224f06a27155039897cf337201c1a07ca02199a35f59b656941"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 546
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/_spawn.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19566
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/_spawn_helper.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4968
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/_version.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 228
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/management.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25062
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/uimodule.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2160
+      },
+      {
+        "_path": "lib/python3.11/site-packages/terminado/__pycache__/websocket.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8549
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/terminado-0.19.0-pyh53cf698_0",
+    "type": 1
+  }
+}

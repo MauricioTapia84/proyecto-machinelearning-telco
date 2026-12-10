@@ -1,0 +1,49 @@
+{
+  "name": "libopengl",
+  "version": "1.7.0",
+  "build": "ha4b6fd6_5",
+  "build_number": 5,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopengl-1.7.0-ha4b6fd6_5.conda",
+  "md5": "d207a2e9bae9da476bc0a603215d5167",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopengl-1.7.0-ha4b6fd6_5.conda",
+  "sha256": "7bdca717c840e17d7dd050f925dd964da61086c2612b8579a4ff4147105f291f",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libglvnd 1.7.0 ha4b6fd6_5"
+  ],
+  "constrains": [],
+  "license": "LicenseRef-libglvnd",
+  "timestamp": 1787310045000,
+  "size": 50627,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libopengl-1.7.0-ha4b6fd6_5.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libopengl-1.7.0-ha4b6fd6_5",
+  "files": [
+    "lib/libOpenGL.so.0",
+    "lib/libOpenGL.so.0.0.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libOpenGL.so.0",
+        "path_type": "softlink",
+        "sha256": "2b08385e8ad30e25c8cf09061639514f82355f01323ce9bc9c6dd0e30ff37863",
+        "size_in_bytes": 224424
+      },
+      {
+        "_path": "lib/libOpenGL.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "2b08385e8ad30e25c8cf09061639514f82355f01323ce9bc9c6dd0e30ff37863",
+        "size_in_bytes": 224424,
+        "sha256_in_prefix": "2b08385e8ad30e25c8cf09061639514f82355f01323ce9bc9c6dd0e30ff37863"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libopengl-1.7.0-ha4b6fd6_5",
+    "type": 1
+  }
+}

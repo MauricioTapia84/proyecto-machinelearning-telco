@@ -1,0 +1,86 @@
+{
+  "name": "libraqm",
+  "version": "0.11.0",
+  "build": "hdfa835b_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libraqm-0.11.0-hdfa835b_1.conda",
+  "md5": "51817373b15d51d03de7960b3ab42ce5",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libraqm-0.11.0-hdfa835b_1.conda",
+  "sha256": "263a3d371605f7eebc97947d57c843e071417cf44856b4dcb32ab024342ede52",
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "libgcc >=15",
+    "libfreetype >=2.15.0",
+    "libfreetype6 >=2.15.0",
+    "fribidi >=1.0.18,<2.0a0",
+    "libharfbuzz >=15.2.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796258429000,
+  "size": 34854,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libraqm-0.11.0-hdfa835b_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libraqm-0.11.0-hdfa835b_1",
+  "files": [
+    "include/raqm-version.h",
+    "include/raqm.h",
+    "lib/libraqm.so",
+    "lib/libraqm.so.0",
+    "lib/libraqm.so.0.11.0",
+    "lib/pkgconfig/raqm.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/raqm-version.h",
+        "path_type": "hardlink",
+        "sha256": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+        "size_in_bytes": 1556,
+        "sha256_in_prefix": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903"
+      },
+      {
+        "_path": "include/raqm.h",
+        "path_type": "hardlink",
+        "sha256": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+        "size_in_bytes": 6170,
+        "sha256_in_prefix": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4"
+      },
+      {
+        "_path": "lib/libraqm.so",
+        "path_type": "softlink",
+        "sha256": "3e3817467edd80b03e009139765b5b74b604e5358f9f8dee8055e8b486015c92",
+        "size_in_bytes": 12
+      },
+      {
+        "_path": "lib/libraqm.so.0",
+        "path_type": "softlink",
+        "sha256": "3e3817467edd80b03e009139765b5b74b604e5358f9f8dee8055e8b486015c92",
+        "size_in_bytes": 17
+      },
+      {
+        "_path": "lib/libraqm.so.0.11.0",
+        "path_type": "hardlink",
+        "sha256": "3e3817467edd80b03e009139765b5b74b604e5358f9f8dee8055e8b486015c92",
+        "size_in_bytes": 43568,
+        "sha256_in_prefix": "3e3817467edd80b03e009139765b5b74b604e5358f9f8dee8055e8b486015c92"
+      },
+      {
+        "_path": "lib/pkgconfig/raqm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libraqm_hdfa835b_1796258429/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a068302c39ba3e21243f50dcbad8e7c801b97dd6b6ffa4509ba3e2de88d50600",
+        "size_in_bytes": 558,
+        "sha256_in_prefix": "7046d315d53d0b6a28bfd88762ff60577c25c6e395d936c751ccfda214b85f47"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libraqm-0.11.0-hdfa835b_1",
+    "type": 1
+  }
+}

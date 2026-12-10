@@ -1,0 +1,83 @@
+{
+  "name": "xcb-util-renderutil",
+  "version": "0.3.10",
+  "build": "hb83e432_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xcb-util-renderutil-0.3.10-hb83e432_1.conda",
+  "md5": "fe09b00753b7afbc263b2e8fdbf2a34f",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xcb-util-renderutil-0.3.10-hb83e432_1.conda",
+  "sha256": "3c93689b6420ea6442618bfb0711902947739858cfeb2bf6a76ab2aace9dc9c0",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libxcb >=1.17.0,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795068510000,
+  "size": 17900,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xcb-util-renderutil-0.3.10-hb83e432_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xcb-util-renderutil-0.3.10-hb83e432_1",
+  "files": [
+    "include/xcb/xcb_renderutil.h",
+    "lib/libxcb-render-util.a",
+    "lib/libxcb-render-util.so",
+    "lib/libxcb-render-util.so.0",
+    "lib/libxcb-render-util.so.0.0.0",
+    "lib/pkgconfig/xcb-renderutil.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/xcb_renderutil.h",
+        "path_type": "hardlink",
+        "sha256": "d103fff980ab6f7dc4fefc681cf8d0b773f06ee71c2c67c83445c010ff388ffc",
+        "size_in_bytes": 4735,
+        "sha256_in_prefix": "d103fff980ab6f7dc4fefc681cf8d0b773f06ee71c2c67c83445c010ff388ffc"
+      },
+      {
+        "_path": "lib/libxcb-render-util.a",
+        "path_type": "hardlink",
+        "sha256": "0c2b3c93437b8638c17ad81b5122e6384a8fdeb4b2f02122c31d894aaf0e39cb",
+        "size_in_bytes": 16940,
+        "sha256_in_prefix": "0c2b3c93437b8638c17ad81b5122e6384a8fdeb4b2f02122c31d894aaf0e39cb"
+      },
+      {
+        "_path": "lib/libxcb-render-util.so",
+        "path_type": "softlink",
+        "sha256": "8adbde05c3d25ee036d78a5ef9ff9e4fc30990e5a19ae37479ec02b6b8915f9e",
+        "size_in_bytes": 22216
+      },
+      {
+        "_path": "lib/libxcb-render-util.so.0",
+        "path_type": "softlink",
+        "sha256": "8adbde05c3d25ee036d78a5ef9ff9e4fc30990e5a19ae37479ec02b6b8915f9e",
+        "size_in_bytes": 22216
+      },
+      {
+        "_path": "lib/libxcb-render-util.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "8adbde05c3d25ee036d78a5ef9ff9e4fc30990e5a19ae37479ec02b6b8915f9e",
+        "size_in_bytes": 22216,
+        "sha256_in_prefix": "8adbde05c3d25ee036d78a5ef9ff9e4fc30990e5a19ae37479ec02b6b8915f9e"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-renderutil.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util-renderutil_1795068424867/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "0a6638b4a5ad874ac9116b985b2c94ae0b95d2b63eaf7b203584ed08a730781d",
+        "size_in_bytes": 524,
+        "sha256_in_prefix": "add8ecace1939ac225b2a4db8d8871186dfb75b1578560d6b583df48101583c0"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xcb-util-renderutil-0.3.10-hb83e432_1",
+    "type": 1
+  }
+}

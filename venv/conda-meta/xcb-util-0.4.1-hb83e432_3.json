@@ -1,0 +1,137 @@
+{
+  "name": "xcb-util",
+  "version": "0.4.1",
+  "build": "hb83e432_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xcb-util-0.4.1-hb83e432_3.conda",
+  "md5": "fc8c3bccdd5df87806280f46cdc94b00",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xcb-util-0.4.1-hb83e432_3.conda",
+  "sha256": "e1e430be0cdecde63eb242c5342a17a37e5433db64a2ff07aeb6a55c8dcfa3c5",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libxcb >=1.17.0,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1794954146000,
+  "size": 22308,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xcb-util-0.4.1-hb83e432_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xcb-util-0.4.1-hb83e432_3",
+  "files": [
+    "include/xcb/xcb_atom.h",
+    "include/xcb/xcb_aux.h",
+    "include/xcb/xcb_event.h",
+    "include/xcb/xcb_util.h",
+    "lib/libxcb-util.a",
+    "lib/libxcb-util.so",
+    "lib/libxcb-util.so.1",
+    "lib/libxcb-util.so.1.0.0",
+    "lib/pkgconfig/xcb-atom.pc",
+    "lib/pkgconfig/xcb-aux.pc",
+    "lib/pkgconfig/xcb-event.pc",
+    "lib/pkgconfig/xcb-util.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/xcb_atom.h",
+        "path_type": "hardlink",
+        "sha256": "668135ed7ed0da0e87f4bc97320bc6a0cdbe42bbca41bd81f623ac539c8de609",
+        "size_in_bytes": 361,
+        "sha256_in_prefix": "668135ed7ed0da0e87f4bc97320bc6a0cdbe42bbca41bd81f623ac539c8de609"
+      },
+      {
+        "_path": "include/xcb/xcb_aux.h",
+        "path_type": "hardlink",
+        "sha256": "8e174c39d5dcc7ccb7b6e38938a37897746666ceb8ab7df89a71b8bcb942025f",
+        "size_in_bytes": 6832,
+        "sha256_in_prefix": "8e174c39d5dcc7ccb7b6e38938a37897746666ceb8ab7df89a71b8bcb942025f"
+      },
+      {
+        "_path": "include/xcb/xcb_event.h",
+        "path_type": "hardlink",
+        "sha256": "a29545f9f254904e4623b622d08f10a2950940344694e7e9fdbd85b5bed88503",
+        "size_in_bytes": 3000,
+        "sha256_in_prefix": "a29545f9f254904e4623b622d08f10a2950940344694e7e9fdbd85b5bed88503"
+      },
+      {
+        "_path": "include/xcb/xcb_util.h",
+        "path_type": "hardlink",
+        "sha256": "d9ada3243b135069328498f049983a300598129b6312963c051b7ea8eb9f0b46",
+        "size_in_bytes": 154,
+        "sha256_in_prefix": "d9ada3243b135069328498f049983a300598129b6312963c051b7ea8eb9f0b46"
+      },
+      {
+        "_path": "lib/libxcb-util.a",
+        "path_type": "hardlink",
+        "sha256": "4a3892ed86ded2ec12d688b6c45e6aa3bdd3d0c22ecc35a1865503c988c88b08",
+        "size_in_bytes": 27390,
+        "sha256_in_prefix": "4a3892ed86ded2ec12d688b6c45e6aa3bdd3d0c22ecc35a1865503c988c88b08"
+      },
+      {
+        "_path": "lib/libxcb-util.so",
+        "path_type": "softlink",
+        "sha256": "5ccc3b0fd0cfa9cce4cdd371be8d46eb5b67ea421deeeafc060086e7850ee05e",
+        "size_in_bytes": 30184
+      },
+      {
+        "_path": "lib/libxcb-util.so.1",
+        "path_type": "softlink",
+        "sha256": "5ccc3b0fd0cfa9cce4cdd371be8d46eb5b67ea421deeeafc060086e7850ee05e",
+        "size_in_bytes": 30184
+      },
+      {
+        "_path": "lib/libxcb-util.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "5ccc3b0fd0cfa9cce4cdd371be8d46eb5b67ea421deeeafc060086e7850ee05e",
+        "size_in_bytes": 30184,
+        "sha256_in_prefix": "5ccc3b0fd0cfa9cce4cdd371be8d46eb5b67ea421deeeafc060086e7850ee05e"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-atom.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util_1794954059728/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "0bfce3ee41f860eabfe7f9d9352f57d6810eedf3a72dd57c53208955406792d5",
+        "size_in_bytes": 474,
+        "sha256_in_prefix": "f45dd32cf6e058b5040303660ab4169c94b04480efc1de7954845d8886a0f5b5"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-aux.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util_1794954059728/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9a2007cb43027e914758f25f22365e8816d71ef1cd4a8941015405d89091e93f",
+        "size_in_bytes": 483,
+        "sha256_in_prefix": "7eda67864a800d5bda543f36aa1b57b19c1625c9e424a45ac0e4692a283bd41f"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-event.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util_1794954059728/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "35a80aa22c4a39c160e79b32fecf74d0ca053e549c966bf340e12b05ea4b3eaf",
+        "size_in_bytes": 489,
+        "sha256_in_prefix": "a8b601a36f4229bcad1ea463987db5dc675dc66c61ae7eaccf6e848255fa19c3"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-util.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util_1794954059728/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3b0fe90074fb4e78db39c35e3c520da1dc309a958d39125c857fdc7c4ccaa5d3",
+        "size_in_bytes": 488,
+        "sha256_in_prefix": "815f2e7e8b84b8f7b27528f5ddf94cd23327a0b5a13fa5043f67ba3fcdbcca8b"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xcb-util-0.4.1-hb83e432_3",
+    "type": 1
+  }
+}

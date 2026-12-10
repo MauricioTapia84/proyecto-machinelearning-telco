@@ -1,0 +1,309 @@
+{
+  "name": "charset-normalizer",
+  "version": "3.5.3",
+  "build": "h1114479_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "charset-normalizer-3.5.3-h1114479_0.conda",
+  "md5": "75cade43c8565442523b42bd3c1f99bd",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/charset-normalizer-3.5.3-h1114479_0.conda",
+  "sha256": "c8ecd41f15993ddc8a41612403f7df7506aa23993064beb29bcba9403eb853cf",
+  "depends": [
+    "python",
+    "libgcc >=15",
+    "__glibc >=2.17,<3.0.a0",
+    "_python_abi3_support 1.*",
+    "cpython >=3.9"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1795433160000,
+  "size": 212812,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/charset-normalizer-3.5.3-h1114479_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/charset-normalizer-3.5.3-h1114479_0",
+  "files": [
+    "lib/python3.11/site-packages/charset_normalizer/__init__.py",
+    "lib/python3.11/site-packages/charset_normalizer/__main__.py",
+    "lib/python3.11/site-packages/charset_normalizer/api.py",
+    "lib/python3.11/site-packages/charset_normalizer/cd.abi3.so",
+    "lib/python3.11/site-packages/charset_normalizer/cd.py",
+    "lib/python3.11/site-packages/charset_normalizer/cli/__init__.py",
+    "lib/python3.11/site-packages/charset_normalizer/cli/__main__.py",
+    "lib/python3.11/site-packages/charset_normalizer/constant.py",
+    "lib/python3.11/site-packages/charset_normalizer/legacy.py",
+    "lib/python3.11/site-packages/charset_normalizer/md.abi3.so",
+    "lib/python3.11/site-packages/charset_normalizer/md.py",
+    "lib/python3.11/site-packages/charset_normalizer/models.py",
+    "lib/python3.11/site-packages/charset_normalizer/py.typed",
+    "lib/python3.11/site-packages/charset_normalizer/utils.py",
+    "lib/python3.11/site-packages/charset_normalizer/version.py",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/METADATA",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/RECORD",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/WHEEL",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/entry_points.txt",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/charset_normalizer-3.5.3.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/__main__.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/api.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/cd.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/cli/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/cli/__pycache__/__main__.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/constant.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/legacy.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/md.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/models.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/charset_normalizer/__pycache__/version.cpython-311.pyc",
+    "bin/normalizer"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/charset_normalizer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "997c6fda6b13aee46c685bb1f96e6ee0d37c06702ac4cc38bfb30acce0f1f5b6",
+        "size_in_bytes": 1582,
+        "sha256_in_prefix": "997c6fda6b13aee46c685bb1f96e6ee0d37c06702ac4cc38bfb30acce0f1f5b6"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "73d445eb3fd36bdad0ab2c321bbbc6412be225c1dfb3b586dadef3c77bc03630",
+        "size_in_bytes": 127,
+        "sha256_in_prefix": "73d445eb3fd36bdad0ab2c321bbbc6412be225c1dfb3b586dadef3c77bc03630"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/api.py",
+        "path_type": "hardlink",
+        "sha256": "59902308d956bc3622dd9d3c5b20ae5aecf12ac1f2f4c02e0fdbcd8924e8de10",
+        "size_in_bytes": 35772,
+        "sha256_in_prefix": "59902308d956bc3622dd9d3c5b20ae5aecf12ac1f2f4c02e0fdbcd8924e8de10"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/cd.abi3.so",
+        "path_type": "hardlink",
+        "sha256": "4e2ea081fd631294233c6716cc42b9930ad236029fde30b6bc693c01ad557217",
+        "size_in_bytes": 148296,
+        "sha256_in_prefix": "4e2ea081fd631294233c6716cc42b9930ad236029fde30b6bc693c01ad557217"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/cd.py",
+        "path_type": "hardlink",
+        "sha256": "d340f71e055d7dc641f4a3e251f6d4e69c5640fa799ed3970f23c218d7e78c3c",
+        "size_in_bytes": 15584,
+        "sha256_in_prefix": "d340f71e055d7dc641f4a3e251f6d4e69c5640fa799ed3970f23c218d7e78c3c"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/cli/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0fc23cea5164dbea72e3926fab19e24e2ad28ffb05c84eac8da63fd3e1b5b217",
+        "size_in_bytes": 136,
+        "sha256_in_prefix": "0fc23cea5164dbea72e3926fab19e24e2ad28ffb05c84eac8da63fd3e1b5b217"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/cli/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "a0eb7904ad074ddfd3f3170c8b2ec985ed899b0bdc0174b39b2fe36b0c59a2c0",
+        "size_in_bytes": 12126,
+        "sha256_in_prefix": "a0eb7904ad074ddfd3f3170c8b2ec985ed899b0bdc0174b39b2fe36b0c59a2c0"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/constant.py",
+        "path_type": "hardlink",
+        "sha256": "403bd083b6d9e185dc28fa4fef26188c09b93ef68b24d287b2b52f158e7f54ba",
+        "size_in_bytes": 62707,
+        "sha256_in_prefix": "403bd083b6d9e185dc28fa4fef26188c09b93ef68b24d287b2b52f158e7f54ba"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/legacy.py",
+        "path_type": "hardlink",
+        "sha256": "6e091d12fb9b4c238f94c28ecee10d5c73226ab877e956866d1bd64a522bd4a0",
+        "size_in_bytes": 2651,
+        "sha256_in_prefix": "6e091d12fb9b4c238f94c28ecee10d5c73226ab877e956866d1bd64a522bd4a0"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/md.abi3.so",
+        "path_type": "hardlink",
+        "sha256": "8dc8d587683ea01a505199f86d142a351d802b07f6fc0349965bea4e0883aaa2",
+        "size_in_bytes": 294752,
+        "sha256_in_prefix": "8dc8d587683ea01a505199f86d142a351d802b07f6fc0349965bea4e0883aaa2"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/md.py",
+        "path_type": "hardlink",
+        "sha256": "08d932fd6d0d59c27528b50815d44fe117a822eb071c33784e5a24922d2725e5",
+        "size_in_bytes": 36974,
+        "sha256_in_prefix": "08d932fd6d0d59c27528b50815d44fe117a822eb071c33784e5a24922d2725e5"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/models.py",
+        "path_type": "hardlink",
+        "sha256": "bb20515d606d29777715ecd2600e6bc7b67a5fe23ba2f5a59e0954bb64ec4e95",
+        "size_in_bytes": 13618,
+        "sha256_in_prefix": "bb20515d606d29777715ecd2600e6bc7b67a5fe23ba2f5a59e0954bb64ec4e95"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/utils.py",
+        "path_type": "hardlink",
+        "sha256": "c033f1cc14ffe44dcb1421771ac0476459885a9de8d7f0681d945a5153d68905",
+        "size_in_bytes": 14479,
+        "sha256_in_prefix": "c033f1cc14ffe44dcb1421771ac0476459885a9de8d7f0681d945a5153d68905"
+      },
+      {
+        "_path": "site-packages/charset_normalizer/version.py",
+        "path_type": "hardlink",
+        "sha256": "a79ead8cf86a91597cfd7f0cf796bcfb11c91022bf2ecd88146df4414f235112",
+        "size_in_bytes": 115,
+        "sha256_in_prefix": "a79ead8cf86a91597cfd7f0cf796bcfb11c91022bf2ecd88146df4414f235112"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e2670ffc491022ebfae4daab957be0b54fdde29dabbdfea1e104c58d664f98e3",
+        "size_in_bytes": 43272,
+        "sha256_in_prefix": "e2670ffc491022ebfae4daab957be0b54fdde29dabbdfea1e104c58d664f98e3"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "bed249b0c4b3ca9749328f2eb0788282485a5c094943f4c46a1aa11531e9c505",
+        "size_in_bytes": 2931,
+        "sha256_in_prefix": "bed249b0c4b3ca9749328f2eb0788282485a5c094943f4c46a1aa11531e9c505"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "3ad805ff9bbef5ed74d4ec5068aa692640e74c65b8562349e7c62587292d2caa",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "3ad805ff9bbef5ed74d4ec5068aa692640e74c65b8562349e7c62587292d2caa"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "d3c45f075f421bfd2ec048681a9dabac0faf0bac026c0d51cbf4087628bdd19e",
+        "size_in_bytes": 138,
+        "sha256_in_prefix": "d3c45f075f421bfd2ec048681a9dabac0faf0bac026c0d51cbf4087628bdd19e"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "0034932ab91767786174e5458ba0dc5041d0452d317f10c813fa44cf8c0b2170",
+        "size_in_bytes": 65,
+        "sha256_in_prefix": "0034932ab91767786174e5458ba0dc5041d0452d317f10c813fa44cf8c0b2170"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+        "size_in_bytes": 1071,
+        "sha256_in_prefix": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+      },
+      {
+        "_path": "site-packages/charset_normalizer-3.5.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "ec04b2cde3ebf3fc6e65626c9ea263201b7257cbe1128d30042bf530f4518b74",
+        "size_in_bytes": 19,
+        "sha256_in_prefix": "ec04b2cde3ebf3fc6e65626c9ea263201b7257cbe1128d30042bf530f4518b74"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1872
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 404
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/api.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24889
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/cd.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15975
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/cli/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 343
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/cli/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15211
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/constant.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 62976
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/legacy.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3290
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/md.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37168
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/models.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19260
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/utils.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17491
+      },
+      {
+        "_path": "lib/python3.11/site-packages/charset_normalizer/__pycache__/version.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 377
+      },
+      {
+        "_path": "bin/normalizer",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 282
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/charset-normalizer-3.5.3-h1114479_0",
+    "type": 1
+  }
+}

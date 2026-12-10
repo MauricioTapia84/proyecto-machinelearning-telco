@@ -1,0 +1,82 @@
+{
+  "name": "libntlm",
+  "version": "1.8",
+  "build": "hebe6cf0_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libntlm-1.8-hebe6cf0_3.conda",
+  "md5": "60c7515d8ceb35a7bbf3d058d1207396",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libntlm-1.8-hebe6cf0_3.conda",
+  "sha256": "e2abd4814b562672e7321e15bd0cf3450a18ab35d4e671eea169082125a278ab",
+  "depends": [
+    "libgcc >=15",
+    "__glibc >=2.17,<3.0.a0"
+  ],
+  "constrains": [],
+  "license": "LGPL-2.1-or-later",
+  "timestamp": 1795023495000,
+  "size": 34046,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libntlm-1.8-hebe6cf0_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libntlm-1.8-hebe6cf0_3",
+  "files": [
+    "include/ntlm.h",
+    "lib/libntlm.a",
+    "lib/libntlm.so",
+    "lib/libntlm.so.0",
+    "lib/libntlm.so.0.0.23",
+    "lib/pkgconfig/libntlm.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/ntlm.h",
+        "path_type": "hardlink",
+        "sha256": "1aa3dd7ecaf4ff87787d5afe0e4290c582860af15f5f32e0621fb74a7f0d0657",
+        "size_in_bytes": 3659,
+        "sha256_in_prefix": "1aa3dd7ecaf4ff87787d5afe0e4290c582860af15f5f32e0621fb74a7f0d0657"
+      },
+      {
+        "_path": "lib/libntlm.a",
+        "path_type": "hardlink",
+        "sha256": "f246bd1fbb313072751aca52bac0df6e4cc3a8e0041ff3dd1f42e09668a620be",
+        "size_in_bytes": 46836,
+        "sha256_in_prefix": "f246bd1fbb313072751aca52bac0df6e4cc3a8e0041ff3dd1f42e09668a620be"
+      },
+      {
+        "_path": "lib/libntlm.so",
+        "path_type": "softlink",
+        "sha256": "1749bcdf95857965be9954f060d66964182bd38c929c5889edee5566e2165727",
+        "size_in_bytes": 17
+      },
+      {
+        "_path": "lib/libntlm.so.0",
+        "path_type": "softlink",
+        "sha256": "1749bcdf95857965be9954f060d66964182bd38c929c5889edee5566e2165727",
+        "size_in_bytes": 17
+      },
+      {
+        "_path": "lib/libntlm.so.0.0.23",
+        "path_type": "hardlink",
+        "sha256": "1749bcdf95857965be9954f060d66964182bd38c929c5889edee5566e2165727",
+        "size_in_bytes": 33608,
+        "sha256_in_prefix": "1749bcdf95857965be9954f060d66964182bd38c929c5889edee5566e2165727"
+      },
+      {
+        "_path": "lib/pkgconfig/libntlm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libntlm_hebe6cf0_1795023495/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "0cbe3ba0abbc5ed2eb0eb3d6c5806b232964a139ac3b32fdcad8a422fafb1744",
+        "size_in_bytes": 756,
+        "sha256_in_prefix": "91fbca6e1441e9cc107134b13e565bbb538a564784f724036c80068a7ac2dc7b"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libntlm-1.8-hebe6cf0_3",
+    "type": 1
+  }
+}

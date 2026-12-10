@@ -1,0 +1,67 @@
+{
+  "name": "libbrotlidec",
+  "version": "1.2.1",
+  "build": "ha411449_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libbrotlidec-1.2.1-ha411449_1.conda",
+  "md5": "a4cbe7638dbdc3775078e0f13757cf80",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libbrotlidec-1.2.1-ha411449_1.conda",
+  "sha256": "1c405e036e77b5ebdb5aec61cc3b36741fee0c96fe4d12509df255302d3d5c68",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libbrotlicommon 1.2.1 h39a168f_1",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1794870574000,
+  "size": 34983,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libbrotlidec-1.2.1-ha411449_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libbrotlidec-1.2.1-ha411449_1",
+  "files": [
+    "lib/libbrotlidec.so",
+    "lib/libbrotlidec.so.1",
+    "lib/libbrotlidec.so.1.2.1",
+    "lib/pkgconfig/libbrotlidec.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libbrotlidec.so",
+        "path_type": "softlink",
+        "sha256": "894a8c0e9f6e1019a6b06e60189b3af09e8203411771f3fc6520dbb19ee2afb7",
+        "size_in_bytes": 59768
+      },
+      {
+        "_path": "lib/libbrotlidec.so.1",
+        "path_type": "softlink",
+        "sha256": "894a8c0e9f6e1019a6b06e60189b3af09e8203411771f3fc6520dbb19ee2afb7",
+        "size_in_bytes": 59768
+      },
+      {
+        "_path": "lib/libbrotlidec.so.1.2.1",
+        "path_type": "hardlink",
+        "sha256": "894a8c0e9f6e1019a6b06e60189b3af09e8203411771f3fc6520dbb19ee2afb7",
+        "size_in_bytes": 59768,
+        "sha256_in_prefix": "894a8c0e9f6e1019a6b06e60189b3af09e8203411771f3fc6520dbb19ee2afb7"
+      },
+      {
+        "_path": "lib/pkgconfig/libbrotlidec.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/brotli-split_1794870458590/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "2ab2716aac9e38bcd40d1e27f2f9f0032d44df293adafafb99b98a532dea96c2",
+        "size_in_bytes": 787,
+        "sha256_in_prefix": "de8c9fe5a67e1cb633a503caaff1fade126bcce66fc1457b0a9394eede6db51c"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libbrotlidec-1.2.1-ha411449_1",
+    "type": 1
+  }
+}

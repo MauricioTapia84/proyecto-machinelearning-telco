@@ -1,0 +1,140 @@
+{
+  "name": "jsonpointer",
+  "version": "3.12",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "jsonpointer-3.12-pyh5ded981_0.conda",
+  "md5": "bc5565207e7c9351086e8f5259e1b669",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0.conda",
+  "sha256": "11cddae19e859f3be877d5ea5d33c94403fea286a6213940962bc734f156f841",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1794439671000,
+  "size": 16488,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/jsonpointer-3.12-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/jsonpointer-3.12-pyh5ded981_0",
+  "files": [
+    "bin/jsonpointer",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/METADATA",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/RECORD",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/WHEEL",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/AUTHORS",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+    "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/jsonpointer-stubs/__init__.pyi",
+    "lib/python3.11/site-packages/jsonpointer.py",
+    "lib/python3.11/site-packages/__pycache__/jsonpointer.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "python-scripts/jsonpointer",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_jsonpointer_h5ded981_1794439671/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "cf526ba52d3bb17805bb428655b52b555aba84790fa6348644c7ed40fcacedf0",
+        "size_in_bytes": 4672,
+        "sha256_in_prefix": "ec3cad47d57f307a4b2144984645718acedbd26abbfbfd5a77439f28a31235ad"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
+        "size_in_bytes": 2688,
+        "sha256_in_prefix": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "c65effb45d4ba1befd166b36d515e2dc0292ff2c21b3e10a6a09805eb88ced2d",
+        "size_in_bytes": 1086,
+        "sha256_in_prefix": "c65effb45d4ba1befd166b36d515e2dc0292ff2c21b3e10a6a09805eb88ced2d"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "de73113c4b9d2c07ca73cf3ee2691e05c977a79b54011b7c7e4731777684af78",
+        "size_in_bytes": 131,
+        "sha256_in_prefix": "de73113c4b9d2c07ca73cf3ee2691e05c977a79b54011b7c7e4731777684af78"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f",
+        "size_in_bytes": 113,
+        "sha256_in_prefix": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5",
+        "size_in_bytes": 1413,
+        "sha256_in_prefix": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
+      },
+      {
+        "_path": "site-packages/jsonpointer-3.12.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "aa40bf30d0745be1f0e9f0ae7365f857fc697745b38f01d139b4e6a612354a43",
+        "size_in_bytes": 30,
+        "sha256_in_prefix": "aa40bf30d0745be1f0e9f0ae7365f857fc697745b38f01d139b4e6a612354a43"
+      },
+      {
+        "_path": "site-packages/jsonpointer-stubs/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "440f40ebaca0f070812b5cd933c79f5bb4e9074cb3f34f28c7a1545aee3b7e38",
+        "size_in_bytes": 1980,
+        "sha256_in_prefix": "440f40ebaca0f070812b5cd933c79f5bb4e9074cb3f34f28c7a1545aee3b7e38"
+      },
+      {
+        "_path": "site-packages/jsonpointer.py",
+        "path_type": "hardlink",
+        "sha256": "e37f76c66ef4c22d65dfc16b3ff1a9d2917b6d0b51cecf65518d4a7e3d421c32",
+        "size_in_bytes": 14890,
+        "sha256_in_prefix": "e37f76c66ef4c22d65dfc16b3ff1a9d2917b6d0b51cecf65518d4a7e3d421c32"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/__pycache__/jsonpointer.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19223
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/jsonpointer-3.12-pyh5ded981_0",
+    "type": 1
+  }
+}

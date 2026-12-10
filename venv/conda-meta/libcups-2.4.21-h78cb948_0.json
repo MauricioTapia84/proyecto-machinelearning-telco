@@ -1,0 +1,964 @@
+{
+  "name": "libcups",
+  "version": "2.4.21",
+  "build": "h78cb948_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libcups-2.4.21-h78cb948_0.conda",
+  "md5": "09d230d64bf1ba3600c7b6f29318d2a4",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libcups-2.4.21-h78cb948_0.conda",
+  "sha256": "d8b4498b4f94e8280f40214a413285cde36167e197c081f6aa7bf1e773038de4",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "krb5 >=1.22.3,<1.23.0a0",
+    "libgcc >=15",
+    "libstdcxx >=15",
+    "libzlib >=1.3.2,<2.0a0",
+    "openssl >=3.5.10,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1796772360000,
+  "size": 4652577,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libcups-2.4.21-h78cb948_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libcups-2.4.21-h78cb948_0",
+  "files": [
+    "bin/cups-config",
+    "bin/ippeveprinter",
+    "bin/ipptool",
+    "include/cups/adminutil.h",
+    "include/cups/array.h",
+    "include/cups/backend.h",
+    "include/cups/cups.h",
+    "include/cups/dir.h",
+    "include/cups/file.h",
+    "include/cups/http.h",
+    "include/cups/ipp.h",
+    "include/cups/language.h",
+    "include/cups/ppd.h",
+    "include/cups/pwg.h",
+    "include/cups/raster.h",
+    "include/cups/sidechannel.h",
+    "include/cups/transcode.h",
+    "include/cups/versioning.h",
+    "lib/cups/command/ippevepcl",
+    "lib/cups/command/ippeveps",
+    "lib/libcups.so",
+    "lib/libcups.so.2",
+    "lib/libcupsimage.so",
+    "lib/libcupsimage.so.2",
+    "lib/pkgconfig/cups.pc",
+    "share/cups/examples/color.drv",
+    "share/cups/examples/constraint.drv",
+    "share/cups/examples/custom.drv",
+    "share/cups/examples/grouping.drv",
+    "share/cups/examples/laserjet-basic.drv",
+    "share/cups/examples/laserjet-pjl.drv",
+    "share/cups/examples/minimum.drv",
+    "share/cups/examples/postscript.drv",
+    "share/cups/examples/r300-basic.drv",
+    "share/cups/examples/r300-colorman.drv",
+    "share/cups/examples/r300-remote.drv",
+    "share/cups/ipptool/cancel-current-job.test",
+    "share/cups/ipptool/color.jpg",
+    "share/cups/ipptool/create-job-format.test",
+    "share/cups/ipptool/create-job-sheets.test",
+    "share/cups/ipptool/create-job-timeout.test",
+    "share/cups/ipptool/create-job.test",
+    "share/cups/ipptool/create-printer-subscription.test",
+    "share/cups/ipptool/cups-create-local-printer.test",
+    "share/cups/ipptool/document-a4.pdf",
+    "share/cups/ipptool/document-a4.ps",
+    "share/cups/ipptool/document-letter.pdf",
+    "share/cups/ipptool/document-letter.ps",
+    "share/cups/ipptool/fax-job.test",
+    "share/cups/ipptool/get-completed-jobs.test",
+    "share/cups/ipptool/get-devices.test",
+    "share/cups/ipptool/get-job-attributes.test",
+    "share/cups/ipptool/get-job-attributes2.test",
+    "share/cups/ipptool/get-job-template-attributes.test",
+    "share/cups/ipptool/get-jobs.test",
+    "share/cups/ipptool/get-notifications.test",
+    "share/cups/ipptool/get-ppd-printer.test",
+    "share/cups/ipptool/get-ppd.test",
+    "share/cups/ipptool/get-ppds-drv-only.test",
+    "share/cups/ipptool/get-ppds-language.test",
+    "share/cups/ipptool/get-ppds-make-and-model.test",
+    "share/cups/ipptool/get-ppds-make.test",
+    "share/cups/ipptool/get-ppds-product.test",
+    "share/cups/ipptool/get-ppds-psversion.test",
+    "share/cups/ipptool/get-ppds.test",
+    "share/cups/ipptool/get-printer-attributes-suite.test",
+    "share/cups/ipptool/get-printer-attributes.test",
+    "share/cups/ipptool/get-printer-description-attributes.test",
+    "share/cups/ipptool/get-printers-printer-id.test",
+    "share/cups/ipptool/get-printers.test",
+    "share/cups/ipptool/get-subscriptions.test",
+    "share/cups/ipptool/gray.jpg",
+    "share/cups/ipptool/identify-printer-display.test",
+    "share/cups/ipptool/identify-printer-multiple.test",
+    "share/cups/ipptool/identify-printer.test",
+    "share/cups/ipptool/ipp-1.1.test",
+    "share/cups/ipptool/ipp-2.0.test",
+    "share/cups/ipptool/ipp-2.1.test",
+    "share/cups/ipptool/ipp-2.2.test",
+    "share/cups/ipptool/ipp-backend.test",
+    "share/cups/ipptool/ipp-everywhere.test",
+    "share/cups/ipptool/onepage-a4.pdf",
+    "share/cups/ipptool/onepage-a4.ps",
+    "share/cups/ipptool/onepage-letter.pdf",
+    "share/cups/ipptool/onepage-letter.ps",
+    "share/cups/ipptool/print-job-and-wait.test",
+    "share/cups/ipptool/print-job-deflate.test",
+    "share/cups/ipptool/print-job-gzip.test",
+    "share/cups/ipptool/print-job-hold.test",
+    "share/cups/ipptool/print-job-letter.test",
+    "share/cups/ipptool/print-job-manual.test",
+    "share/cups/ipptool/print-job-media-col.test",
+    "share/cups/ipptool/print-job-media-needed.test",
+    "share/cups/ipptool/print-job-password.test",
+    "share/cups/ipptool/print-job.test",
+    "share/cups/ipptool/print-uri.test",
+    "share/cups/ipptool/set-attrs-hold.test",
+    "share/cups/ipptool/testfile.jpg",
+    "share/cups/ipptool/testfile.pcl",
+    "share/cups/ipptool/testfile.pdf",
+    "share/cups/ipptool/testfile.ps",
+    "share/cups/ipptool/testfile.txt",
+    "share/cups/ipptool/validate-job.test",
+    "share/locale/ca/cups_ca.po",
+    "share/locale/cs/cups_cs.po",
+    "share/locale/da/cups_da.po",
+    "share/locale/de/cups_de.po",
+    "share/locale/en/cups_en.po",
+    "share/locale/es/cups_es.po",
+    "share/locale/fr/cups_fr.po",
+    "share/locale/it/cups_it.po",
+    "share/locale/ja/cups_ja.po",
+    "share/locale/pt_BR/cups_pt_BR.po",
+    "share/locale/ru/cups_ru.po",
+    "share/locale/zh_CN/cups_zh_CN.po"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/cups-config",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libcups_1796772254826/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "511196e102625833274856f96e8ecad07fdac912891b5870bf9dc6c22fbc492e",
+        "size_in_bytes": 6499,
+        "sha256_in_prefix": "b47862128317df344a47a915333ac54f4761f3060c15dfc3627fd17ff52c89ff"
+      },
+      {
+        "_path": "bin/ippeveprinter",
+        "path_type": "hardlink",
+        "sha256": "5c4c8b1300bb5afab750de618ef51d5203805f112831b83058c7d2a35c4185bb",
+        "size_in_bytes": 170056,
+        "sha256_in_prefix": "5c4c8b1300bb5afab750de618ef51d5203805f112831b83058c7d2a35c4185bb"
+      },
+      {
+        "_path": "bin/ipptool",
+        "path_type": "hardlink",
+        "sha256": "10b95ffb08c6cf89ea900282aba0bc30da4dd11150b89b36a0376045ac52135d",
+        "size_in_bytes": 96248,
+        "sha256_in_prefix": "10b95ffb08c6cf89ea900282aba0bc30da4dd11150b89b36a0376045ac52135d"
+      },
+      {
+        "_path": "include/cups/adminutil.h",
+        "path_type": "hardlink",
+        "sha256": "3f8216b73e5d2763a6cb43face2ad659a955fafacfa064bd38c5f01464549fb5",
+        "size_in_bytes": 2361,
+        "sha256_in_prefix": "3f8216b73e5d2763a6cb43face2ad659a955fafacfa064bd38c5f01464549fb5"
+      },
+      {
+        "_path": "include/cups/array.h",
+        "path_type": "hardlink",
+        "sha256": "26fecbec981edb9e11e8f3633e684d3fc5162c5ca25930bc35d4123d73428bc9",
+        "size_in_bytes": 2745,
+        "sha256_in_prefix": "26fecbec981edb9e11e8f3633e684d3fc5162c5ca25930bc35d4123d73428bc9"
+      },
+      {
+        "_path": "include/cups/backend.h",
+        "path_type": "hardlink",
+        "sha256": "04b70581976427454ffe7e556ccec1ea52fc9622b0063a8d8ede2d8efbbf0a65",
+        "size_in_bytes": 1638,
+        "sha256_in_prefix": "04b70581976427454ffe7e556ccec1ea52fc9622b0063a8d8ede2d8efbbf0a65"
+      },
+      {
+        "_path": "include/cups/cups.h",
+        "path_type": "hardlink",
+        "sha256": "766f9f903242a8f43824d06d3299da6ea555f18f7ddd5392f12b6827012cf3dc",
+        "size_in_bytes": 25912,
+        "sha256_in_prefix": "766f9f903242a8f43824d06d3299da6ea555f18f7ddd5392f12b6827012cf3dc"
+      },
+      {
+        "_path": "include/cups/dir.h",
+        "path_type": "hardlink",
+        "sha256": "dab91b8ba7b1c1b1562742c3c943fe5fcf486df8cc31d21e4b9148aea8c42805",
+        "size_in_bytes": 1201,
+        "sha256_in_prefix": "dab91b8ba7b1c1b1562742c3c943fe5fcf486df8cc31d21e4b9148aea8c42805"
+      },
+      {
+        "_path": "include/cups/file.h",
+        "path_type": "hardlink",
+        "sha256": "672f4aa91dc1901bc5bf93730bee3911e06694fe31726c62654fcaed8f6d67fa",
+        "size_in_bytes": 3437,
+        "sha256_in_prefix": "672f4aa91dc1901bc5bf93730bee3911e06694fe31726c62654fcaed8f6d67fa"
+      },
+      {
+        "_path": "include/cups/http.h",
+        "path_type": "hardlink",
+        "sha256": "f217ff6c49cd5176b846f1b4848c792dc5d230a65054c46fc4c3f4474f71d74a",
+        "size_in_bytes": 31042,
+        "sha256_in_prefix": "f217ff6c49cd5176b846f1b4848c792dc5d230a65054c46fc4c3f4474f71d74a"
+      },
+      {
+        "_path": "include/cups/ipp.h",
+        "path_type": "hardlink",
+        "sha256": "2cc9845f26210f2aa35e9afbafd98dbfb55f5c9800f7b75f3b376fe20e6830c3",
+        "size_in_bytes": 53654,
+        "sha256_in_prefix": "2cc9845f26210f2aa35e9afbafd98dbfb55f5c9800f7b75f3b376fe20e6830c3"
+      },
+      {
+        "_path": "include/cups/language.h",
+        "path_type": "hardlink",
+        "sha256": "a5470b181037e383085f4df04a966926cfa8d1de7c231fa9d1b5b87ed4734395",
+        "size_in_bytes": 3293,
+        "sha256_in_prefix": "a5470b181037e383085f4df04a966926cfa8d1de7c231fa9d1b5b87ed4734395"
+      },
+      {
+        "_path": "include/cups/ppd.h",
+        "path_type": "hardlink",
+        "sha256": "293ca584efb86f1ebefd575c14ce0fcd42faa03f5806637659afa9cadcabe88f",
+        "size_in_bytes": 21845,
+        "sha256_in_prefix": "293ca584efb86f1ebefd575c14ce0fcd42faa03f5806637659afa9cadcabe88f"
+      },
+      {
+        "_path": "include/cups/pwg.h",
+        "path_type": "hardlink",
+        "sha256": "f5c605f8e757fdc51120c4e75c793eda13ad1701db447a8890da80a745ea8928",
+        "size_in_bytes": 2120,
+        "sha256_in_prefix": "f5c605f8e757fdc51120c4e75c793eda13ad1701db447a8890da80a745ea8928"
+      },
+      {
+        "_path": "include/cups/raster.h",
+        "path_type": "hardlink",
+        "sha256": "ef1a4b06c8060095889728eebd22162cc6e14fc3778f0db4570be6430c59edef",
+        "size_in_bytes": 17850,
+        "sha256_in_prefix": "ef1a4b06c8060095889728eebd22162cc6e14fc3778f0db4570be6430c59edef"
+      },
+      {
+        "_path": "include/cups/sidechannel.h",
+        "path_type": "hardlink",
+        "sha256": "572c292be2ae17f0cc1e1149843d73400d10afe7b45a0d7fa2dc68de23e220a0",
+        "size_in_bytes": 5095,
+        "sha256_in_prefix": "572c292be2ae17f0cc1e1149843d73400d10afe7b45a0d7fa2dc68de23e220a0"
+      },
+      {
+        "_path": "include/cups/transcode.h",
+        "path_type": "hardlink",
+        "sha256": "2a053ddb974f5bbf3b40616fb0f5673ca00f6d7efffb25223381c55d783aee75",
+        "size_in_bytes": 1747,
+        "sha256_in_prefix": "2a053ddb974f5bbf3b40616fb0f5673ca00f6d7efffb25223381c55d783aee75"
+      },
+      {
+        "_path": "include/cups/versioning.h",
+        "path_type": "hardlink",
+        "sha256": "bd3e02983841c530e6dffd3b1de4d463178619280223f060885533e738544219",
+        "size_in_bytes": 11590,
+        "sha256_in_prefix": "bd3e02983841c530e6dffd3b1de4d463178619280223f060885533e738544219"
+      },
+      {
+        "_path": "lib/cups/command/ippevepcl",
+        "path_type": "hardlink",
+        "sha256": "55a727ef275800cc2000f851d14a484a61b74db5747aca3ecc7d51aaefb49aaa",
+        "size_in_bytes": 18424,
+        "sha256_in_prefix": "55a727ef275800cc2000f851d14a484a61b74db5747aca3ecc7d51aaefb49aaa"
+      },
+      {
+        "_path": "lib/cups/command/ippeveps",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libcups_1796772254826/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "b7fa728ac41040b983e8fd0bd235a6f42a28a705bf912c1d883810d223432a73",
+        "size_in_bytes": 30712,
+        "sha256_in_prefix": "0306a34d5b9fd487d8ce029bb1ef6fcd400a53519978bb793db1b5467b4a988f"
+      },
+      {
+        "_path": "lib/libcups.so",
+        "path_type": "softlink",
+        "sha256": "6c73525c5607af1267d422e086331632ed06851ff9956c1cea0756a438a547d1",
+        "size_in_bytes": 708576
+      },
+      {
+        "_path": "lib/libcups.so.2",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libcups_1796772254826/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "6c73525c5607af1267d422e086331632ed06851ff9956c1cea0756a438a547d1",
+        "size_in_bytes": 708576,
+        "sha256_in_prefix": "b6e25b86d913194914519128580e2196634f7128af1712e860a876d5ff64324f"
+      },
+      {
+        "_path": "lib/libcupsimage.so",
+        "path_type": "softlink",
+        "sha256": "1c2601869311a21bde120d204f0e90a971c02fb44ada63a572c9edbff63188f4",
+        "size_in_bytes": 15664
+      },
+      {
+        "_path": "lib/libcupsimage.so.2",
+        "path_type": "hardlink",
+        "sha256": "1c2601869311a21bde120d204f0e90a971c02fb44ada63a572c9edbff63188f4",
+        "size_in_bytes": 15664,
+        "sha256_in_prefix": "1c2601869311a21bde120d204f0e90a971c02fb44ada63a572c9edbff63188f4"
+      },
+      {
+        "_path": "lib/pkgconfig/cups.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libcups_1796772254826/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "dddd1d345780b96dda1f9981c04729e189a76e216d9ae7e1fc204f1af1d57dc6",
+        "size_in_bytes": 3422,
+        "sha256_in_prefix": "34131851a59cc8c17e1c732f02ab4ca611a93066a998247886aa1eb2a09f9e22"
+      },
+      {
+        "_path": "share/cups/examples/color.drv",
+        "path_type": "hardlink",
+        "sha256": "4c7b4fd1c471c8fe2cd110fc3de6aea960b3115dd4992efd34ed972c7fc003b5",
+        "size_in_bytes": 921,
+        "sha256_in_prefix": "4c7b4fd1c471c8fe2cd110fc3de6aea960b3115dd4992efd34ed972c7fc003b5"
+      },
+      {
+        "_path": "share/cups/examples/constraint.drv",
+        "path_type": "hardlink",
+        "sha256": "0ad7ddcaefbaef53424385c7b5909306815f7903d11589bcb6d3b7c68389fd67",
+        "size_in_bytes": 1263,
+        "sha256_in_prefix": "0ad7ddcaefbaef53424385c7b5909306815f7903d11589bcb6d3b7c68389fd67"
+      },
+      {
+        "_path": "share/cups/examples/custom.drv",
+        "path_type": "hardlink",
+        "sha256": "d1bce647676d16b3a306d14c88bfe851b751a55382cf23f3a22267064dc2b3fb",
+        "size_in_bytes": 1202,
+        "sha256_in_prefix": "d1bce647676d16b3a306d14c88bfe851b751a55382cf23f3a22267064dc2b3fb"
+      },
+      {
+        "_path": "share/cups/examples/grouping.drv",
+        "path_type": "hardlink",
+        "sha256": "1b037ce17bb97f9a40ade0bef63903feae6f776aea5e25a7e4b1d0d409ca1fb2",
+        "size_in_bytes": 729,
+        "sha256_in_prefix": "1b037ce17bb97f9a40ade0bef63903feae6f776aea5e25a7e4b1d0d409ca1fb2"
+      },
+      {
+        "_path": "share/cups/examples/laserjet-basic.drv",
+        "path_type": "hardlink",
+        "sha256": "0fe58f80424feb6b250058a0e708f843d023c8eb5b22577099a2362eecc3c647",
+        "size_in_bytes": 1940,
+        "sha256_in_prefix": "0fe58f80424feb6b250058a0e708f843d023c8eb5b22577099a2362eecc3c647"
+      },
+      {
+        "_path": "share/cups/examples/laserjet-pjl.drv",
+        "path_type": "hardlink",
+        "sha256": "3d07983a75b8057e483177aea6c3843201c7421c4da15253e1a4110b96354151",
+        "size_in_bytes": 2326,
+        "sha256_in_prefix": "3d07983a75b8057e483177aea6c3843201c7421c4da15253e1a4110b96354151"
+      },
+      {
+        "_path": "share/cups/examples/minimum.drv",
+        "path_type": "hardlink",
+        "sha256": "a1dada793ffba52279519ca74e229a3925e75a99c3d4998388949da7cc2305c3",
+        "size_in_bytes": 572,
+        "sha256_in_prefix": "a1dada793ffba52279519ca74e229a3925e75a99c3d4998388949da7cc2305c3"
+      },
+      {
+        "_path": "share/cups/examples/postscript.drv",
+        "path_type": "hardlink",
+        "sha256": "9115bc4baeb8e4af663769da11ffd0e123fd83285e578c3587263b4e24d90151",
+        "size_in_bytes": 1228,
+        "sha256_in_prefix": "9115bc4baeb8e4af663769da11ffd0e123fd83285e578c3587263b4e24d90151"
+      },
+      {
+        "_path": "share/cups/examples/r300-basic.drv",
+        "path_type": "hardlink",
+        "sha256": "c06c3e6675e5e88009ebd819a0ed1f81b45b400a1ac38201bd8de96b050ee723",
+        "size_in_bytes": 1751,
+        "sha256_in_prefix": "c06c3e6675e5e88009ebd819a0ed1f81b45b400a1ac38201bd8de96b050ee723"
+      },
+      {
+        "_path": "share/cups/examples/r300-colorman.drv",
+        "path_type": "hardlink",
+        "sha256": "cd59963be6f942583463977da3ed718b7023ae8e8868e0e135484e679ed079f4",
+        "size_in_bytes": 1971,
+        "sha256_in_prefix": "cd59963be6f942583463977da3ed718b7023ae8e8868e0e135484e679ed079f4"
+      },
+      {
+        "_path": "share/cups/examples/r300-remote.drv",
+        "path_type": "hardlink",
+        "sha256": "7d7db2e6eba068876f550bbd112a0879e0eae3ce0b3ee5b069e5a15b6dd42c8d",
+        "size_in_bytes": 1973,
+        "sha256_in_prefix": "7d7db2e6eba068876f550bbd112a0879e0eae3ce0b3ee5b069e5a15b6dd42c8d"
+      },
+      {
+        "_path": "share/cups/ipptool/cancel-current-job.test",
+        "path_type": "hardlink",
+        "sha256": "e8890c10df36ba60f97da95690a774752a5afa29afbc9f5d4b276ae6b392e332",
+        "size_in_bytes": 1003,
+        "sha256_in_prefix": "e8890c10df36ba60f97da95690a774752a5afa29afbc9f5d4b276ae6b392e332"
+      },
+      {
+        "_path": "share/cups/ipptool/color.jpg",
+        "path_type": "hardlink",
+        "sha256": "0a802a5461e1c194edd785247532df9bd4317d16be9f0ac5d1968311d7524995",
+        "size_in_bytes": 117704,
+        "sha256_in_prefix": "0a802a5461e1c194edd785247532df9bd4317d16be9f0ac5d1968311d7524995"
+      },
+      {
+        "_path": "share/cups/ipptool/create-job-format.test",
+        "path_type": "hardlink",
+        "sha256": "591c334d636f6891dca0e8763bdfa925ac7dea5a88f6ceb428c894a41745d51d",
+        "size_in_bytes": 1318,
+        "sha256_in_prefix": "591c334d636f6891dca0e8763bdfa925ac7dea5a88f6ceb428c894a41745d51d"
+      },
+      {
+        "_path": "share/cups/ipptool/create-job-sheets.test",
+        "path_type": "hardlink",
+        "sha256": "6425846b1bb884d4afd04fa112d62b25934c5745d3b9fbe3a135097cc2f0dc9d",
+        "size_in_bytes": 1267,
+        "sha256_in_prefix": "6425846b1bb884d4afd04fa112d62b25934c5745d3b9fbe3a135097cc2f0dc9d"
+      },
+      {
+        "_path": "share/cups/ipptool/create-job-timeout.test",
+        "path_type": "hardlink",
+        "sha256": "476ab229f00eedf4d4efae3be471d94beec8122b6d87af6d0fbabd7b46c77e3d",
+        "size_in_bytes": 1227,
+        "sha256_in_prefix": "476ab229f00eedf4d4efae3be471d94beec8122b6d87af6d0fbabd7b46c77e3d"
+      },
+      {
+        "_path": "share/cups/ipptool/create-job.test",
+        "path_type": "hardlink",
+        "sha256": "0be3baefda1638b239dec29e768a65667686187ed1a7637b7cf02fc8f528171b",
+        "size_in_bytes": 1152,
+        "sha256_in_prefix": "0be3baefda1638b239dec29e768a65667686187ed1a7637b7cf02fc8f528171b"
+      },
+      {
+        "_path": "share/cups/ipptool/create-printer-subscription.test",
+        "path_type": "hardlink",
+        "sha256": "8acfbd33b8e75058a1468446d091a360ee54eaf74c17c9ec8c67aa642601dc81",
+        "size_in_bytes": 1458,
+        "sha256_in_prefix": "8acfbd33b8e75058a1468446d091a360ee54eaf74c17c9ec8c67aa642601dc81"
+      },
+      {
+        "_path": "share/cups/ipptool/cups-create-local-printer.test",
+        "path_type": "hardlink",
+        "sha256": "ac20fdc45c6245c9e8acdac1b56bee7958f33bb88b00f1784f0488d16f651fcf",
+        "size_in_bytes": 860,
+        "sha256_in_prefix": "ac20fdc45c6245c9e8acdac1b56bee7958f33bb88b00f1784f0488d16f651fcf"
+      },
+      {
+        "_path": "share/cups/ipptool/document-a4.pdf",
+        "path_type": "hardlink",
+        "sha256": "193c3b9ec74cb16baf88c115d9d37e491a853f4dff6365e5cfd98db1ea636f8c",
+        "size_in_bytes": 273985,
+        "sha256_in_prefix": "193c3b9ec74cb16baf88c115d9d37e491a853f4dff6365e5cfd98db1ea636f8c"
+      },
+      {
+        "_path": "share/cups/ipptool/document-a4.ps",
+        "path_type": "hardlink",
+        "sha256": "90206d74a880bafd330fb2dd82b26e173be653d15a5d9824f8f6d1d57fd91caa",
+        "size_in_bytes": 1088024,
+        "sha256_in_prefix": "90206d74a880bafd330fb2dd82b26e173be653d15a5d9824f8f6d1d57fd91caa"
+      },
+      {
+        "_path": "share/cups/ipptool/document-letter.pdf",
+        "path_type": "hardlink",
+        "sha256": "30e2df5e38aa11400f5f2ca41680b67c0c458c2eb7ecac62ad37c8f1f78d2ca8",
+        "size_in_bytes": 476396,
+        "sha256_in_prefix": "30e2df5e38aa11400f5f2ca41680b67c0c458c2eb7ecac62ad37c8f1f78d2ca8"
+      },
+      {
+        "_path": "share/cups/ipptool/document-letter.ps",
+        "path_type": "hardlink",
+        "sha256": "d965ef4f167e300e9a8fe349624b2f534805aa4b3237d8695eaf5afb261b2a6b",
+        "size_in_bytes": 1466776,
+        "sha256_in_prefix": "d965ef4f167e300e9a8fe349624b2f534805aa4b3237d8695eaf5afb261b2a6b"
+      },
+      {
+        "_path": "share/cups/ipptool/fax-job.test",
+        "path_type": "hardlink",
+        "sha256": "b921b16f24e4115d412b0db4af0707be7fcae9f9e7f5c36c948014419e5d7f09",
+        "size_in_bytes": 1509,
+        "sha256_in_prefix": "b921b16f24e4115d412b0db4af0707be7fcae9f9e7f5c36c948014419e5d7f09"
+      },
+      {
+        "_path": "share/cups/ipptool/get-completed-jobs.test",
+        "path_type": "hardlink",
+        "sha256": "14a40928275f5bff27de6d5e6db65f8878f0cf61b6e28224e85a93fdddeacdb0",
+        "size_in_bytes": 775,
+        "sha256_in_prefix": "14a40928275f5bff27de6d5e6db65f8878f0cf61b6e28224e85a93fdddeacdb0"
+      },
+      {
+        "_path": "share/cups/ipptool/get-devices.test",
+        "path_type": "hardlink",
+        "sha256": "8144f1080a7a52e18334b47da5486e0abbf99308a4edab5571c866d6c919ea45",
+        "size_in_bytes": 504,
+        "sha256_in_prefix": "8144f1080a7a52e18334b47da5486e0abbf99308a4edab5571c866d6c919ea45"
+      },
+      {
+        "_path": "share/cups/ipptool/get-job-attributes.test",
+        "path_type": "hardlink",
+        "sha256": "8519d18c3212cc21b66475f24baaf9d6c0e071995891143df2c4e20ea66f8753",
+        "size_in_bytes": 705,
+        "sha256_in_prefix": "8519d18c3212cc21b66475f24baaf9d6c0e071995891143df2c4e20ea66f8753"
+      },
+      {
+        "_path": "share/cups/ipptool/get-job-attributes2.test",
+        "path_type": "hardlink",
+        "sha256": "c46002f011cc8f5aff3bcf8330c16dacc9a35a4778651add7eb2f82a8be02913",
+        "size_in_bytes": 621,
+        "sha256_in_prefix": "c46002f011cc8f5aff3bcf8330c16dacc9a35a4778651add7eb2f82a8be02913"
+      },
+      {
+        "_path": "share/cups/ipptool/get-job-template-attributes.test",
+        "path_type": "hardlink",
+        "sha256": "d19562c8796a3af4dd9358cfaed51fcd3da947359cc17cd2616abfeb8fefbe32",
+        "size_in_bytes": 705,
+        "sha256_in_prefix": "d19562c8796a3af4dd9358cfaed51fcd3da947359cc17cd2616abfeb8fefbe32"
+      },
+      {
+        "_path": "share/cups/ipptool/get-jobs.test",
+        "path_type": "hardlink",
+        "sha256": "126aa45db9c207620825847bc63400d6aadc351c2e680dbdacc47cd8ca2bfb13",
+        "size_in_bytes": 877,
+        "sha256_in_prefix": "126aa45db9c207620825847bc63400d6aadc351c2e680dbdacc47cd8ca2bfb13"
+      },
+      {
+        "_path": "share/cups/ipptool/get-notifications.test",
+        "path_type": "hardlink",
+        "sha256": "5c06b5f8ec22849ef85a681c8fe1ff1ce48b7b887e6ca990709f5f64eabce582",
+        "size_in_bytes": 854,
+        "sha256_in_prefix": "5c06b5f8ec22849ef85a681c8fe1ff1ce48b7b887e6ca990709f5f64eabce582"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppd-printer.test",
+        "path_type": "hardlink",
+        "sha256": "a0a7ab9e55443a23564fd408202f59539348cb4502439e8afb26da4dd9dd51e2",
+        "size_in_bytes": 454,
+        "sha256_in_prefix": "a0a7ab9e55443a23564fd408202f59539348cb4502439e8afb26da4dd9dd51e2"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppd.test",
+        "path_type": "hardlink",
+        "sha256": "ff41c27690963e0f8b0c8a47b500d8641c30f279fa03eb2999cd2cd2780f8cc8",
+        "size_in_bytes": 446,
+        "sha256_in_prefix": "ff41c27690963e0f8b0c8a47b500d8641c30f279fa03eb2999cd2cd2780f8cc8"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-drv-only.test",
+        "path_type": "hardlink",
+        "sha256": "692fc2b82991af63655d102adf8e9cda76861e1188da0e6c96e35ecb9cd3c78b",
+        "size_in_bytes": 568,
+        "sha256_in_prefix": "692fc2b82991af63655d102adf8e9cda76861e1188da0e6c96e35ecb9cd3c78b"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-language.test",
+        "path_type": "hardlink",
+        "sha256": "7321278b84e2e58414c244c89a5f76324585619e1189d54a87bda0038d89d1c7",
+        "size_in_bytes": 520,
+        "sha256_in_prefix": "7321278b84e2e58414c244c89a5f76324585619e1189d54a87bda0038d89d1c7"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-make-and-model.test",
+        "path_type": "hardlink",
+        "sha256": "7e6f5d1765185e25f3b80c6d903d024d7f06553c3717dcbde8cb041fac1c0d67",
+        "size_in_bytes": 505,
+        "sha256_in_prefix": "7e6f5d1765185e25f3b80c6d903d024d7f06553c3717dcbde8cb041fac1c0d67"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-make.test",
+        "path_type": "hardlink",
+        "sha256": "6fb4a76498323531aa2471611a131d0fa106234851e0dbb1a4279ebda930c610",
+        "size_in_bytes": 492,
+        "sha256_in_prefix": "6fb4a76498323531aa2471611a131d0fa106234851e0dbb1a4279ebda930c610"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-product.test",
+        "path_type": "hardlink",
+        "sha256": "e57991352e1724a82476825d9784b80482ac50904bc55f18b542c24b143fa8e0",
+        "size_in_bytes": 504,
+        "sha256_in_prefix": "e57991352e1724a82476825d9784b80482ac50904bc55f18b542c24b143fa8e0"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds-psversion.test",
+        "path_type": "hardlink",
+        "sha256": "5f9be1ad927e4e72bd66f9819bc89df7a60124dad714462f4cc7de38e0145d18",
+        "size_in_bytes": 512,
+        "sha256_in_prefix": "5f9be1ad927e4e72bd66f9819bc89df7a60124dad714462f4cc7de38e0145d18"
+      },
+      {
+        "_path": "share/cups/ipptool/get-ppds.test",
+        "path_type": "hardlink",
+        "sha256": "3dc20c7003aa55169c22ee094d2e98df7a11a31c705eb70b02c5460c0ad97956",
+        "size_in_bytes": 499,
+        "sha256_in_prefix": "3dc20c7003aa55169c22ee094d2e98df7a11a31c705eb70b02c5460c0ad97956"
+      },
+      {
+        "_path": "share/cups/ipptool/get-printer-attributes-suite.test",
+        "path_type": "hardlink",
+        "sha256": "0bd1b2392fd8a08e0cfb1c6176dc78aaf291618c917132e848ec480925d2677e",
+        "size_in_bytes": 31885,
+        "sha256_in_prefix": "0bd1b2392fd8a08e0cfb1c6176dc78aaf291618c917132e848ec480925d2677e"
+      },
+      {
+        "_path": "share/cups/ipptool/get-printer-attributes.test",
+        "path_type": "hardlink",
+        "sha256": "af763536d250d29c786a0b121d37eb9d04a94a5c4259413c1fe70717580f30d2",
+        "size_in_bytes": 1264,
+        "sha256_in_prefix": "af763536d250d29c786a0b121d37eb9d04a94a5c4259413c1fe70717580f30d2"
+      },
+      {
+        "_path": "share/cups/ipptool/get-printer-description-attributes.test",
+        "path_type": "hardlink",
+        "sha256": "a37550a39010b2fd72776c2f4c6fd36139e53d81c2289bb50e2700a8e86ee370",
+        "size_in_bytes": 1269,
+        "sha256_in_prefix": "a37550a39010b2fd72776c2f4c6fd36139e53d81c2289bb50e2700a8e86ee370"
+      },
+      {
+        "_path": "share/cups/ipptool/get-printers-printer-id.test",
+        "path_type": "hardlink",
+        "sha256": "2dd133971154573fd91b8c4a1bc9d143b19bb551b974ded3a64b6bb81f8903cc",
+        "size_in_bytes": 607,
+        "sha256_in_prefix": "2dd133971154573fd91b8c4a1bc9d143b19bb551b974ded3a64b6bb81f8903cc"
+      },
+      {
+        "_path": "share/cups/ipptool/get-printers.test",
+        "path_type": "hardlink",
+        "sha256": "59c48b51b8b149f06692da6f9a8f0a042ecbd2d12e082d78a7657cb1e6e94968",
+        "size_in_bytes": 422,
+        "sha256_in_prefix": "59c48b51b8b149f06692da6f9a8f0a042ecbd2d12e082d78a7657cb1e6e94968"
+      },
+      {
+        "_path": "share/cups/ipptool/get-subscriptions.test",
+        "path_type": "hardlink",
+        "sha256": "3fff7b893a880da7ea7f0b31df456f6f89ab745705c27f73fe2d6946c5656baf",
+        "size_in_bytes": 519,
+        "sha256_in_prefix": "3fff7b893a880da7ea7f0b31df456f6f89ab745705c27f73fe2d6946c5656baf"
+      },
+      {
+        "_path": "share/cups/ipptool/gray.jpg",
+        "path_type": "hardlink",
+        "sha256": "46a5a5391230b5b2f3bdfd4ede5e47213a95514ddf2ba6254e60440ed2c09018",
+        "size_in_bytes": 132284,
+        "sha256_in_prefix": "46a5a5391230b5b2f3bdfd4ede5e47213a95514ddf2ba6254e60440ed2c09018"
+      },
+      {
+        "_path": "share/cups/ipptool/identify-printer-display.test",
+        "path_type": "hardlink",
+        "sha256": "3e5721876604c61920a0d9ae913d6e6139dd3100326649258d5ec8e4b17093ff",
+        "size_in_bytes": 571,
+        "sha256_in_prefix": "3e5721876604c61920a0d9ae913d6e6139dd3100326649258d5ec8e4b17093ff"
+      },
+      {
+        "_path": "share/cups/ipptool/identify-printer-multiple.test",
+        "path_type": "hardlink",
+        "sha256": "a172a76f7db12900d69c1e928aebb10dae24db2b9a85fd9587e2676682c78b86",
+        "size_in_bytes": 595,
+        "sha256_in_prefix": "a172a76f7db12900d69c1e928aebb10dae24db2b9a85fd9587e2676682c78b86"
+      },
+      {
+        "_path": "share/cups/ipptool/identify-printer.test",
+        "path_type": "hardlink",
+        "sha256": "e0597367ee3d5f7279db0e01de95da4e9f530835af738ef129b992a4416e3f04",
+        "size_in_bytes": 518,
+        "sha256_in_prefix": "e0597367ee3d5f7279db0e01de95da4e9f530835af738ef129b992a4416e3f04"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-1.1.test",
+        "path_type": "hardlink",
+        "sha256": "0aa28a683fbb36676d22c49f696d58482ef1c784f389b422532adcd6068e4309",
+        "size_in_bytes": 89170,
+        "sha256_in_prefix": "0aa28a683fbb36676d22c49f696d58482ef1c784f389b422532adcd6068e4309"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-2.0.test",
+        "path_type": "hardlink",
+        "sha256": "07ae729203f869c9a488b45d5b787bd82c0891d9b78b44644498bf0312e4f106",
+        "size_in_bytes": 7457,
+        "sha256_in_prefix": "07ae729203f869c9a488b45d5b787bd82c0891d9b78b44644498bf0312e4f106"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-2.1.test",
+        "path_type": "hardlink",
+        "sha256": "306e48096a52dca790715b2db664142e465520fc3a8c4ed2266e22af66a6389c",
+        "size_in_bytes": 4530,
+        "sha256_in_prefix": "306e48096a52dca790715b2db664142e465520fc3a8c4ed2266e22af66a6389c"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-2.2.test",
+        "path_type": "hardlink",
+        "sha256": "4e9cd895443996656948e8bae5c504ff1077f4448b7cba492704aa41bb423d25",
+        "size_in_bytes": 3858,
+        "sha256_in_prefix": "4e9cd895443996656948e8bae5c504ff1077f4448b7cba492704aa41bb423d25"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-backend.test",
+        "path_type": "hardlink",
+        "sha256": "94c1ea7bcd835c5c4505d782939ef375ffe25341eaa9799861adcc5bd23f8826",
+        "size_in_bytes": 811,
+        "sha256_in_prefix": "94c1ea7bcd835c5c4505d782939ef375ffe25341eaa9799861adcc5bd23f8826"
+      },
+      {
+        "_path": "share/cups/ipptool/ipp-everywhere.test",
+        "path_type": "hardlink",
+        "sha256": "c507abd2a59a4e4a92ce5a954d1349020be04ca59ec975e00c3f41a96f3f7fc7",
+        "size_in_bytes": 310178,
+        "sha256_in_prefix": "c507abd2a59a4e4a92ce5a954d1349020be04ca59ec975e00c3f41a96f3f7fc7"
+      },
+      {
+        "_path": "share/cups/ipptool/onepage-a4.pdf",
+        "path_type": "hardlink",
+        "sha256": "9ccbfb7ebd822cf27033d8b3ff8772c788fac77b9e63b82cb41b25b7f168675d",
+        "size_in_bytes": 22935,
+        "sha256_in_prefix": "9ccbfb7ebd822cf27033d8b3ff8772c788fac77b9e63b82cb41b25b7f168675d"
+      },
+      {
+        "_path": "share/cups/ipptool/onepage-a4.ps",
+        "path_type": "hardlink",
+        "sha256": "c60f5eaef1fb6cd5549897e2a56f6d4abb6a891af87e70554e788a9b3fc67125",
+        "size_in_bytes": 43433,
+        "sha256_in_prefix": "c60f5eaef1fb6cd5549897e2a56f6d4abb6a891af87e70554e788a9b3fc67125"
+      },
+      {
+        "_path": "share/cups/ipptool/onepage-letter.pdf",
+        "path_type": "hardlink",
+        "sha256": "2cfe33c5e428c0768689394589f8553245a9767011f6b5a291f6fd01405f9184",
+        "size_in_bytes": 22883,
+        "sha256_in_prefix": "2cfe33c5e428c0768689394589f8553245a9767011f6b5a291f6fd01405f9184"
+      },
+      {
+        "_path": "share/cups/ipptool/onepage-letter.ps",
+        "path_type": "hardlink",
+        "sha256": "926bf1250ad57a8eb3bd61f7e59cf05bd588b881374f3325c5ea6b2eadc60d63",
+        "size_in_bytes": 41428,
+        "sha256_in_prefix": "926bf1250ad57a8eb3bd61f7e59cf05bd588b881374f3325c5ea6b2eadc60d63"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-and-wait.test",
+        "path_type": "hardlink",
+        "sha256": "57313638e65e96d6b93726d453defdba93257c5bd7534cb08d5fe277e7255ce6",
+        "size_in_bytes": 1076,
+        "sha256_in_prefix": "57313638e65e96d6b93726d453defdba93257c5bd7534cb08d5fe277e7255ce6"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-deflate.test",
+        "path_type": "hardlink",
+        "sha256": "f9c8398523f5de6d7dfdfca180ede5186b6960c1147ba5c3b259f6307791cf56",
+        "size_in_bytes": 763,
+        "sha256_in_prefix": "f9c8398523f5de6d7dfdfca180ede5186b6960c1147ba5c3b259f6307791cf56"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-gzip.test",
+        "path_type": "hardlink",
+        "sha256": "d965b5fe17d59883d446078f334b6dd78ec5112a0bbf028dff74f4c38ef83c09",
+        "size_in_bytes": 754,
+        "sha256_in_prefix": "d965b5fe17d59883d446078f334b6dd78ec5112a0bbf028dff74f4c38ef83c09"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-hold.test",
+        "path_type": "hardlink",
+        "sha256": "bf6ab8177d9eda5bef1e607bc91d524a944c8690d9f92aec3347b6c7b94c83d0",
+        "size_in_bytes": 965,
+        "sha256_in_prefix": "bf6ab8177d9eda5bef1e607bc91d524a944c8690d9f92aec3347b6c7b94c83d0"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-letter.test",
+        "path_type": "hardlink",
+        "sha256": "090736b101b7d0c11d1558c58d186a378db05cddfb6df0f1ed82336eb53da735",
+        "size_in_bytes": 702,
+        "sha256_in_prefix": "090736b101b7d0c11d1558c58d186a378db05cddfb6df0f1ed82336eb53da735"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-manual.test",
+        "path_type": "hardlink",
+        "sha256": "851bcd13de2c7cf0808d7b156a2edf1e6d5ee629d5cb07d79094c99fb29c094c",
+        "size_in_bytes": 979,
+        "sha256_in_prefix": "851bcd13de2c7cf0808d7b156a2edf1e6d5ee629d5cb07d79094c99fb29c094c"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-media-col.test",
+        "path_type": "hardlink",
+        "sha256": "c8f8eeca35f53347d1522072bc3a52c2d925f7d5daddfad7bf0c80f71e6c2875",
+        "size_in_bytes": 1139,
+        "sha256_in_prefix": "c8f8eeca35f53347d1522072bc3a52c2d925f7d5daddfad7bf0c80f71e6c2875"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-media-needed.test",
+        "path_type": "hardlink",
+        "sha256": "a6f842678a55cfeff3e7b0f02282dfded04f55949b40dd3b15e1befa030b0062",
+        "size_in_bytes": 1488,
+        "sha256_in_prefix": "a6f842678a55cfeff3e7b0f02282dfded04f55949b40dd3b15e1befa030b0062"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job-password.test",
+        "path_type": "hardlink",
+        "sha256": "682aeded60f0f1efc5fb67f3c3f6d0583a6875d1d59510260e054147eb429012",
+        "size_in_bytes": 742,
+        "sha256_in_prefix": "682aeded60f0f1efc5fb67f3c3f6d0583a6875d1d59510260e054147eb429012"
+      },
+      {
+        "_path": "share/cups/ipptool/print-job.test",
+        "path_type": "hardlink",
+        "sha256": "0c7e489bb59e45d58c7845f44408b7ab69d037c335d9e165408b79b649071a9b",
+        "size_in_bytes": 663,
+        "sha256_in_prefix": "0c7e489bb59e45d58c7845f44408b7ab69d037c335d9e165408b79b649071a9b"
+      },
+      {
+        "_path": "share/cups/ipptool/print-uri.test",
+        "path_type": "hardlink",
+        "sha256": "afa1119903b303960e5005e8f5858a069dee79c37acf3777ba4f399e22749dab",
+        "size_in_bytes": 635,
+        "sha256_in_prefix": "afa1119903b303960e5005e8f5858a069dee79c37acf3777ba4f399e22749dab"
+      },
+      {
+        "_path": "share/cups/ipptool/set-attrs-hold.test",
+        "path_type": "hardlink",
+        "sha256": "f325a44cf68d26edb42992380c1b2b484faedc6a9cac8c575394c6b8f3488034",
+        "size_in_bytes": 3918,
+        "sha256_in_prefix": "f325a44cf68d26edb42992380c1b2b484faedc6a9cac8c575394c6b8f3488034"
+      },
+      {
+        "_path": "share/cups/ipptool/testfile.jpg",
+        "path_type": "hardlink",
+        "sha256": "71206eb979f5ffe13a3f86ee8d8852a516a5f1281f5babeb406aba86b935bb8f",
+        "size_in_bytes": 197669,
+        "sha256_in_prefix": "71206eb979f5ffe13a3f86ee8d8852a516a5f1281f5babeb406aba86b935bb8f"
+      },
+      {
+        "_path": "share/cups/ipptool/testfile.pcl",
+        "path_type": "hardlink",
+        "sha256": "65648408ffe418855bf4b5cca161078e0ca3d0c4f18cb701d0e48c3c09ebbbd5",
+        "size_in_bytes": 146,
+        "sha256_in_prefix": "65648408ffe418855bf4b5cca161078e0ca3d0c4f18cb701d0e48c3c09ebbbd5"
+      },
+      {
+        "_path": "share/cups/ipptool/testfile.pdf",
+        "path_type": "hardlink",
+        "sha256": "227ad81c8b5c0895f201e342bca045d560ee0fa8f0fb1f8255bd5842a2b942a1",
+        "size_in_bytes": 55225,
+        "sha256_in_prefix": "227ad81c8b5c0895f201e342bca045d560ee0fa8f0fb1f8255bd5842a2b942a1"
+      },
+      {
+        "_path": "share/cups/ipptool/testfile.ps",
+        "path_type": "hardlink",
+        "sha256": "cc41d2d0421c63a2f3e4e32b9d99cda77950ac4e1fb59d83b70f305060ba312f",
+        "size_in_bytes": 4181,
+        "sha256_in_prefix": "cc41d2d0421c63a2f3e4e32b9d99cda77950ac4e1fb59d83b70f305060ba312f"
+      },
+      {
+        "_path": "share/cups/ipptool/testfile.txt",
+        "path_type": "hardlink",
+        "sha256": "47f7d61b722299f33ade2759fbc7523e4d86b8c86f95048b4223cbb9fe7929fc",
+        "size_in_bytes": 137,
+        "sha256_in_prefix": "47f7d61b722299f33ade2759fbc7523e4d86b8c86f95048b4223cbb9fe7929fc"
+      },
+      {
+        "_path": "share/cups/ipptool/validate-job.test",
+        "path_type": "hardlink",
+        "sha256": "210cee02373cf4d93cf76e25520466bd083f7c5b468238aceaf108dcf0b4f9fb",
+        "size_in_bytes": 603,
+        "sha256_in_prefix": "210cee02373cf4d93cf76e25520466bd083f7c5b468238aceaf108dcf0b4f9fb"
+      },
+      {
+        "_path": "share/locale/ca/cups_ca.po",
+        "path_type": "hardlink",
+        "sha256": "cf27ac22d673a00075d9813a00d46b1ffc3264256464d70e27c115a619fcbe6d",
+        "size_in_bytes": 340366,
+        "sha256_in_prefix": "cf27ac22d673a00075d9813a00d46b1ffc3264256464d70e27c115a619fcbe6d"
+      },
+      {
+        "_path": "share/locale/cs/cups_cs.po",
+        "path_type": "hardlink",
+        "sha256": "83294a36354e95fa60a7b9bfdfcee3c9abe7957c2a392f2e7447e18724382d0d",
+        "size_in_bytes": 299593,
+        "sha256_in_prefix": "83294a36354e95fa60a7b9bfdfcee3c9abe7957c2a392f2e7447e18724382d0d"
+      },
+      {
+        "_path": "share/locale/da/cups_da.po",
+        "path_type": "hardlink",
+        "sha256": "bd930cc44c141caa344559459d9c7e0ba09ee3336ab5ba6df9bb1b950f75650b",
+        "size_in_bytes": 430334,
+        "sha256_in_prefix": "bd930cc44c141caa344559459d9c7e0ba09ee3336ab5ba6df9bb1b950f75650b"
+      },
+      {
+        "_path": "share/locale/de/cups_de.po",
+        "path_type": "hardlink",
+        "sha256": "05094794f293dd5ef8c8774123b14683f2a7fd93133217599d894952b17e6640",
+        "size_in_bytes": 374885,
+        "sha256_in_prefix": "05094794f293dd5ef8c8774123b14683f2a7fd93133217599d894952b17e6640"
+      },
+      {
+        "_path": "share/locale/en/cups_en.po",
+        "path_type": "hardlink",
+        "sha256": "7f856097e4d6f707c29b049f5a115b4dcbb45a0614e35ef4b3ee5c55e07192dc",
+        "size_in_bytes": 387430,
+        "sha256_in_prefix": "7f856097e4d6f707c29b049f5a115b4dcbb45a0614e35ef4b3ee5c55e07192dc"
+      },
+      {
+        "_path": "share/locale/es/cups_es.po",
+        "path_type": "hardlink",
+        "sha256": "3371ced45cecc298eda50cb8acf42782eff4fd3a080490cb271013352e436f47",
+        "size_in_bytes": 344842,
+        "sha256_in_prefix": "3371ced45cecc298eda50cb8acf42782eff4fd3a080490cb271013352e436f47"
+      },
+      {
+        "_path": "share/locale/fr/cups_fr.po",
+        "path_type": "hardlink",
+        "sha256": "3b4f6e71b48df8871afc3c245e55cd7dd10d4c222029d56212d8838c39a7a184",
+        "size_in_bytes": 309298,
+        "sha256_in_prefix": "3b4f6e71b48df8871afc3c245e55cd7dd10d4c222029d56212d8838c39a7a184"
+      },
+      {
+        "_path": "share/locale/it/cups_it.po",
+        "path_type": "hardlink",
+        "sha256": "0e4b2124eff615c35ebb96ade985944c90f6a35309b2b84b46c75cd90ed683b2",
+        "size_in_bytes": 382517,
+        "sha256_in_prefix": "0e4b2124eff615c35ebb96ade985944c90f6a35309b2b84b46c75cd90ed683b2"
+      },
+      {
+        "_path": "share/locale/ja/cups_ja.po",
+        "path_type": "hardlink",
+        "sha256": "ef3115103a77756708d79a14f2ce39a4809688de8e0f3b9dba543c445dba40e5",
+        "size_in_bytes": 356696,
+        "sha256_in_prefix": "ef3115103a77756708d79a14f2ce39a4809688de8e0f3b9dba543c445dba40e5"
+      },
+      {
+        "_path": "share/locale/pt_BR/cups_pt_BR.po",
+        "path_type": "hardlink",
+        "sha256": "b0ce748224955c4b97c3e83c36f6f2116052b41ba20bec85488a7ebc0d123fba",
+        "size_in_bytes": 342914,
+        "sha256_in_prefix": "b0ce748224955c4b97c3e83c36f6f2116052b41ba20bec85488a7ebc0d123fba"
+      },
+      {
+        "_path": "share/locale/ru/cups_ru.po",
+        "path_type": "hardlink",
+        "sha256": "44b7f4fa57afefe5355e9d65d726d88f834a65826d3cceed014ffe393fef32b9",
+        "size_in_bytes": 360317,
+        "sha256_in_prefix": "44b7f4fa57afefe5355e9d65d726d88f834a65826d3cceed014ffe393fef32b9"
+      },
+      {
+        "_path": "share/locale/zh_CN/cups_zh_CN.po",
+        "path_type": "hardlink",
+        "sha256": "366ab1c23c10ab6a9fef0de8f19b6619d2f3a5e6dd3c9c3b5bfc694a8498f7df",
+        "size_in_bytes": 343988,
+        "sha256_in_prefix": "366ab1c23c10ab6a9fef0de8f19b6619d2f3a5e6dd3c9c3b5bfc694a8498f7df"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libcups-2.4.21-h78cb948_0",
+    "type": 1
+  }
+}

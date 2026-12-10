@@ -1,0 +1,1 @@
+#include <QtQmlDesignSupport/qabstractobjectregistryref.h> // IWYU pragma: export

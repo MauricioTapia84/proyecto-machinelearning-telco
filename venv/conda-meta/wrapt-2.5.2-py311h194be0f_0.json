@@ -1,0 +1,348 @@
+{
+  "name": "wrapt",
+  "version": "2.5.2",
+  "build": "py311h194be0f_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "wrapt-2.5.2-py311h194be0f_0.conda",
+  "md5": "d0a5f986c8c29df999dd0bd148f8a8a4",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/wrapt-2.5.2-py311h194be0f_0.conda",
+  "sha256": "8a4c0220b383fb141ffc0e356b8e5b0a96ecb24e00a2a809ca166b6efb3a7e79",
+  "depends": [
+    "python",
+    "libgcc >=15",
+    "__glibc >=2.17,<3.0.a0",
+    "python_abi 3.11.* *_cp311"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1793358795000,
+  "size": 156661,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/wrapt-2.5.2-py311h194be0f_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/wrapt-2.5.2-py311h194be0f_0",
+  "files": [
+    "lib/python3.11/site-packages/wrapt/__init__.py",
+    "lib/python3.11/site-packages/wrapt/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/__wrapt__.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/arguments.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/caching.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/decorators.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/doc.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/importer.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/patches.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/proxies.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/signature.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/synchronization.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/weakrefs.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__pycache__/wrappers.cpython-311.pyc",
+    "lib/python3.11/site-packages/wrapt/__wrapt__.py",
+    "lib/python3.11/site-packages/wrapt/_wrappers.c",
+    "lib/python3.11/site-packages/wrapt/_wrappers.cpython-311-x86_64-linux-gnu.so",
+    "lib/python3.11/site-packages/wrapt/arguments.py",
+    "lib/python3.11/site-packages/wrapt/caching.py",
+    "lib/python3.11/site-packages/wrapt/decorators.py",
+    "lib/python3.11/site-packages/wrapt/doc.py",
+    "lib/python3.11/site-packages/wrapt/exceptions.py",
+    "lib/python3.11/site-packages/wrapt/importer.py",
+    "lib/python3.11/site-packages/wrapt/patches.py",
+    "lib/python3.11/site-packages/wrapt/proxies.py",
+    "lib/python3.11/site-packages/wrapt/signature.py",
+    "lib/python3.11/site-packages/wrapt/synchronization.py",
+    "lib/python3.11/site-packages/wrapt/weakrefs.py",
+    "lib/python3.11/site-packages/wrapt/wrappers.py",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/METADATA",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/RECORD",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/WHEEL",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/wrapt-stubs/__init__.pyi"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "db0c1944f73abd9c65537c2cb449a9e59e8b4b596ed8b917803b9f93fcf926d7",
+        "size_in_bytes": 2952,
+        "sha256_in_prefix": "db0c1944f73abd9c65537c2cb449a9e59e8b4b596ed8b917803b9f93fcf926d7"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2569c50a87b8d770744a26a785826245ea3882c705f1d132dcd3b779b952a571",
+        "size_in_bytes": 3576,
+        "sha256_in_prefix": "2569c50a87b8d770744a26a785826245ea3882c705f1d132dcd3b779b952a571"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/__wrapt__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "55c12722921077c81bc402df7a34b9ff3b50dafec0c98d4a44d1b1adfcee6050",
+        "size_in_bytes": 1731,
+        "sha256_in_prefix": "55c12722921077c81bc402df7a34b9ff3b50dafec0c98d4a44d1b1adfcee6050"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/arguments.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f5a5e622764512b22941f19ba8e80d934b8cf1e47c5237810ebfd92aed914605",
+        "size_in_bytes": 4699,
+        "sha256_in_prefix": "f5a5e622764512b22941f19ba8e80d934b8cf1e47c5237810ebfd92aed914605"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/caching.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9295d5cf6290715b8d9e645522e89ad62e716cd1415d48c3f7f4913427e4581e",
+        "size_in_bytes": 9076,
+        "sha256_in_prefix": "9295d5cf6290715b8d9e645522e89ad62e716cd1415d48c3f7f4913427e4581e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/decorators.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b1e98573f3e45074fcfe6a29be2a7b2ec5e794d2921526c46482fc445b53dc84",
+        "size_in_bytes": 14194,
+        "sha256_in_prefix": "b1e98573f3e45074fcfe6a29be2a7b2ec5e794d2921526c46482fc445b53dc84"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/doc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0a3c6f2bc73bbe2dc28fd984c7bd8bdde86aa27c79fad0dde62bd7fc2b2e7a71",
+        "size_in_bytes": 4812,
+        "sha256_in_prefix": "0a3c6f2bc73bbe2dc28fd984c7bd8bdde86aa27c79fad0dde62bd7fc2b2e7a71"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/exceptions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e4ae12b9983ceb7682e103b0e6fe7d8c047d43673b33d0357b4386e5d3d6325e",
+        "size_in_bytes": 3724,
+        "sha256_in_prefix": "e4ae12b9983ceb7682e103b0e6fe7d8c047d43673b33d0357b4386e5d3d6325e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/importer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a02f209f8a5eaebc7324def8c919d17331c1ae4cb9fc56cc3bc4cc8d6e41853",
+        "size_in_bytes": 11147,
+        "sha256_in_prefix": "4a02f209f8a5eaebc7324def8c919d17331c1ae4cb9fc56cc3bc4cc8d6e41853"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/patches.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f0f1b5454074272291d9163d08fbe91d2b8160cbd8ffac835d48b0ca7af91539",
+        "size_in_bytes": 36323,
+        "sha256_in_prefix": "f0f1b5454074272291d9163d08fbe91d2b8160cbd8ffac835d48b0ca7af91539"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/proxies.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c68d4b6b20b6c721bb608ebf6c1ecd0b1eaf104dcec78a47d0b7633dddf68c81",
+        "size_in_bytes": 15431,
+        "sha256_in_prefix": "c68d4b6b20b6c721bb608ebf6c1ecd0b1eaf104dcec78a47d0b7633dddf68c81"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/signature.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "70fc4bda394fb9a2e25fca3984579a27565df336ee1f0207788bbcef468e9f67",
+        "size_in_bytes": 15964,
+        "sha256_in_prefix": "70fc4bda394fb9a2e25fca3984579a27565df336ee1f0207788bbcef468e9f67"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/synchronization.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b094b926a67161aa6ef4673e2a888729bb4553008b89f3142b71eded0f2b8bcc",
+        "size_in_bytes": 26144,
+        "sha256_in_prefix": "b094b926a67161aa6ef4673e2a888729bb4553008b89f3142b71eded0f2b8bcc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/weakrefs.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4ae3a6b05ade47811255a2d4fb0cce0cd69bd438c6e95ac341006f6e08e6f75e",
+        "size_in_bytes": 4895,
+        "sha256_in_prefix": "4ae3a6b05ade47811255a2d4fb0cce0cd69bd438c6e95ac341006f6e08e6f75e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__pycache__/wrappers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ddae0f6823a46a88124b402b4501aad91cea484010d7b8e59dbaba7bbe39a0eb",
+        "size_in_bytes": 48140,
+        "sha256_in_prefix": "ddae0f6823a46a88124b402b4501aad91cea484010d7b8e59dbaba7bbe39a0eb"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/__wrapt__.py",
+        "path_type": "hardlink",
+        "sha256": "05e048f085189f58a346dfc1b927eca0dda2ceebf78a5ade42f3ab61412e05d3",
+        "size_in_bytes": 1434,
+        "sha256_in_prefix": "05e048f085189f58a346dfc1b927eca0dda2ceebf78a5ade42f3ab61412e05d3"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/_wrappers.c",
+        "path_type": "hardlink",
+        "sha256": "aba424d1af4b8a49edae0217e3c35b635233586269c155c2a2eeec995b4654ba",
+        "size_in_bytes": 153685,
+        "sha256_in_prefix": "aba424d1af4b8a49edae0217e3c35b635233586269c155c2a2eeec995b4654ba"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/_wrappers.cpython-311-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "d3100e41bc62017bbd4a6c393b2e21f50fc860f71c6bbab43170bd1cac67b2cc",
+        "size_in_bytes": 93280,
+        "sha256_in_prefix": "d3100e41bc62017bbd4a6c393b2e21f50fc860f71c6bbab43170bd1cac67b2cc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/arguments.py",
+        "path_type": "hardlink",
+        "sha256": "b62d832244e0f54695e378523f1a40fcaf6567c97eb0de3424a468773cdd8e5a",
+        "size_in_bytes": 2269,
+        "sha256_in_prefix": "b62d832244e0f54695e378523f1a40fcaf6567c97eb0de3424a468773cdd8e5a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/caching.py",
+        "path_type": "hardlink",
+        "sha256": "148f6c5c13d29841aa22ba225cd65553a526b202aa5f90a1104ff2f8a6d8b71c",
+        "size_in_bytes": 8890,
+        "sha256_in_prefix": "148f6c5c13d29841aa22ba225cd65553a526b202aa5f90a1104ff2f8a6d8b71c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/decorators.py",
+        "path_type": "hardlink",
+        "sha256": "72f9d19ef7264f474e367a67c41f62243d1adfcdb36c38d80a089bec2d29c345",
+        "size_in_bytes": 19405,
+        "sha256_in_prefix": "72f9d19ef7264f474e367a67c41f62243d1adfcdb36c38d80a089bec2d29c345"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/doc.py",
+        "path_type": "hardlink",
+        "sha256": "2e850ea1d444564b76051b4956d06ffce6642338508a9e676b11163e26c821bc",
+        "size_in_bytes": 4547,
+        "sha256_in_prefix": "2e850ea1d444564b76051b4956d06ffce6642338508a9e676b11163e26c821bc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "99233fab3f3885a7a8745c33f69ceaabb47fc00b9910e845f9caad57deb44868",
+        "size_in_bytes": 2322,
+        "sha256_in_prefix": "99233fab3f3885a7a8745c33f69ceaabb47fc00b9910e845f9caad57deb44868"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/importer.py",
+        "path_type": "hardlink",
+        "sha256": "2ac24f83748f1f41a33cf2ea3a3dc52d51d1b824caa33fbb6f06f85b8a8fd1e1",
+        "size_in_bytes": 11979,
+        "sha256_in_prefix": "2ac24f83748f1f41a33cf2ea3a3dc52d51d1b824caa33fbb6f06f85b8a8fd1e1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/patches.py",
+        "path_type": "hardlink",
+        "sha256": "dba89261723866ff4c980ba3e77e20d5de0ea8e52b84352737b6f1baa2591814",
+        "size_in_bytes": 36396,
+        "sha256_in_prefix": "dba89261723866ff4c980ba3e77e20d5de0ea8e52b84352737b6f1baa2591814"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/proxies.py",
+        "path_type": "hardlink",
+        "sha256": "75a98f4bcf84709e1d1e82806e0bb5a1dd33975789c3bfb9538462ff9632b284",
+        "size_in_bytes": 14283,
+        "sha256_in_prefix": "75a98f4bcf84709e1d1e82806e0bb5a1dd33975789c3bfb9538462ff9632b284"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/signature.py",
+        "path_type": "hardlink",
+        "sha256": "eb30b06a14a288fadd238b2012e8b912ff6d3aefd851d71c5e3c78747357ff2d",
+        "size_in_bytes": 9307,
+        "sha256_in_prefix": "eb30b06a14a288fadd238b2012e8b912ff6d3aefd851d71c5e3c78747357ff2d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/synchronization.py",
+        "path_type": "hardlink",
+        "sha256": "5f939584f0b692f88a9adcd951f6e979da3ebb990005220bffaea7f7a3fd4ac8",
+        "size_in_bytes": 21275,
+        "sha256_in_prefix": "5f939584f0b692f88a9adcd951f6e979da3ebb990005220bffaea7f7a3fd4ac8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/weakrefs.py",
+        "path_type": "hardlink",
+        "sha256": "a5673459b4c6e89ab0e80352a24e9cc87b679e54c534da8b8ef6b18a2ab12449",
+        "size_in_bytes": 7734,
+        "sha256_in_prefix": "a5673459b4c6e89ab0e80352a24e9cc87b679e54c534da8b8ef6b18a2ab12449"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt/wrappers.py",
+        "path_type": "hardlink",
+        "sha256": "6440a8344b34955874092daa5770aee56159637010a188d75e9060d218ff6fd1",
+        "size_in_bytes": 47045,
+        "sha256_in_prefix": "6440a8344b34955874092daa5770aee56159637010a188d75e9060d218ff6fd1"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89",
+        "size_in_bytes": 7552,
+        "sha256_in_prefix": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "ac09f2c47a4a1ce322a78a948f93b0a03cca2d5dbccabedf5899be6364f09537",
+        "size_in_bytes": 2635,
+        "sha256_in_prefix": "ac09f2c47a4a1ce322a78a948f93b0a03cca2d5dbccabedf5899be6364f09537"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ba40521ee7acf2a7a804be96cc1edd1eb03ffbc88d88f6c376881a6bcf4e3f36",
+        "size_in_bytes": 104,
+        "sha256_in_prefix": "ba40521ee7acf2a7a804be96cc1edd1eb03ffbc88d88f6c376881a6bcf4e3f36"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0b3f72f0727fb4934768571c72e24653a37fab9b1fadebe5ede9dca29afc17ef",
+        "size_in_bytes": 125,
+        "sha256_in_prefix": "0b3f72f0727fb4934768571c72e24653a37fab9b1fadebe5ede9dca29afc17ef"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "d4f66854a24dda2f2a5282912aedebe6b18186b86284510a433d78fadcd88e5d",
+        "size_in_bytes": 1304,
+        "sha256_in_prefix": "d4f66854a24dda2f2a5282912aedebe6b18186b86284510a433d78fadcd88e5d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-2.5.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8db98af4898a1a7045a43782a51e10821e1701ffa0b1bab346d2a7dac5b82508",
+        "size_in_bytes": 18,
+        "sha256_in_prefix": "8db98af4898a1a7045a43782a51e10821e1701ffa0b1bab346d2a7dac5b82508"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/wrapt-stubs/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "bad393e035a37b56a959f4117ab7f5b50276d39249ab636dae7cb272a984bdb0",
+        "size_in_bytes": 30249,
+        "sha256_in_prefix": "bad393e035a37b56a959f4117ab7f5b50276d39249ab636dae7cb272a984bdb0"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/wrapt-2.5.2-py311h194be0f_0",
+    "type": 1
+  }
+}

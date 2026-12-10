@@ -1,0 +1,123 @@
+{
+  "name": "zlib-ng",
+  "version": "2.3.3",
+  "build": "hce19668_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "zlib-ng-2.3.3-hce19668_1.conda",
+  "md5": "1726acec19beeed1c764385cd8622405",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/zlib-ng-2.3.3-hce19668_1.conda",
+  "sha256": "8b786bb4380fa69a718b08a400040b865bc9207eda337e0a1955717c3c3a9403",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libstdcxx >=15"
+  ],
+  "constrains": [],
+  "license": "Zlib",
+  "timestamp": 1786736890000,
+  "size": 123959,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/zlib-ng-2.3.3-hce19668_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/zlib-ng-2.3.3-hce19668_1",
+  "files": [
+    "include/zconf-ng.h",
+    "include/zlib-ng.h",
+    "include/zlib_name_mangling-ng.h",
+    "lib/cmake/zlib-ng/zlib-ng-config-version.cmake",
+    "lib/cmake/zlib-ng/zlib-ng-config.cmake",
+    "lib/cmake/zlib-ng/zlib-ng-targets-release.cmake",
+    "lib/cmake/zlib-ng/zlib-ng-targets.cmake",
+    "lib/libz-ng.so",
+    "lib/libz-ng.so.2",
+    "lib/libz-ng.so.2.3.3",
+    "lib/pkgconfig/zlib-ng.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/zconf-ng.h",
+        "path_type": "hardlink",
+        "sha256": "c9abec4c04cc7d29c846f24230e73076e3c215cc3e56fca7ce1ddcbd65ade802",
+        "size_in_bytes": 5026,
+        "sha256_in_prefix": "c9abec4c04cc7d29c846f24230e73076e3c215cc3e56fca7ce1ddcbd65ade802"
+      },
+      {
+        "_path": "include/zlib-ng.h",
+        "path_type": "hardlink",
+        "sha256": "b21c9e41b294ba4e23d06e1ce9ff1851ac10ba6fba51ce8e8c3f4e9a477c7176",
+        "size_in_bytes": 92807,
+        "sha256_in_prefix": "b21c9e41b294ba4e23d06e1ce9ff1851ac10ba6fba51ce8e8c3f4e9a477c7176"
+      },
+      {
+        "_path": "include/zlib_name_mangling-ng.h",
+        "path_type": "hardlink",
+        "sha256": "38e51a846d6c2bd6100298c55328dba4437c08fa1dceda4eb2e06ecb1d142058",
+        "size_in_bytes": 230,
+        "sha256_in_prefix": "38e51a846d6c2bd6100298c55328dba4437c08fa1dceda4eb2e06ecb1d142058"
+      },
+      {
+        "_path": "lib/cmake/zlib-ng/zlib-ng-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "580cfcfa9e08ee3dbe0134bdc3d64a55b565472fdd51614e8bf55ce45a53bcba",
+        "size_in_bytes": 1861,
+        "sha256_in_prefix": "580cfcfa9e08ee3dbe0134bdc3d64a55b565472fdd51614e8bf55ce45a53bcba"
+      },
+      {
+        "_path": "lib/cmake/zlib-ng/zlib-ng-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "5f48746a23099a3efd5fe05784aa57290edbd2834db40fe2202f3549a45d206c",
+        "size_in_bytes": 1132,
+        "sha256_in_prefix": "5f48746a23099a3efd5fe05784aa57290edbd2834db40fe2202f3549a45d206c"
+      },
+      {
+        "_path": "lib/cmake/zlib-ng/zlib-ng-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "1f695c761a14ab5ee520938d9a678ba578a9eede7e9a997b4e8b490080a87129",
+        "size_in_bytes": 839,
+        "sha256_in_prefix": "1f695c761a14ab5ee520938d9a678ba578a9eede7e9a997b4e8b490080a87129"
+      },
+      {
+        "_path": "lib/cmake/zlib-ng/zlib-ng-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "9c4b1f46ed12bccd6c723a10858cef9a5a8625ff087ed8429a829b0255c81805",
+        "size_in_bytes": 4165,
+        "sha256_in_prefix": "9c4b1f46ed12bccd6c723a10858cef9a5a8625ff087ed8429a829b0255c81805"
+      },
+      {
+        "_path": "lib/libz-ng.so",
+        "path_type": "softlink",
+        "sha256": "c1048c1d0d2b02014e74291d905916f534aab2f0b1f684783f3b6b6ed6fad0bb",
+        "size_in_bytes": 192864
+      },
+      {
+        "_path": "lib/libz-ng.so.2",
+        "path_type": "softlink",
+        "sha256": "c1048c1d0d2b02014e74291d905916f534aab2f0b1f684783f3b6b6ed6fad0bb",
+        "size_in_bytes": 192864
+      },
+      {
+        "_path": "lib/libz-ng.so.2.3.3",
+        "path_type": "hardlink",
+        "sha256": "c1048c1d0d2b02014e74291d905916f534aab2f0b1f684783f3b6b6ed6fad0bb",
+        "size_in_bytes": 192864,
+        "sha256_in_prefix": "c1048c1d0d2b02014e74291d905916f534aab2f0b1f684783f3b6b6ed6fad0bb"
+      },
+      {
+        "_path": "lib/pkgconfig/zlib-ng.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/zlib-ng_1786736794977/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "f0969bec82660c033b302de8fd6221d98c40fe3f6781a794d914b36e5cb41619",
+        "size_in_bytes": 569,
+        "sha256_in_prefix": "e5ce8c0590f071f878c50356cc968ad86b16003b43cae0a93663eb127f50d6b5"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/zlib-ng-2.3.3-hce19668_1",
+    "type": 1
+  }
+}

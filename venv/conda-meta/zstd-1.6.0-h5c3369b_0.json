@@ -1,0 +1,183 @@
+{
+  "name": "zstd",
+  "version": "1.6.0",
+  "build": "h5c3369b_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "zstd-1.6.0-h5c3369b_0.conda",
+  "md5": "8002e3b2017e23ae83c2952332582a29",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+  "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libzlib >=1.3.2,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1795494310000,
+  "size": 507257,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/zstd-1.6.0-h5c3369b_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/zstd-1.6.0-h5c3369b_0",
+  "files": [
+    "bin/unzstd",
+    "bin/zstd",
+    "bin/zstdcat",
+    "bin/zstdgrep",
+    "bin/zstdless",
+    "bin/zstdmt",
+    "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt",
+    "include/zdict.h",
+    "include/zstd.h",
+    "include/zstd_errors.h",
+    "lib/cmake/zstd/zstdConfig.cmake",
+    "lib/cmake/zstd/zstdConfigVersion.cmake",
+    "lib/cmake/zstd/zstdTargets.cmake",
+    "lib/cmake/zstd/zstdTargets_shared-release.cmake",
+    "lib/cmake/zstd/zstdTargets_shared.cmake",
+    "lib/libzstd.so",
+    "lib/libzstd.so.1",
+    "lib/libzstd.so.1.6.0",
+    "lib/pkgconfig/libzstd.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/unzstd",
+        "path_type": "softlink",
+        "sha256": "f7e0025f17afe86529619b15a78f27eefc159d4e807005efc6f99521f9c7e345",
+        "size_in_bytes": 4
+      },
+      {
+        "_path": "bin/zstd",
+        "path_type": "hardlink",
+        "sha256": "f7e0025f17afe86529619b15a78f27eefc159d4e807005efc6f99521f9c7e345",
+        "size_in_bytes": 233312,
+        "sha256_in_prefix": "f7e0025f17afe86529619b15a78f27eefc159d4e807005efc6f99521f9c7e345"
+      },
+      {
+        "_path": "bin/zstdcat",
+        "path_type": "softlink",
+        "sha256": "f7e0025f17afe86529619b15a78f27eefc159d4e807005efc6f99521f9c7e345",
+        "size_in_bytes": 4
+      },
+      {
+        "_path": "bin/zstdgrep",
+        "path_type": "hardlink",
+        "sha256": "023a93f27cc222f3bcb6875de5482d9a1a91cb48ab6e73d2019fa5aa6c71a2cb",
+        "size_in_bytes": 4105,
+        "sha256_in_prefix": "023a93f27cc222f3bcb6875de5482d9a1a91cb48ab6e73d2019fa5aa6c71a2cb"
+      },
+      {
+        "_path": "bin/zstdless",
+        "path_type": "hardlink",
+        "sha256": "60e767b7d41a7eee6204fe34285b47e2b706797cd6ca35ca25989639f1c13159",
+        "size_in_bytes": 197,
+        "sha256_in_prefix": "60e767b7d41a7eee6204fe34285b47e2b706797cd6ca35ca25989639f1c13159"
+      },
+      {
+        "_path": "bin/zstdmt",
+        "path_type": "softlink",
+        "sha256": "f7e0025f17afe86529619b15a78f27eefc159d4e807005efc6f99521f9c7e345",
+        "size_in_bytes": 4
+      },
+      {
+        "_path": "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt",
+        "path_type": "hardlink",
+        "sha256": "881335987e0be0ff80eb229d1c6ee12fc69aaca2ed4c5b209dfc9c35db91aa7b",
+        "size_in_bytes": 95,
+        "sha256_in_prefix": "881335987e0be0ff80eb229d1c6ee12fc69aaca2ed4c5b209dfc9c35db91aa7b"
+      },
+      {
+        "_path": "include/zdict.h",
+        "path_type": "hardlink",
+        "sha256": "abacadb94e3f79e591f4b1648e839b0160fbf4291211fd01bdba1380269b245c",
+        "size_in_bytes": 26516,
+        "sha256_in_prefix": "abacadb94e3f79e591f4b1648e839b0160fbf4291211fd01bdba1380269b245c"
+      },
+      {
+        "_path": "include/zstd.h",
+        "path_type": "hardlink",
+        "sha256": "cad5fadfeea9087daa99d72e9533810dc2dd7b96c6cf5efc4b4be0b49a307af2",
+        "size_in_bytes": 188212,
+        "sha256_in_prefix": "cad5fadfeea9087daa99d72e9533810dc2dd7b96c6cf5efc4b4be0b49a307af2"
+      },
+      {
+        "_path": "include/zstd_errors.h",
+        "path_type": "hardlink",
+        "sha256": "66a8c3f71d12ea6e797e4f622f31f3f8f81c41b36f48cad4f5de7d8bfb6aac0a",
+        "size_in_bytes": 4278,
+        "sha256_in_prefix": "66a8c3f71d12ea6e797e4f622f31f3f8f81c41b36f48cad4f5de7d8bfb6aac0a"
+      },
+      {
+        "_path": "lib/cmake/zstd/zstdConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "b45e626480ab895a27d6e7fbb488dac52c458ff4cf8cacab67aa9729d57415d4",
+        "size_in_bytes": 1196,
+        "sha256_in_prefix": "b45e626480ab895a27d6e7fbb488dac52c458ff4cf8cacab67aa9729d57415d4"
+      },
+      {
+        "_path": "lib/cmake/zstd/zstdConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "ab2f6862a2fc66807ece9b6fd9c174de2b314c60e6262ccf87aa88bf566f2715",
+        "size_in_bytes": 2762,
+        "sha256_in_prefix": "ab2f6862a2fc66807ece9b6fd9c174de2b314c60e6262ccf87aa88bf566f2715"
+      },
+      {
+        "_path": "lib/cmake/zstd/zstdTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "caf990e5dec394c9f76064a6619946dd728b1e371de35ff3b8575c83d2ee1dba",
+        "size_in_bytes": 4954,
+        "sha256_in_prefix": "caf990e5dec394c9f76064a6619946dd728b1e371de35ff3b8575c83d2ee1dba"
+      },
+      {
+        "_path": "lib/cmake/zstd/zstdTargets_shared-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "7ac9795c832b63591de3618ef4450feb4af0f5281ddae9e4e99c600e1985e40d",
+        "size_in_bytes": 874,
+        "sha256_in_prefix": "7ac9795c832b63591de3618ef4450feb4af0f5281ddae9e4e99c600e1985e40d"
+      },
+      {
+        "_path": "lib/cmake/zstd/zstdTargets_shared.cmake",
+        "path_type": "hardlink",
+        "sha256": "05debc369f2845f4b3f2058e348e77f5e9bd106584b74225450d83a6a09eda32",
+        "size_in_bytes": 4237,
+        "sha256_in_prefix": "05debc369f2845f4b3f2058e348e77f5e9bd106584b74225450d83a6a09eda32"
+      },
+      {
+        "_path": "lib/libzstd.so",
+        "path_type": "softlink",
+        "sha256": "87239dc14e37a16c8c9219453e6068ac104d7307b42d5d6145ad9cdb5a76c826",
+        "size_in_bytes": 12
+      },
+      {
+        "_path": "lib/libzstd.so.1",
+        "path_type": "softlink",
+        "sha256": "87239dc14e37a16c8c9219453e6068ac104d7307b42d5d6145ad9cdb5a76c826",
+        "size_in_bytes": 16
+      },
+      {
+        "_path": "lib/libzstd.so.1.6.0",
+        "path_type": "hardlink",
+        "sha256": "87239dc14e37a16c8c9219453e6068ac104d7307b42d5d6145ad9cdb5a76c826",
+        "size_in_bytes": 890344,
+        "sha256_in_prefix": "87239dc14e37a16c8c9219453e6068ac104d7307b42d5d6145ad9cdb5a76c826"
+      },
+      {
+        "_path": "lib/pkgconfig/libzstd.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_zstd_h5c3369b_1795494310/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "cc41c6e125ee9558a589267381054efb0f94b10c6efbd9eeefe6d49a21421b2b",
+        "size_in_bytes": 747,
+        "sha256_in_prefix": "c24d4854df40c4f18c73890c80a123b434fbb9b397cb870ea92a5adff4921f33"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/zstd-1.6.0-h5c3369b_0",
+    "type": 1
+  }
+}

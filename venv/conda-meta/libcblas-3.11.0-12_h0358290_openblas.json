@@ -1,0 +1,51 @@
+{
+  "name": "libcblas",
+  "version": "3.11.0",
+  "build": "12_h0358290_openblas",
+  "build_number": 12,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libcblas-3.11.0-12_h0358290_openblas.conda",
+  "md5": "074ad2000c240d26e791e6aa9d055e30",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libcblas-3.11.0-12_h0358290_openblas.conda",
+  "sha256": "8ea7d98b71e1200e2e4141c1813d6950e6acc917d220bbf54058390d252460f8",
+  "depends": [
+    "libblas 3.11.0 12_h4a7cf45_openblas"
+  ],
+  "constrains": [
+    "blas 2.312 openblas",
+    "liblapack 3.11.0 12*_openblas",
+    "liblapacke 3.11.0 12*_openblas"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793822078000,
+  "size": 18098,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libcblas-3.11.0-12_h0358290_openblas.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libcblas-3.11.0-12_h0358290_openblas",
+  "files": [
+    "lib/libcblas.so",
+    "lib/libcblas.so.3"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libcblas.so",
+        "path_type": "softlink",
+        "sha256": "f1424288e9ac125331102c0150b66fbd244560987779552e0e97d5cfd9de572b",
+        "size_in_bytes": 41542616
+      },
+      {
+        "_path": "lib/libcblas.so.3",
+        "path_type": "softlink",
+        "sha256": "f1424288e9ac125331102c0150b66fbd244560987779552e0e97d5cfd9de572b",
+        "size_in_bytes": 41542616
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libcblas-3.11.0-12_h0358290_openblas",
+    "type": 1
+  }
+}

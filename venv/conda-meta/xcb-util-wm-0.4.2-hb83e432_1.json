@@ -1,0 +1,131 @@
+{
+  "name": "xcb-util-wm",
+  "version": "0.4.2",
+  "build": "hb83e432_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xcb-util-wm-0.4.2-hb83e432_1.conda",
+  "md5": "84a009d2675e8d3bb3c4ece845a2627c",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xcb-util-wm-0.4.2-hb83e432_1.conda",
+  "sha256": "d84473603ff7d07219f93c3f79b166889e7356f703924ce8f1b240461d21b56f",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libxcb >=1.17.0,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796806213000,
+  "size": 54095,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xcb-util-wm-0.4.2-hb83e432_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xcb-util-wm-0.4.2-hb83e432_1",
+  "files": [
+    "include/xcb/xcb_ewmh.h",
+    "include/xcb/xcb_icccm.h",
+    "lib/libxcb-ewmh.a",
+    "lib/libxcb-ewmh.so",
+    "lib/libxcb-ewmh.so.2",
+    "lib/libxcb-ewmh.so.2.0.0",
+    "lib/libxcb-icccm.a",
+    "lib/libxcb-icccm.so",
+    "lib/libxcb-icccm.so.4",
+    "lib/libxcb-icccm.so.4.0.0",
+    "lib/pkgconfig/xcb-ewmh.pc",
+    "lib/pkgconfig/xcb-icccm.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/xcb_ewmh.h",
+        "path_type": "hardlink",
+        "sha256": "6491b0b42ec54db58a2206e33606016807fbed5de8ce9149678a1b6e46cf4bba",
+        "size_in_bytes": 102214,
+        "sha256_in_prefix": "6491b0b42ec54db58a2206e33606016807fbed5de8ce9149678a1b6e46cf4bba"
+      },
+      {
+        "_path": "include/xcb/xcb_icccm.h",
+        "path_type": "hardlink",
+        "sha256": "5a54e8a7fb867558e00d3a60786af9f3d64ca60646fca685156f2a679024b472",
+        "size_in_bytes": 40454,
+        "sha256_in_prefix": "5a54e8a7fb867558e00d3a60786af9f3d64ca60646fca685156f2a679024b472"
+      },
+      {
+        "_path": "lib/libxcb-ewmh.a",
+        "path_type": "hardlink",
+        "sha256": "004a51e2248c575985d6833f765ba83fb34c03e10418dbbc9e5ee113ac5b8f82",
+        "size_in_bytes": 99352,
+        "sha256_in_prefix": "004a51e2248c575985d6833f765ba83fb34c03e10418dbbc9e5ee113ac5b8f82"
+      },
+      {
+        "_path": "lib/libxcb-ewmh.so",
+        "path_type": "softlink",
+        "sha256": "3afc518e90130ad2114d80317636c428630779fa9882e0eb2fe7518b8d2545fb",
+        "size_in_bytes": 72992
+      },
+      {
+        "_path": "lib/libxcb-ewmh.so.2",
+        "path_type": "softlink",
+        "sha256": "3afc518e90130ad2114d80317636c428630779fa9882e0eb2fe7518b8d2545fb",
+        "size_in_bytes": 72992
+      },
+      {
+        "_path": "lib/libxcb-ewmh.so.2.0.0",
+        "path_type": "hardlink",
+        "sha256": "3afc518e90130ad2114d80317636c428630779fa9882e0eb2fe7518b8d2545fb",
+        "size_in_bytes": 72992,
+        "sha256_in_prefix": "3afc518e90130ad2114d80317636c428630779fa9882e0eb2fe7518b8d2545fb"
+      },
+      {
+        "_path": "lib/libxcb-icccm.a",
+        "path_type": "hardlink",
+        "sha256": "f0fea3a22ac4b498781bd3b3d7eb7d8742be5970f8675440b00ff101652f5c55",
+        "size_in_bytes": 33724,
+        "sha256_in_prefix": "f0fea3a22ac4b498781bd3b3d7eb7d8742be5970f8675440b00ff101652f5c55"
+      },
+      {
+        "_path": "lib/libxcb-icccm.so",
+        "path_type": "softlink",
+        "sha256": "08bd9b65cf6e16ee7ae5775e724f36ee3f04e695151215d41d94b3586cec0069",
+        "size_in_bytes": 28424
+      },
+      {
+        "_path": "lib/libxcb-icccm.so.4",
+        "path_type": "softlink",
+        "sha256": "08bd9b65cf6e16ee7ae5775e724f36ee3f04e695151215d41d94b3586cec0069",
+        "size_in_bytes": 28424
+      },
+      {
+        "_path": "lib/libxcb-icccm.so.4.0.0",
+        "path_type": "hardlink",
+        "sha256": "08bd9b65cf6e16ee7ae5775e724f36ee3f04e695151215d41d94b3586cec0069",
+        "size_in_bytes": 28424,
+        "sha256_in_prefix": "08bd9b65cf6e16ee7ae5775e724f36ee3f04e695151215d41d94b3586cec0069"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-ewmh.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util-wm_1796806134779/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "adf0e11e8f023d6a9b0bcaa3e9bb766a02122df283e8f9935cefd166b13d5e36",
+        "size_in_bytes": 477,
+        "sha256_in_prefix": "572c4eeac77fee354b514870c58c32c045cdb9f395b1cb85aa2894d0a8f4a176"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-icccm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util-wm_1796806134779/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "199037d2f77a564ac571eec2fb0ee20b806edbc388faeff68bb30fe518353d3e",
+        "size_in_bytes": 480,
+        "sha256_in_prefix": "b56c67e7ca7581f2d57d54a949ee8e61767dee26ec5da617b2081b9d138b76e1"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xcb-util-wm-0.4.2-hb83e432_1",
+    "type": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "name": "libvulkan-loader",
+  "version": "1.4.363.0",
+  "build": "h0e34353_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libvulkan-loader-1.4.363.0-h0e34353_0.conda",
+  "md5": "0ec0152fd393f4a4c19610e378abcd46",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libvulkan-loader-1.4.363.0-h0e34353_0.conda",
+  "sha256": "3d15bb590ffb7ee6fdf9cd68333879312c53fbbd0e0780406aee2c0cea4e6fa2",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libstdcxx >=15",
+    "libgcc >=15",
+    "xorg-libx11 >=1.8.14,<2.0a0",
+    "xorg-libxrandr >=1.5.5,<2.0a0"
+  ],
+  "constrains": [
+    "libvulkan-headers 1.4.363.0.*"
+  ],
+  "license": "Apache-2.0",
+  "timestamp": 1796048835000,
+  "size": 230779,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libvulkan-loader-1.4.363.0-h0e34353_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libvulkan-loader-1.4.363.0-h0e34353_0",
+  "files": [
+    "lib/cmake/VulkanLoader/VulkanLoaderConfig-release.cmake",
+    "lib/cmake/VulkanLoader/VulkanLoaderConfig.cmake",
+    "lib/cmake/VulkanLoader/VulkanLoaderConfigVersion.cmake",
+    "lib/libvulkan.so",
+    "lib/libvulkan.so.1",
+    "lib/libvulkan.so.1.4.363",
+    "lib/pkgconfig/vulkan.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/cmake/VulkanLoader/VulkanLoaderConfig-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "2a9d69bbb3cfa9fc9ecbe59cb760858a11b5557e27149da4cd1256e967312add",
+        "size_in_bytes": 854,
+        "sha256_in_prefix": "2a9d69bbb3cfa9fc9ecbe59cb760858a11b5557e27149da4cd1256e967312add"
+      },
+      {
+        "_path": "lib/cmake/VulkanLoader/VulkanLoaderConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "594c331b578ba75fc2a1788c0c2d2dec7ffb825d8b6c15a00dc50d313e99182a",
+        "size_in_bytes": 4009,
+        "sha256_in_prefix": "594c331b578ba75fc2a1788c0c2d2dec7ffb825d8b6c15a00dc50d313e99182a"
+      },
+      {
+        "_path": "lib/cmake/VulkanLoader/VulkanLoaderConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "1a84ee670acddac1a6b03ce7adec64d57d2b59372b9787e0d148e97b84a53b85",
+        "size_in_bytes": 2768,
+        "sha256_in_prefix": "1a84ee670acddac1a6b03ce7adec64d57d2b59372b9787e0d148e97b84a53b85"
+      },
+      {
+        "_path": "lib/libvulkan.so",
+        "path_type": "softlink",
+        "sha256": "ddf8c5125761bf7ca7d380433426dadaf0374e6f1888c824afbf48a2f3e2efd8",
+        "size_in_bytes": 14
+      },
+      {
+        "_path": "lib/libvulkan.so.1",
+        "path_type": "softlink",
+        "sha256": "ddf8c5125761bf7ca7d380433426dadaf0374e6f1888c824afbf48a2f3e2efd8",
+        "size_in_bytes": 20
+      },
+      {
+        "_path": "lib/libvulkan.so.1.4.363",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libvulkan-loader_h0e34353_1796048835/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "ddf8c5125761bf7ca7d380433426dadaf0374e6f1888c824afbf48a2f3e2efd8",
+        "size_in_bytes": 741952,
+        "sha256_in_prefix": "e8fd90950d5635612ec15d059a16e5489c337f05ad985362fbc098d1312342af"
+      },
+      {
+        "_path": "lib/pkgconfig/vulkan.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libvulkan-loader_h0e34353_1796048835/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "2703d2819983f8b7c134c0c64d6defebe1e0434940dc22e22f3127448b8b001a",
+        "size_in_bytes": 456,
+        "sha256_in_prefix": "25f74d37fb0dc0275b142d06adedcc1e6f8c951e643fd44611f1c27301201d4d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libvulkan-loader-1.4.363.0-h0e34353_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "ld_impl_linux-64",
+  "version": "2.46.1",
+  "build": "bootstrap_ha15bf96_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda",
+  "md5": "e82d33173910cc8da8da4e51d732ff3e",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda",
+  "sha256": "c3111ef2fcc5372d3c9fc36116f571107f7cd5de94a0f443a803fc037a5aeea7",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0"
+  ],
+  "constrains": [
+    "binutils_impl_linux-64 2.46.1"
+  ],
+  "license": "GPL-3.0-only",
+  "timestamp": 1791565433000,
+  "size": 745094,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3",
+  "files": [
+    "bin/x86_64-conda-linux-gnu-ld",
+    "x86_64-conda-linux-gnu/bin/ld"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-ld",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/binutils_split_1791565192040/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "668d6b7b913883b719653759b309abe465029c5ddc93d1242ead95b6d3801bf8",
+        "size_in_bytes": 2966864,
+        "sha256_in_prefix": "f618bb5af2e95c3214d4585e48fb8ed0f063e0bab8d8098e1c249bde567fd0a7"
+      },
+      {
+        "_path": "x86_64-conda-linux-gnu/bin/ld",
+        "path_type": "softlink",
+        "sha256": "668d6b7b913883b719653759b309abe465029c5ddc93d1242ead95b6d3801bf8",
+        "size_in_bytes": 2966864
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3",
+    "type": 1
+  }
+}

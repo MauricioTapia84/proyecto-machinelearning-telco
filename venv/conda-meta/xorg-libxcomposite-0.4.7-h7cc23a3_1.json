@@ -1,0 +1,76 @@
+{
+  "name": "xorg-libxcomposite",
+  "version": "0.4.7",
+  "build": "h7cc23a3_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xorg-libxcomposite-0.4.7-h7cc23a3_1.conda",
+  "md5": "2d93bfa33bac9a0950135936beb781d3",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xorg-libxcomposite-0.4.7-h7cc23a3_1.conda",
+  "sha256": "7682b46d2cd9a8529c477e717336cccec82e4d044fb83b0dded3d150b07fe55c",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "xorg-libx11 >=1.8.14,<2.0a0",
+    "xorg-libxfixes >=6.0.2,<7.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796422840000,
+  "size": 15644,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xorg-libxcomposite-0.4.7-h7cc23a3_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xorg-libxcomposite-0.4.7-h7cc23a3_1",
+  "files": [
+    "include/X11/extensions/Xcomposite.h",
+    "lib/libXcomposite.so",
+    "lib/libXcomposite.so.1",
+    "lib/libXcomposite.so.1.0.0",
+    "lib/pkgconfig/xcomposite.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/X11/extensions/Xcomposite.h",
+        "path_type": "hardlink",
+        "sha256": "e5d35a6c6127830f3ce57d94bb2e5c1963add9b7855d66464007a8deb16635db",
+        "size_in_bytes": 3814,
+        "sha256_in_prefix": "e5d35a6c6127830f3ce57d94bb2e5c1963add9b7855d66464007a8deb16635db"
+      },
+      {
+        "_path": "lib/libXcomposite.so",
+        "path_type": "softlink",
+        "sha256": "d69cfe6b76898ce1dc1783a353c958e778519b7159b92f53cb70961ccae7e0ee",
+        "size_in_bytes": 16344
+      },
+      {
+        "_path": "lib/libXcomposite.so.1",
+        "path_type": "softlink",
+        "sha256": "d69cfe6b76898ce1dc1783a353c958e778519b7159b92f53cb70961ccae7e0ee",
+        "size_in_bytes": 16344
+      },
+      {
+        "_path": "lib/libXcomposite.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "d69cfe6b76898ce1dc1783a353c958e778519b7159b92f53cb70961ccae7e0ee",
+        "size_in_bytes": 16344,
+        "sha256_in_prefix": "d69cfe6b76898ce1dc1783a353c958e778519b7159b92f53cb70961ccae7e0ee"
+      },
+      {
+        "_path": "lib/pkgconfig/xcomposite.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xorg-libxcomposite_1796422760522/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a24a04c8920928a7ea942d4787c5ed2da29f996e76d47b969da029ad37457f2a",
+        "size_in_bytes": 599,
+        "sha256_in_prefix": "e2d7d6883dcf678d158ae5de5e64447ef6dab8e63526c61784a104248ada652d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xorg-libxcomposite-0.4.7-h7cc23a3_1",
+    "type": 1
+  }
+}

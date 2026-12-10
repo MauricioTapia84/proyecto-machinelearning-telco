@@ -1,0 +1,1116 @@
+{
+  "name": "libxcb",
+  "version": "1.17.0",
+  "build": "hb83e432_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libxcb-1.17.0-hb83e432_3.conda",
+  "md5": "661d9e1392a1b672d19d76df3a1feb07",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libxcb-1.17.0-hb83e432_3.conda",
+  "sha256": "38021f35547021762c04860d1c9f2d3186b83e090e5f1773216045de06cf10cc",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "pthread-stubs",
+    "xorg-libxau >=1.0.12,<2.0a0",
+    "xorg-libxdmcp >=1.1.5,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1794246094000,
+  "size": 398900,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libxcb-1.17.0-hb83e432_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libxcb-1.17.0-hb83e432_3",
+  "files": [
+    "include/xcb/bigreq.h",
+    "include/xcb/composite.h",
+    "include/xcb/damage.h",
+    "include/xcb/dbe.h",
+    "include/xcb/dpms.h",
+    "include/xcb/dri2.h",
+    "include/xcb/dri3.h",
+    "include/xcb/ge.h",
+    "include/xcb/glx.h",
+    "include/xcb/present.h",
+    "include/xcb/randr.h",
+    "include/xcb/record.h",
+    "include/xcb/render.h",
+    "include/xcb/res.h",
+    "include/xcb/screensaver.h",
+    "include/xcb/shape.h",
+    "include/xcb/shm.h",
+    "include/xcb/sync.h",
+    "include/xcb/xc_misc.h",
+    "include/xcb/xcb.h",
+    "include/xcb/xcbext.h",
+    "include/xcb/xevie.h",
+    "include/xcb/xf86dri.h",
+    "include/xcb/xfixes.h",
+    "include/xcb/xinerama.h",
+    "include/xcb/xinput.h",
+    "include/xcb/xkb.h",
+    "include/xcb/xprint.h",
+    "include/xcb/xproto.h",
+    "include/xcb/xselinux.h",
+    "include/xcb/xtest.h",
+    "include/xcb/xv.h",
+    "include/xcb/xvmc.h",
+    "lib/libxcb-composite.so",
+    "lib/libxcb-composite.so.0",
+    "lib/libxcb-composite.so.0.0.0",
+    "lib/libxcb-damage.so",
+    "lib/libxcb-damage.so.0",
+    "lib/libxcb-damage.so.0.0.0",
+    "lib/libxcb-dbe.so",
+    "lib/libxcb-dbe.so.0",
+    "lib/libxcb-dbe.so.0.0.0",
+    "lib/libxcb-dpms.so",
+    "lib/libxcb-dpms.so.0",
+    "lib/libxcb-dpms.so.0.0.0",
+    "lib/libxcb-dri2.so",
+    "lib/libxcb-dri2.so.0",
+    "lib/libxcb-dri2.so.0.0.0",
+    "lib/libxcb-dri3.so",
+    "lib/libxcb-dri3.so.0",
+    "lib/libxcb-dri3.so.0.1.0",
+    "lib/libxcb-glx.so",
+    "lib/libxcb-glx.so.0",
+    "lib/libxcb-glx.so.0.0.0",
+    "lib/libxcb-present.so",
+    "lib/libxcb-present.so.0",
+    "lib/libxcb-present.so.0.0.0",
+    "lib/libxcb-randr.so",
+    "lib/libxcb-randr.so.0",
+    "lib/libxcb-randr.so.0.1.0",
+    "lib/libxcb-record.so",
+    "lib/libxcb-record.so.0",
+    "lib/libxcb-record.so.0.0.0",
+    "lib/libxcb-render.so",
+    "lib/libxcb-render.so.0",
+    "lib/libxcb-render.so.0.0.0",
+    "lib/libxcb-res.so",
+    "lib/libxcb-res.so.0",
+    "lib/libxcb-res.so.0.0.0",
+    "lib/libxcb-screensaver.so",
+    "lib/libxcb-screensaver.so.0",
+    "lib/libxcb-screensaver.so.0.0.0",
+    "lib/libxcb-shape.so",
+    "lib/libxcb-shape.so.0",
+    "lib/libxcb-shape.so.0.0.0",
+    "lib/libxcb-shm.so",
+    "lib/libxcb-shm.so.0",
+    "lib/libxcb-shm.so.0.0.0",
+    "lib/libxcb-sync.so",
+    "lib/libxcb-sync.so.1",
+    "lib/libxcb-sync.so.1.0.0",
+    "lib/libxcb-xf86dri.so",
+    "lib/libxcb-xf86dri.so.0",
+    "lib/libxcb-xf86dri.so.0.0.0",
+    "lib/libxcb-xfixes.so",
+    "lib/libxcb-xfixes.so.0",
+    "lib/libxcb-xfixes.so.0.0.0",
+    "lib/libxcb-xinerama.so",
+    "lib/libxcb-xinerama.so.0",
+    "lib/libxcb-xinerama.so.0.0.0",
+    "lib/libxcb-xinput.so",
+    "lib/libxcb-xinput.so.0",
+    "lib/libxcb-xinput.so.0.1.0",
+    "lib/libxcb-xkb.so",
+    "lib/libxcb-xkb.so.1",
+    "lib/libxcb-xkb.so.1.0.0",
+    "lib/libxcb-xlib.so.0",
+    "lib/libxcb-xlib.so.0.0.0",
+    "lib/libxcb-xtest.so",
+    "lib/libxcb-xtest.so.0",
+    "lib/libxcb-xtest.so.0.0.0",
+    "lib/libxcb-xv.so",
+    "lib/libxcb-xv.so.0",
+    "lib/libxcb-xv.so.0.0.0",
+    "lib/libxcb-xvmc.so",
+    "lib/libxcb-xvmc.so.0",
+    "lib/libxcb-xvmc.so.0.0.0",
+    "lib/libxcb.so",
+    "lib/libxcb.so.1",
+    "lib/libxcb.so.1.1.0",
+    "lib/pkgconfig/xcb-composite.pc",
+    "lib/pkgconfig/xcb-damage.pc",
+    "lib/pkgconfig/xcb-dbe.pc",
+    "lib/pkgconfig/xcb-dpms.pc",
+    "lib/pkgconfig/xcb-dri2.pc",
+    "lib/pkgconfig/xcb-dri3.pc",
+    "lib/pkgconfig/xcb-glx.pc",
+    "lib/pkgconfig/xcb-present.pc",
+    "lib/pkgconfig/xcb-randr.pc",
+    "lib/pkgconfig/xcb-record.pc",
+    "lib/pkgconfig/xcb-render.pc",
+    "lib/pkgconfig/xcb-res.pc",
+    "lib/pkgconfig/xcb-screensaver.pc",
+    "lib/pkgconfig/xcb-shape.pc",
+    "lib/pkgconfig/xcb-shm.pc",
+    "lib/pkgconfig/xcb-sync.pc",
+    "lib/pkgconfig/xcb-xf86dri.pc",
+    "lib/pkgconfig/xcb-xfixes.pc",
+    "lib/pkgconfig/xcb-xinerama.pc",
+    "lib/pkgconfig/xcb-xinput.pc",
+    "lib/pkgconfig/xcb-xkb.pc",
+    "lib/pkgconfig/xcb-xtest.pc",
+    "lib/pkgconfig/xcb-xv.pc",
+    "lib/pkgconfig/xcb-xvmc.pc",
+    "lib/pkgconfig/xcb.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/bigreq.h",
+        "path_type": "hardlink",
+        "sha256": "bbc4c19af6fca3cf9bf284ca97457712e6c44f3532d9935eb2fbca59e27d3a25",
+        "size_in_bytes": 2961,
+        "sha256_in_prefix": "bbc4c19af6fca3cf9bf284ca97457712e6c44f3532d9935eb2fbca59e27d3a25"
+      },
+      {
+        "_path": "include/xcb/composite.h",
+        "path_type": "hardlink",
+        "sha256": "ca519efcf513541ae516b95b38c9f04b46da82a56fd65e713965a6e9bfb947fb",
+        "size_in_bytes": 19127,
+        "sha256_in_prefix": "ca519efcf513541ae516b95b38c9f04b46da82a56fd65e713965a6e9bfb947fb"
+      },
+      {
+        "_path": "include/xcb/damage.h",
+        "path_type": "hardlink",
+        "sha256": "2559f45c771fd82eb20f67b788e258deadd6613af341b91510dd584606577896",
+        "size_in_bytes": 14707,
+        "sha256_in_prefix": "2559f45c771fd82eb20f67b788e258deadd6613af341b91510dd584606577896"
+      },
+      {
+        "_path": "include/xcb/dbe.h",
+        "path_type": "hardlink",
+        "sha256": "5584a5179b7b274f89ac02bac9db457351da3945f200b8287aec7dd40980003f",
+        "size_in_bytes": 24836,
+        "sha256_in_prefix": "5584a5179b7b274f89ac02bac9db457351da3945f200b8287aec7dd40980003f"
+      },
+      {
+        "_path": "include/xcb/dpms.h",
+        "path_type": "hardlink",
+        "sha256": "aa3d525123e0b1978aa5b6a1787a0ed09e6cae7c27945ded40c36b294a688d60",
+        "size_in_bytes": 13479,
+        "sha256_in_prefix": "aa3d525123e0b1978aa5b6a1787a0ed09e6cae7c27945ded40c36b294a688d60"
+      },
+      {
+        "_path": "include/xcb/dri2.h",
+        "path_type": "hardlink",
+        "sha256": "30b96a825b28e11e65f1529a3986d241c5cde298be0b224315d96a4d14cfac03",
+        "size_in_bytes": 35759,
+        "sha256_in_prefix": "30b96a825b28e11e65f1529a3986d241c5cde298be0b224315d96a4d14cfac03"
+      },
+      {
+        "_path": "include/xcb/dri3.h",
+        "path_type": "hardlink",
+        "sha256": "825f1ffd6eaaee9db2585f10982689ffa4f265bd04a7765e58c13c5458c9b719",
+        "size_in_bytes": 29133,
+        "sha256_in_prefix": "825f1ffd6eaaee9db2585f10982689ffa4f265bd04a7765e58c13c5458c9b719"
+      },
+      {
+        "_path": "include/xcb/ge.h",
+        "path_type": "hardlink",
+        "sha256": "43415614975435d3ce9385534d12c33c384a8bd3c8de775a8a8c9eb6fb7a428f",
+        "size_in_bytes": 2981,
+        "sha256_in_prefix": "43415614975435d3ce9385534d12c33c384a8bd3c8de775a8a8c9eb6fb7a428f"
+      },
+      {
+        "_path": "include/xcb/glx.h",
+        "path_type": "hardlink",
+        "sha256": "99924e8abe6daa54f6e13cbf6e059ae116dabf862576309fdf6ec7fc7801ecc0",
+        "size_in_bytes": 252818,
+        "sha256_in_prefix": "99924e8abe6daa54f6e13cbf6e059ae116dabf862576309fdf6ec7fc7801ecc0"
+      },
+      {
+        "_path": "include/xcb/present.h",
+        "path_type": "hardlink",
+        "sha256": "67c7909705a210cd04966ca751599e1e6645b92bc614e5e8b6ecd5a69b4caab6",
+        "size_in_bytes": 23861,
+        "sha256_in_prefix": "67c7909705a210cd04966ca751599e1e6645b92bc614e5e8b6ecd5a69b4caab6"
+      },
+      {
+        "_path": "include/xcb/randr.h",
+        "path_type": "hardlink",
+        "sha256": "910646163feeb1695d6f2e0b5bc49fe9fe9d80f815064c2fb10059a56b6b6bfc",
+        "size_in_bytes": 139936,
+        "sha256_in_prefix": "910646163feeb1695d6f2e0b5bc49fe9fe9d80f815064c2fb10059a56b6b6bfc"
+      },
+      {
+        "_path": "include/xcb/record.h",
+        "path_type": "hardlink",
+        "sha256": "717bffacab552ba6ead0b4e077bdc2845bb00a84468c018fb11679e1e4b16133",
+        "size_in_bytes": 27966,
+        "sha256_in_prefix": "717bffacab552ba6ead0b4e077bdc2845bb00a84468c018fb11679e1e4b16133"
+      },
+      {
+        "_path": "include/xcb/render.h",
+        "path_type": "hardlink",
+        "sha256": "e5f76a9183896af58921da80be3dbe6ac33ff549009f41e125fdadf57f418126",
+        "size_in_bytes": 104116,
+        "sha256_in_prefix": "e5f76a9183896af58921da80be3dbe6ac33ff549009f41e125fdadf57f418126"
+      },
+      {
+        "_path": "include/xcb/res.h",
+        "path_type": "hardlink",
+        "sha256": "4a8e3e6d31ed3315a82c97428e791757a508daea7ae2f3ddc629a7e418bb381d",
+        "size_in_bytes": 24483,
+        "sha256_in_prefix": "4a8e3e6d31ed3315a82c97428e791757a508daea7ae2f3ddc629a7e418bb381d"
+      },
+      {
+        "_path": "include/xcb/screensaver.h",
+        "path_type": "hardlink",
+        "sha256": "0c5537a8af3be2686cb5b7a24423727bb724ebe1567ea7925ae66592d26d6ed8",
+        "size_in_bytes": 16460,
+        "sha256_in_prefix": "0c5537a8af3be2686cb5b7a24423727bb724ebe1567ea7925ae66592d26d6ed8"
+      },
+      {
+        "_path": "include/xcb/shape.h",
+        "path_type": "hardlink",
+        "sha256": "cde14f4e8d82d1183054c30fb8176d7740e34c662eaa47f73924de2329b31e90",
+        "size_in_bytes": 20806,
+        "sha256_in_prefix": "cde14f4e8d82d1183054c30fb8176d7740e34c662eaa47f73924de2329b31e90"
+      },
+      {
+        "_path": "include/xcb/shm.h",
+        "path_type": "hardlink",
+        "sha256": "a95ebf5a7d7c84951678b5fe7f48e4b8e9343901190a375a19bd3db69599da7a",
+        "size_in_bytes": 27681,
+        "sha256_in_prefix": "a95ebf5a7d7c84951678b5fe7f48e4b8e9343901190a375a19bd3db69599da7a"
+      },
+      {
+        "_path": "include/xcb/sync.h",
+        "path_type": "hardlink",
+        "sha256": "31b26960aa01aad3abd55d772ea645878ded314238b2378c0a3b5ba069f3781a",
+        "size_in_bytes": 43756,
+        "sha256_in_prefix": "31b26960aa01aad3abd55d772ea645878ded314238b2378c0a3b5ba069f3781a"
+      },
+      {
+        "_path": "include/xcb/xc_misc.h",
+        "path_type": "hardlink",
+        "sha256": "489f7db5d4d8d92ffe70fdcca0a8f5773ad5f4c9a7531383c85dad4d6f1afe9d",
+        "size_in_bytes": 7137,
+        "sha256_in_prefix": "489f7db5d4d8d92ffe70fdcca0a8f5773ad5f4c9a7531383c85dad4d6f1afe9d"
+      },
+      {
+        "_path": "include/xcb/xcb.h",
+        "path_type": "hardlink",
+        "sha256": "70218365dcfd8b2e9202b145e9bafbaba042872eae046888680bf58c38cf30e6",
+        "size_in_bytes": 22326,
+        "sha256_in_prefix": "70218365dcfd8b2e9202b145e9bafbaba042872eae046888680bf58c38cf30e6"
+      },
+      {
+        "_path": "include/xcb/xcbext.h",
+        "path_type": "hardlink",
+        "sha256": "b101d53f1bed75e659e7469f0b7a3eb213bf1cf228f821580c7020b8e70be647",
+        "size_in_bytes": 13990,
+        "sha256_in_prefix": "b101d53f1bed75e659e7469f0b7a3eb213bf1cf228f821580c7020b8e70be647"
+      },
+      {
+        "_path": "include/xcb/xevie.h",
+        "path_type": "hardlink",
+        "sha256": "0f23f3be2239688249e1abc61005a761e0ad2e22810ae05a07ecf75af915106e",
+        "size_in_bytes": 11593,
+        "sha256_in_prefix": "0f23f3be2239688249e1abc61005a761e0ad2e22810ae05a07ecf75af915106e"
+      },
+      {
+        "_path": "include/xcb/xf86dri.h",
+        "path_type": "hardlink",
+        "sha256": "4b373191f3f9514dfd21a677ecc89b8044e6c169a8bcac1c9257eeaf64f7a4dc",
+        "size_in_bytes": 28034,
+        "sha256_in_prefix": "4b373191f3f9514dfd21a677ecc89b8044e6c169a8bcac1c9257eeaf64f7a4dc"
+      },
+      {
+        "_path": "include/xcb/xfixes.h",
+        "path_type": "hardlink",
+        "sha256": "2c0608c444293f064ecfd385f8e0fd4235a3d09c7397a11970eae4fc96f8aff8",
+        "size_in_bytes": 62303,
+        "sha256_in_prefix": "2c0608c444293f064ecfd385f8e0fd4235a3d09c7397a11970eae4fc96f8aff8"
+      },
+      {
+        "_path": "include/xcb/xinerama.h",
+        "path_type": "hardlink",
+        "sha256": "7d09cb8b743f8a92e206816c464393fdd42ce032fd73e90b7a3fe92233aedfa8",
+        "size_in_bytes": 14955,
+        "sha256_in_prefix": "7d09cb8b743f8a92e206816c464393fdd42ce032fd73e90b7a3fe92233aedfa8"
+      },
+      {
+        "_path": "include/xcb/xinput.h",
+        "path_type": "hardlink",
+        "sha256": "ece203736670ed2a9f2f47e9931aa9175c1165fec0a9d8a0f23b8bf788d67ecd",
+        "size_in_bytes": 311095,
+        "sha256_in_prefix": "ece203736670ed2a9f2f47e9931aa9175c1165fec0a9d8a0f23b8bf788d67ecd"
+      },
+      {
+        "_path": "include/xcb/xkb.h",
+        "path_type": "hardlink",
+        "sha256": "91583e0ccc11c7e017cfb48d2b9faa7a6cad556491934087c9f055306da8d55d",
+        "size_in_bytes": 246448,
+        "sha256_in_prefix": "91583e0ccc11c7e017cfb48d2b9faa7a6cad556491934087c9f055306da8d55d"
+      },
+      {
+        "_path": "include/xcb/xprint.h",
+        "path_type": "hardlink",
+        "sha256": "08dfb8dec1d5461c5478f1b2f7cd23b92e4f1cb25100d45355069b002080dc2d",
+        "size_in_bytes": 57343,
+        "sha256_in_prefix": "08dfb8dec1d5461c5478f1b2f7cd23b92e4f1cb25100d45355069b002080dc2d"
+      },
+      {
+        "_path": "include/xcb/xproto.h",
+        "path_type": "hardlink",
+        "sha256": "6f45223c52dc24621e7b307b26d39e4d7c884dc08900be619361e076fcac40ec",
+        "size_in_bytes": 385776,
+        "sha256_in_prefix": "6f45223c52dc24621e7b307b26d39e4d7c884dc08900be619361e076fcac40ec"
+      },
+      {
+        "_path": "include/xcb/xselinux.h",
+        "path_type": "hardlink",
+        "sha256": "448c417a42ba653941c67779cab38941202d2494668e0fe0cbf698c4e83451f8",
+        "size_in_bytes": 56622,
+        "sha256_in_prefix": "448c417a42ba653941c67779cab38941202d2494668e0fe0cbf698c4e83451f8"
+      },
+      {
+        "_path": "include/xcb/xtest.h",
+        "path_type": "hardlink",
+        "sha256": "9864ef03fc9f77e5bcf737aefc98b446af1f1c27c540aedd8ef68cc49b9bfe3d",
+        "size_in_bytes": 7589,
+        "sha256_in_prefix": "9864ef03fc9f77e5bcf737aefc98b446af1f1c27c540aedd8ef68cc49b9bfe3d"
+      },
+      {
+        "_path": "include/xcb/xv.h",
+        "path_type": "hardlink",
+        "sha256": "5e612c45d1bda49c4fda8b5d87c97bae9f5988421af3400444843f38fe3d2dd9",
+        "size_in_bytes": 58022,
+        "sha256_in_prefix": "5e612c45d1bda49c4fda8b5d87c97bae9f5988421af3400444843f38fe3d2dd9"
+      },
+      {
+        "_path": "include/xcb/xvmc.h",
+        "path_type": "hardlink",
+        "sha256": "5c85ffb29d0bf2eebaa6e66bcd003a8b72c023e6be003a99c9c0d16d6c9baadd",
+        "size_in_bytes": 24530,
+        "sha256_in_prefix": "5c85ffb29d0bf2eebaa6e66bcd003a8b72c023e6be003a99c9c0d16d6c9baadd"
+      },
+      {
+        "_path": "lib/libxcb-composite.so",
+        "path_type": "softlink",
+        "sha256": "634a797346f87977e981b7d209d5be8bcea0a41446a34bce3f7a82853fee58af",
+        "size_in_bytes": 17288
+      },
+      {
+        "_path": "lib/libxcb-composite.so.0",
+        "path_type": "softlink",
+        "sha256": "634a797346f87977e981b7d209d5be8bcea0a41446a34bce3f7a82853fee58af",
+        "size_in_bytes": 17288
+      },
+      {
+        "_path": "lib/libxcb-composite.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "634a797346f87977e981b7d209d5be8bcea0a41446a34bce3f7a82853fee58af",
+        "size_in_bytes": 17288,
+        "sha256_in_prefix": "634a797346f87977e981b7d209d5be8bcea0a41446a34bce3f7a82853fee58af"
+      },
+      {
+        "_path": "lib/libxcb-damage.so",
+        "path_type": "softlink",
+        "sha256": "950ae03504374572cd10c40f2d745d9fd10633b3bdb21d23d2b418a291b6ff43",
+        "size_in_bytes": 16384
+      },
+      {
+        "_path": "lib/libxcb-damage.so.0",
+        "path_type": "softlink",
+        "sha256": "950ae03504374572cd10c40f2d745d9fd10633b3bdb21d23d2b418a291b6ff43",
+        "size_in_bytes": 16384
+      },
+      {
+        "_path": "lib/libxcb-damage.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "950ae03504374572cd10c40f2d745d9fd10633b3bdb21d23d2b418a291b6ff43",
+        "size_in_bytes": 16384,
+        "sha256_in_prefix": "950ae03504374572cd10c40f2d745d9fd10633b3bdb21d23d2b418a291b6ff43"
+      },
+      {
+        "_path": "lib/libxcb-dbe.so",
+        "path_type": "softlink",
+        "sha256": "ee8bf191785ac46bafce4bd7478b8420f05eb9e3e29d2e035c25c93f582c5f1c",
+        "size_in_bytes": 22224
+      },
+      {
+        "_path": "lib/libxcb-dbe.so.0",
+        "path_type": "softlink",
+        "sha256": "ee8bf191785ac46bafce4bd7478b8420f05eb9e3e29d2e035c25c93f582c5f1c",
+        "size_in_bytes": 22224
+      },
+      {
+        "_path": "lib/libxcb-dbe.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "ee8bf191785ac46bafce4bd7478b8420f05eb9e3e29d2e035c25c93f582c5f1c",
+        "size_in_bytes": 22224,
+        "sha256_in_prefix": "ee8bf191785ac46bafce4bd7478b8420f05eb9e3e29d2e035c25c93f582c5f1c"
+      },
+      {
+        "_path": "lib/libxcb-dpms.so",
+        "path_type": "softlink",
+        "sha256": "4b14a092162af549c0ac4ff2788f2b4d46e26e0ba85095cbd48e1d5bd68a7ccc",
+        "size_in_bytes": 17080
+      },
+      {
+        "_path": "lib/libxcb-dpms.so.0",
+        "path_type": "softlink",
+        "sha256": "4b14a092162af549c0ac4ff2788f2b4d46e26e0ba85095cbd48e1d5bd68a7ccc",
+        "size_in_bytes": 17080
+      },
+      {
+        "_path": "lib/libxcb-dpms.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "4b14a092162af549c0ac4ff2788f2b4d46e26e0ba85095cbd48e1d5bd68a7ccc",
+        "size_in_bytes": 17080,
+        "sha256_in_prefix": "4b14a092162af549c0ac4ff2788f2b4d46e26e0ba85095cbd48e1d5bd68a7ccc"
+      },
+      {
+        "_path": "lib/libxcb-dri2.so",
+        "path_type": "softlink",
+        "sha256": "f88fb842ee3058084754b6df84c1ccade9c69005a0dc9970f371f9995ae3fdc7",
+        "size_in_bytes": 27816
+      },
+      {
+        "_path": "lib/libxcb-dri2.so.0",
+        "path_type": "softlink",
+        "sha256": "f88fb842ee3058084754b6df84c1ccade9c69005a0dc9970f371f9995ae3fdc7",
+        "size_in_bytes": 27816
+      },
+      {
+        "_path": "lib/libxcb-dri2.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "f88fb842ee3058084754b6df84c1ccade9c69005a0dc9970f371f9995ae3fdc7",
+        "size_in_bytes": 27816,
+        "sha256_in_prefix": "f88fb842ee3058084754b6df84c1ccade9c69005a0dc9970f371f9995ae3fdc7"
+      },
+      {
+        "_path": "lib/libxcb-dri3.so",
+        "path_type": "softlink",
+        "sha256": "89494d9f3889664aa77f588cf7fdcd01db6fd012f03f37b9c5b191a34e6e0873",
+        "size_in_bytes": 27688
+      },
+      {
+        "_path": "lib/libxcb-dri3.so.0",
+        "path_type": "softlink",
+        "sha256": "89494d9f3889664aa77f588cf7fdcd01db6fd012f03f37b9c5b191a34e6e0873",
+        "size_in_bytes": 27688
+      },
+      {
+        "_path": "lib/libxcb-dri3.so.0.1.0",
+        "path_type": "hardlink",
+        "sha256": "89494d9f3889664aa77f588cf7fdcd01db6fd012f03f37b9c5b191a34e6e0873",
+        "size_in_bytes": 27688,
+        "sha256_in_prefix": "89494d9f3889664aa77f588cf7fdcd01db6fd012f03f37b9c5b191a34e6e0873"
+      },
+      {
+        "_path": "lib/libxcb-glx.so",
+        "path_type": "softlink",
+        "sha256": "9cf7ab5c4b8b99db81bd01234c61aaea079990cdde797b6cdb0fbcc652d864db",
+        "size_in_bytes": 161232
+      },
+      {
+        "_path": "lib/libxcb-glx.so.0",
+        "path_type": "softlink",
+        "sha256": "9cf7ab5c4b8b99db81bd01234c61aaea079990cdde797b6cdb0fbcc652d864db",
+        "size_in_bytes": 161232
+      },
+      {
+        "_path": "lib/libxcb-glx.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "9cf7ab5c4b8b99db81bd01234c61aaea079990cdde797b6cdb0fbcc652d864db",
+        "size_in_bytes": 161232,
+        "sha256_in_prefix": "9cf7ab5c4b8b99db81bd01234c61aaea079990cdde797b6cdb0fbcc652d864db"
+      },
+      {
+        "_path": "lib/libxcb-present.so",
+        "path_type": "softlink",
+        "sha256": "84c409763bdc681a6ce1fd78b7149efcabd76ea07a228aad51e41016782d58e4",
+        "size_in_bytes": 21600
+      },
+      {
+        "_path": "lib/libxcb-present.so.0",
+        "path_type": "softlink",
+        "sha256": "84c409763bdc681a6ce1fd78b7149efcabd76ea07a228aad51e41016782d58e4",
+        "size_in_bytes": 21600
+      },
+      {
+        "_path": "lib/libxcb-present.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "84c409763bdc681a6ce1fd78b7149efcabd76ea07a228aad51e41016782d58e4",
+        "size_in_bytes": 21600,
+        "sha256_in_prefix": "84c409763bdc681a6ce1fd78b7149efcabd76ea07a228aad51e41016782d58e4"
+      },
+      {
+        "_path": "lib/libxcb-randr.so",
+        "path_type": "softlink",
+        "sha256": "9fab2c6f6d686a55f0c0b90fcdf277bb81f9f3bc3cc41231e812e57f10454773",
+        "size_in_bytes": 95248
+      },
+      {
+        "_path": "lib/libxcb-randr.so.0",
+        "path_type": "softlink",
+        "sha256": "9fab2c6f6d686a55f0c0b90fcdf277bb81f9f3bc3cc41231e812e57f10454773",
+        "size_in_bytes": 95248
+      },
+      {
+        "_path": "lib/libxcb-randr.so.0.1.0",
+        "path_type": "hardlink",
+        "sha256": "9fab2c6f6d686a55f0c0b90fcdf277bb81f9f3bc3cc41231e812e57f10454773",
+        "size_in_bytes": 95248,
+        "sha256_in_prefix": "9fab2c6f6d686a55f0c0b90fcdf277bb81f9f3bc3cc41231e812e57f10454773"
+      },
+      {
+        "_path": "lib/libxcb-record.so",
+        "path_type": "softlink",
+        "sha256": "b54f187d109b7215043d26a9fc1370e6ac9cda650ec43f9a16812d8b9408ec74",
+        "size_in_bytes": 27832
+      },
+      {
+        "_path": "lib/libxcb-record.so.0",
+        "path_type": "softlink",
+        "sha256": "b54f187d109b7215043d26a9fc1370e6ac9cda650ec43f9a16812d8b9408ec74",
+        "size_in_bytes": 27832
+      },
+      {
+        "_path": "lib/libxcb-record.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "b54f187d109b7215043d26a9fc1370e6ac9cda650ec43f9a16812d8b9408ec74",
+        "size_in_bytes": 27832,
+        "sha256_in_prefix": "b54f187d109b7215043d26a9fc1370e6ac9cda650ec43f9a16812d8b9408ec74"
+      },
+      {
+        "_path": "lib/libxcb-render.so",
+        "path_type": "softlink",
+        "sha256": "8dd6ea5dffb7795250f8064f5ab50f258ab9d1ac6f6607722b98a96dce432e29",
+        "size_in_bytes": 76720
+      },
+      {
+        "_path": "lib/libxcb-render.so.0",
+        "path_type": "softlink",
+        "sha256": "8dd6ea5dffb7795250f8064f5ab50f258ab9d1ac6f6607722b98a96dce432e29",
+        "size_in_bytes": 76720
+      },
+      {
+        "_path": "lib/libxcb-render.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "8dd6ea5dffb7795250f8064f5ab50f258ab9d1ac6f6607722b98a96dce432e29",
+        "size_in_bytes": 76720,
+        "sha256_in_prefix": "8dd6ea5dffb7795250f8064f5ab50f258ab9d1ac6f6607722b98a96dce432e29"
+      },
+      {
+        "_path": "lib/libxcb-res.so",
+        "path_type": "softlink",
+        "sha256": "321c4ff74c56f1fb8315a00ac92130c976f680ca2d21142b836d7b52b220b02f",
+        "size_in_bytes": 23016
+      },
+      {
+        "_path": "lib/libxcb-res.so.0",
+        "path_type": "softlink",
+        "sha256": "321c4ff74c56f1fb8315a00ac92130c976f680ca2d21142b836d7b52b220b02f",
+        "size_in_bytes": 23016
+      },
+      {
+        "_path": "lib/libxcb-res.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "321c4ff74c56f1fb8315a00ac92130c976f680ca2d21142b836d7b52b220b02f",
+        "size_in_bytes": 23016,
+        "sha256_in_prefix": "321c4ff74c56f1fb8315a00ac92130c976f680ca2d21142b836d7b52b220b02f"
+      },
+      {
+        "_path": "lib/libxcb-screensaver.so",
+        "path_type": "softlink",
+        "sha256": "f53996ef867bf41f250890b79774c77aee699bf3c6a543b0e8eb0c29adcd10fe",
+        "size_in_bytes": 21408
+      },
+      {
+        "_path": "lib/libxcb-screensaver.so.0",
+        "path_type": "softlink",
+        "sha256": "f53996ef867bf41f250890b79774c77aee699bf3c6a543b0e8eb0c29adcd10fe",
+        "size_in_bytes": 21408
+      },
+      {
+        "_path": "lib/libxcb-screensaver.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "f53996ef867bf41f250890b79774c77aee699bf3c6a543b0e8eb0c29adcd10fe",
+        "size_in_bytes": 21408,
+        "sha256_in_prefix": "f53996ef867bf41f250890b79774c77aee699bf3c6a543b0e8eb0c29adcd10fe"
+      },
+      {
+        "_path": "lib/libxcb-shape.so",
+        "path_type": "softlink",
+        "sha256": "5ea6fa58c0e6def70edb99f6efda3a2e1e5b1124ddc1319164e53e1fc7f685c6",
+        "size_in_bytes": 21904
+      },
+      {
+        "_path": "lib/libxcb-shape.so.0",
+        "path_type": "softlink",
+        "sha256": "5ea6fa58c0e6def70edb99f6efda3a2e1e5b1124ddc1319164e53e1fc7f685c6",
+        "size_in_bytes": 21904
+      },
+      {
+        "_path": "lib/libxcb-shape.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "5ea6fa58c0e6def70edb99f6efda3a2e1e5b1124ddc1319164e53e1fc7f685c6",
+        "size_in_bytes": 21904,
+        "sha256_in_prefix": "5ea6fa58c0e6def70edb99f6efda3a2e1e5b1124ddc1319164e53e1fc7f685c6"
+      },
+      {
+        "_path": "lib/libxcb-shm.so",
+        "path_type": "softlink",
+        "sha256": "bf6f578e5f3eafb10c9594b5dfe8525c057bb50f741dd316f560a367437daa84",
+        "size_in_bytes": 17096
+      },
+      {
+        "_path": "lib/libxcb-shm.so.0",
+        "path_type": "softlink",
+        "sha256": "bf6f578e5f3eafb10c9594b5dfe8525c057bb50f741dd316f560a367437daa84",
+        "size_in_bytes": 17096
+      },
+      {
+        "_path": "lib/libxcb-shm.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "bf6f578e5f3eafb10c9594b5dfe8525c057bb50f741dd316f560a367437daa84",
+        "size_in_bytes": 17096,
+        "sha256_in_prefix": "bf6f578e5f3eafb10c9594b5dfe8525c057bb50f741dd316f560a367437daa84"
+      },
+      {
+        "_path": "lib/libxcb-sync.so",
+        "path_type": "softlink",
+        "sha256": "540503c3e0222d4cb640e2792b62fd55f45cad8927df7f15d7912b82cc6af334",
+        "size_in_bytes": 42304
+      },
+      {
+        "_path": "lib/libxcb-sync.so.1",
+        "path_type": "softlink",
+        "sha256": "540503c3e0222d4cb640e2792b62fd55f45cad8927df7f15d7912b82cc6af334",
+        "size_in_bytes": 42304
+      },
+      {
+        "_path": "lib/libxcb-sync.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "540503c3e0222d4cb640e2792b62fd55f45cad8927df7f15d7912b82cc6af334",
+        "size_in_bytes": 42304,
+        "sha256_in_prefix": "540503c3e0222d4cb640e2792b62fd55f45cad8927df7f15d7912b82cc6af334"
+      },
+      {
+        "_path": "lib/libxcb-xf86dri.so",
+        "path_type": "softlink",
+        "sha256": "95459293504d95387a3622a82628ffbea1aacc9f41b3467f789b75aa23fffa70",
+        "size_in_bytes": 23728
+      },
+      {
+        "_path": "lib/libxcb-xf86dri.so.0",
+        "path_type": "softlink",
+        "sha256": "95459293504d95387a3622a82628ffbea1aacc9f41b3467f789b75aa23fffa70",
+        "size_in_bytes": 23728
+      },
+      {
+        "_path": "lib/libxcb-xf86dri.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "95459293504d95387a3622a82628ffbea1aacc9f41b3467f789b75aa23fffa70",
+        "size_in_bytes": 23728,
+        "sha256_in_prefix": "95459293504d95387a3622a82628ffbea1aacc9f41b3467f789b75aa23fffa70"
+      },
+      {
+        "_path": "lib/libxcb-xfixes.so",
+        "path_type": "softlink",
+        "sha256": "2eb176b7a61a9048ab9f8441cd2d916c36eefdd45e42cbe7ed94122a2d8bf01e",
+        "size_in_bytes": 49536
+      },
+      {
+        "_path": "lib/libxcb-xfixes.so.0",
+        "path_type": "softlink",
+        "sha256": "2eb176b7a61a9048ab9f8441cd2d916c36eefdd45e42cbe7ed94122a2d8bf01e",
+        "size_in_bytes": 49536
+      },
+      {
+        "_path": "lib/libxcb-xfixes.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "2eb176b7a61a9048ab9f8441cd2d916c36eefdd45e42cbe7ed94122a2d8bf01e",
+        "size_in_bytes": 49536,
+        "sha256_in_prefix": "2eb176b7a61a9048ab9f8441cd2d916c36eefdd45e42cbe7ed94122a2d8bf01e"
+      },
+      {
+        "_path": "lib/libxcb-xinerama.so",
+        "path_type": "softlink",
+        "sha256": "c14b582fcbfd02fc84a705235f919a241291ffe7dcb87acf7f3c8962d3073c6e",
+        "size_in_bytes": 21304
+      },
+      {
+        "_path": "lib/libxcb-xinerama.so.0",
+        "path_type": "softlink",
+        "sha256": "c14b582fcbfd02fc84a705235f919a241291ffe7dcb87acf7f3c8962d3073c6e",
+        "size_in_bytes": 21304
+      },
+      {
+        "_path": "lib/libxcb-xinerama.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "c14b582fcbfd02fc84a705235f919a241291ffe7dcb87acf7f3c8962d3073c6e",
+        "size_in_bytes": 21304,
+        "sha256_in_prefix": "c14b582fcbfd02fc84a705235f919a241291ffe7dcb87acf7f3c8962d3073c6e"
+      },
+      {
+        "_path": "lib/libxcb-xinput.so",
+        "path_type": "softlink",
+        "sha256": "661048a5092fa3edc871a36825a9111b4278c8f5cab21aa8cf47a1dca1277340",
+        "size_in_bytes": 205736
+      },
+      {
+        "_path": "lib/libxcb-xinput.so.0",
+        "path_type": "softlink",
+        "sha256": "661048a5092fa3edc871a36825a9111b4278c8f5cab21aa8cf47a1dca1277340",
+        "size_in_bytes": 205736
+      },
+      {
+        "_path": "lib/libxcb-xinput.so.0.1.0",
+        "path_type": "hardlink",
+        "sha256": "661048a5092fa3edc871a36825a9111b4278c8f5cab21aa8cf47a1dca1277340",
+        "size_in_bytes": 205736,
+        "sha256_in_prefix": "661048a5092fa3edc871a36825a9111b4278c8f5cab21aa8cf47a1dca1277340"
+      },
+      {
+        "_path": "lib/libxcb-xkb.so",
+        "path_type": "softlink",
+        "sha256": "7211d17ea1f5090e2b738b3eb6a37a9f3ab402973bdf4c1e7619ebb657f38482",
+        "size_in_bytes": 162400
+      },
+      {
+        "_path": "lib/libxcb-xkb.so.1",
+        "path_type": "softlink",
+        "sha256": "7211d17ea1f5090e2b738b3eb6a37a9f3ab402973bdf4c1e7619ebb657f38482",
+        "size_in_bytes": 162400
+      },
+      {
+        "_path": "lib/libxcb-xkb.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "7211d17ea1f5090e2b738b3eb6a37a9f3ab402973bdf4c1e7619ebb657f38482",
+        "size_in_bytes": 162400,
+        "sha256_in_prefix": "7211d17ea1f5090e2b738b3eb6a37a9f3ab402973bdf4c1e7619ebb657f38482"
+      },
+      {
+        "_path": "lib/libxcb-xlib.so.0",
+        "path_type": "softlink",
+        "sha256": "4bcf0a6bd7df8cba9ee52b124b0217192e6362668c5f545ab9856562f62e0f42",
+        "size_in_bytes": 14984
+      },
+      {
+        "_path": "lib/libxcb-xlib.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "4bcf0a6bd7df8cba9ee52b124b0217192e6362668c5f545ab9856562f62e0f42",
+        "size_in_bytes": 14984,
+        "sha256_in_prefix": "4bcf0a6bd7df8cba9ee52b124b0217192e6362668c5f545ab9856562f62e0f42"
+      },
+      {
+        "_path": "lib/libxcb-xtest.so",
+        "path_type": "softlink",
+        "sha256": "09afb16cf0856b7d4b62e41e3b42ab745abd2368739fd39d2003c137fd56cebf",
+        "size_in_bytes": 16192
+      },
+      {
+        "_path": "lib/libxcb-xtest.so.0",
+        "path_type": "softlink",
+        "sha256": "09afb16cf0856b7d4b62e41e3b42ab745abd2368739fd39d2003c137fd56cebf",
+        "size_in_bytes": 16192
+      },
+      {
+        "_path": "lib/libxcb-xtest.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "09afb16cf0856b7d4b62e41e3b42ab745abd2368739fd39d2003c137fd56cebf",
+        "size_in_bytes": 16192,
+        "sha256_in_prefix": "09afb16cf0856b7d4b62e41e3b42ab745abd2368739fd39d2003c137fd56cebf"
+      },
+      {
+        "_path": "lib/libxcb-xv.so",
+        "path_type": "softlink",
+        "sha256": "b83986ecb4231c0961d4baf242eee83bd17eddcb7262f53195b4c5605437548a",
+        "size_in_bytes": 43344
+      },
+      {
+        "_path": "lib/libxcb-xv.so.0",
+        "path_type": "softlink",
+        "sha256": "b83986ecb4231c0961d4baf242eee83bd17eddcb7262f53195b4c5605437548a",
+        "size_in_bytes": 43344
+      },
+      {
+        "_path": "lib/libxcb-xv.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "b83986ecb4231c0961d4baf242eee83bd17eddcb7262f53195b4c5605437548a",
+        "size_in_bytes": 43344,
+        "sha256_in_prefix": "b83986ecb4231c0961d4baf242eee83bd17eddcb7262f53195b4c5605437548a"
+      },
+      {
+        "_path": "lib/libxcb-xvmc.so",
+        "path_type": "softlink",
+        "sha256": "d76ab5509511dc2144eb3830712a612c6e102292ccbee7dcecac3a6fd336295b",
+        "size_in_bytes": 23080
+      },
+      {
+        "_path": "lib/libxcb-xvmc.so.0",
+        "path_type": "softlink",
+        "sha256": "d76ab5509511dc2144eb3830712a612c6e102292ccbee7dcecac3a6fd336295b",
+        "size_in_bytes": 23080
+      },
+      {
+        "_path": "lib/libxcb-xvmc.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "d76ab5509511dc2144eb3830712a612c6e102292ccbee7dcecac3a6fd336295b",
+        "size_in_bytes": 23080,
+        "sha256_in_prefix": "d76ab5509511dc2144eb3830712a612c6e102292ccbee7dcecac3a6fd336295b"
+      },
+      {
+        "_path": "lib/libxcb.so",
+        "path_type": "softlink",
+        "sha256": "55b30adc34d12f8d80e0c38f671ffba8b0b5e83cc2743c4d06bc110b87120827",
+        "size_in_bytes": 228648
+      },
+      {
+        "_path": "lib/libxcb.so.1",
+        "path_type": "softlink",
+        "sha256": "55b30adc34d12f8d80e0c38f671ffba8b0b5e83cc2743c4d06bc110b87120827",
+        "size_in_bytes": 228648
+      },
+      {
+        "_path": "lib/libxcb.so.1.1.0",
+        "path_type": "hardlink",
+        "sha256": "55b30adc34d12f8d80e0c38f671ffba8b0b5e83cc2743c4d06bc110b87120827",
+        "size_in_bytes": 228648,
+        "sha256_in_prefix": "55b30adc34d12f8d80e0c38f671ffba8b0b5e83cc2743c4d06bc110b87120827"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-composite.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "17ae9e02a16b6d0b1e675fa47721853d05503928ce330270e716ebddae92947a",
+        "size_in_bytes": 505,
+        "sha256_in_prefix": "b189891c3afaffbca7ef58578c317f2216747d05fe4cfd93d2bbee760c795b47"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-damage.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a383f52b66c6a79aecca5399c80e5629459f5b653035674b7d6b7edd7c478da9",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "cace1257bdba76f6f536c3f2d2537416a95c897ebe9c1878372c29f3951d3ab3"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-dbe.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "42ab4de51486ff765cd58ac3610a2cb84d84ebb2ae7ac88e9f4b56dafd458440",
+        "size_in_bytes": 486,
+        "sha256_in_prefix": "fde398df943dcd96ff75502855ae783bbd3355c53231087645ba2f1bbdbbce36"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-dpms.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7b95fe9e03886249d3e880d07e4f32b9e6868ae2a62fdfb1b53108c0dcbd2dbe",
+        "size_in_bytes": 479,
+        "sha256_in_prefix": "94e97d35642d685a86a2558ffbfd943d55651b17ee5a924c13df28f4109ff73c"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-dri2.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "47eccc9a4aecbbf230864dfa70d6bbdb0ecf81997d37713a7846c9b119da2820",
+        "size_in_bytes": 479,
+        "sha256_in_prefix": "613cb39e8ff2496260616751413d2e62007e8cbad2337e3b6098728e7e1ff5a0"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-dri3.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a5cbd6205c15287089d936a8f2b5b8b9c929ed76f1631477219566d0b24b65c4",
+        "size_in_bytes": 479,
+        "sha256_in_prefix": "229b7c41e44776e7d23d17d1a191425a03fe2cebc4fe8a838c2aa70abfc360d6"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-glx.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "84c3a63a9bc08bd1f3eeaed4030e3fb44e8bec881f54c3d13fd6f4381db924bc",
+        "size_in_bytes": 476,
+        "sha256_in_prefix": "b6cf0fc8e0bce602e6d86ef4a47e52b60ce18e186b16ecdc6a5f9cf028dc3c3c"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-present.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6254ff9857f6a14c2339d1f0664a5ad15b680a5fed14b9f9c1fa9f0506d0282c",
+        "size_in_bytes": 527,
+        "sha256_in_prefix": "f4abbda6aebfec650bcf13111e1ec74fdee9ee184bdd746f73824aab1e12c26b"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-randr.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "11768ddef0fea1dbd7b71a39b6106aefd7ae2ec1d417a6f236d39fdf5f8d9be3",
+        "size_in_bytes": 493,
+        "sha256_in_prefix": "e9435545eb79a29745b069bb0e863cd92a7d6bb069f8feaae2a4d7a6ef9b5510"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-record.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "437106567ebc7be379bbbcb73989463923898fe68a9ced2ef0c3ccaff46a0ef5",
+        "size_in_bytes": 485,
+        "sha256_in_prefix": "d2977f606700c6018e5a8944d540c546bf9ae7434a235e3f604e5bf88eec0ca4"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-render.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "21741ebf319e14ebece6230ad08295e2a527f744bf8aa2ce0cc23fd66ae405e0",
+        "size_in_bytes": 485,
+        "sha256_in_prefix": "0b4959d416597627d9f2b29d303e451eba202e7a36d8b4277eeb30b26caf3f33"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-res.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "1ebf9bc372c68892cfef04528d46b936772a50dfd67a28c1a25db397e31699a0",
+        "size_in_bytes": 483,
+        "sha256_in_prefix": "1d31f5d6578792d27cadbb9b44d3a32fa60122ee202dbf69c66be16f4ce317fb"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-screensaver.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3e97bee3adce59f6dfc653d6cce7d548a339e5fba751b0dcfbefa9cf3efa3c9b",
+        "size_in_bytes": 500,
+        "sha256_in_prefix": "751f825f8f71a7cc4419affd96c97a7e20e41e5b87da59e2da57f7481d415ab0"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-shape.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a4feb463cc9e7652652d958cbc95290ceed02e442fb04704d1adf5e563729f4e",
+        "size_in_bytes": 482,
+        "sha256_in_prefix": "f9cfb7185c98b448fec9f97f56708f40567ae7e745edd6f7c8d879e3a09dea4a"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-shm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "290ffff3f3a352d0f3c62d7e8840c37b6805fbc36ccf79464feb850e49155d0d",
+        "size_in_bytes": 476,
+        "sha256_in_prefix": "1b3558d012322bf9d670cf885823690899ef7328fec8b1debd3cb11542ce5dc3"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-sync.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8a811bf248dde756397cb613b19bfd9c7c8fac1b6aedf8905561732c5fd7b6f3",
+        "size_in_bytes": 479,
+        "sha256_in_prefix": "cc0dbd1ae3ad928a325ea61acc3a022a1969fcd2060b437a4f5d5ca4bce6a14b"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xf86dri.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "eddb77d3c9ff454d0370ef2e803967f96f99f5e33373b9c76c9ecb03d4075cc6",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "dc7182892972daa7b7ac3164d2a4c6c3266313a41296431e120bc8493ec62915"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xfixes.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d65c01de0adcc7dc30a90a1d22960c8d1530ba8a96aa526380df38f4ff6fa363",
+        "size_in_bytes": 506,
+        "sha256_in_prefix": "c6bf6766936827d0d4c55dac5f14a300de97cdf2241d22810f97893c7582c6d5"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xinerama.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b4864698ca6799c38122da76e9fdf597a652c8735c79f86b875e0f588bb6943d",
+        "size_in_bytes": 491,
+        "sha256_in_prefix": "86fbfa66264040c228ba9a7a32f95f84d9ee7633b061a7e0ac45c5d3d4114768"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xinput.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "dd440c9db1f454323f796ecf3ef5332a6c3752d3c69c5e853a900d7db37b112c",
+        "size_in_bytes": 511,
+        "sha256_in_prefix": "c79b6005c1e7c37b343e18aa2966139f54e3d365ae2e98e0b8f7d6f70a11e525"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xkb.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "4b0e0be550c4e65a3bf5960b1d2610591ad015d2ff6962ec683c21d5f91d4909",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "2a79a771ded353cbe786d69bb52264ccb73f68bff95ab9a3d8b89336fface553"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xtest.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ff8d3d71ca872e5a28e38dcef0bb771722e9e27160606e335eebd76a0d578ab6",
+        "size_in_bytes": 482,
+        "sha256_in_prefix": "87592b6affd4616fab35bb11ac13be666270e2f04c3cd769a278383122017530"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xv.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "adfb4b095595a1e516c7061df8d609ef98ecf3645c96b9c483d3514cdd445594",
+        "size_in_bytes": 481,
+        "sha256_in_prefix": "6e2c4ed56a656c548e62df87a9e5bda81a50fed054ac4da07b01daddbcc67664"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-xvmc.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7e795a83f6b898f6be0ab35f420788b5d493085bdf76f5b020bc60884c07deda",
+        "size_in_bytes": 486,
+        "sha256_in_prefix": "2a938ac6b415e8dc51ea324b84edbefda06f3b7991b8e6d4a264f37b569730bc"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxcb_1794245948837/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9cabe5644faa19607dc024d120d110bb0b5ec12f59865a49def26ef99b4ece2c",
+        "size_in_bytes": 526,
+        "sha256_in_prefix": "0961451f1f9c22e5ed944e35fb92830b4a3f08657551681fa2666853d5bb95c8"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libxcb-1.17.0-hb83e432_3",
+    "type": 1
+  }
+}

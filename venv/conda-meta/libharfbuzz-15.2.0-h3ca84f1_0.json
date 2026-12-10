@@ -1,0 +1,227 @@
+{
+  "name": "libharfbuzz",
+  "version": "15.2.0",
+  "build": "h3ca84f1_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libharfbuzz-15.2.0-h3ca84f1_0.conda",
+  "md5": "73aea23850378376c9336beba0612b42",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_0.conda",
+  "sha256": "f8a12d4735e63866f5e6c3a5bbd35623b0fe34fafb45c7e15ce0a60353dbc13b",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "cairo >=1.18.6,<2.0a0",
+    "graphite2 >=1.3.15,<2.0a0",
+    "icu >=79.1,<80.0a0",
+    "libfreetype >=2.14.3",
+    "libfreetype6 >=2.14.3",
+    "libgcc >=15",
+    "libglib >=2.90.1,<3.0a0",
+    "libpng >=1.6.59,<1.7.0a0",
+    "libstdcxx >=15",
+    "libzlib >=1.3.2,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795155992000,
+  "size": 1695761,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libharfbuzz-15.2.0-h3ca84f1_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libharfbuzz-15.2.0-h3ca84f1_0",
+  "files": [
+    "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+    "lib/libharfbuzz-cairo.so",
+    "lib/libharfbuzz-cairo.so.0",
+    "lib/libharfbuzz-cairo.so.0.61520.0",
+    "lib/libharfbuzz-gobject.so",
+    "lib/libharfbuzz-gobject.so.0",
+    "lib/libharfbuzz-gobject.so.0.61520.0",
+    "lib/libharfbuzz-gpu.so",
+    "lib/libharfbuzz-gpu.so.0",
+    "lib/libharfbuzz-gpu.so.0.61520.0",
+    "lib/libharfbuzz-icu.so",
+    "lib/libharfbuzz-icu.so.0",
+    "lib/libharfbuzz-icu.so.0.61520.0",
+    "lib/libharfbuzz-raster.so",
+    "lib/libharfbuzz-raster.so.0",
+    "lib/libharfbuzz-raster.so.0.61520.0",
+    "lib/libharfbuzz-subset.so",
+    "lib/libharfbuzz-subset.so.0",
+    "lib/libharfbuzz-subset.so.0.61520.0",
+    "lib/libharfbuzz-vector.so",
+    "lib/libharfbuzz-vector.so.0",
+    "lib/libharfbuzz-vector.so.0.61520.0",
+    "lib/libharfbuzz.so",
+    "lib/libharfbuzz.so.0",
+    "lib/libharfbuzz.so.0.61520.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+        "path_type": "hardlink",
+        "sha256": "e142693ce8f3a8a966cfbb6124f447e402c56fa7573dd88bc4f4d2cbfd7faf3f",
+        "size_in_bytes": 163240,
+        "sha256_in_prefix": "e142693ce8f3a8a966cfbb6124f447e402c56fa7573dd88bc4f4d2cbfd7faf3f"
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so",
+        "path_type": "softlink",
+        "sha256": "982c6fbf1c16e702e5e012c1cef9b5b712ca439a978917964bb0b7509cdc08ac",
+        "size_in_bytes": 64664
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so.0",
+        "path_type": "softlink",
+        "sha256": "982c6fbf1c16e702e5e012c1cef9b5b712ca439a978917964bb0b7509cdc08ac",
+        "size_in_bytes": 64664
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "982c6fbf1c16e702e5e012c1cef9b5b712ca439a978917964bb0b7509cdc08ac",
+        "size_in_bytes": 64664,
+        "sha256_in_prefix": "982c6fbf1c16e702e5e012c1cef9b5b712ca439a978917964bb0b7509cdc08ac"
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so",
+        "path_type": "softlink",
+        "sha256": "92ed29e74b87cc5b562126389d3d3f4de975e7e140a14ce3f57f1be1b49f9a49",
+        "size_in_bytes": 146040
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so.0",
+        "path_type": "softlink",
+        "sha256": "92ed29e74b87cc5b562126389d3d3f4de975e7e140a14ce3f57f1be1b49f9a49",
+        "size_in_bytes": 146040
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "92ed29e74b87cc5b562126389d3d3f4de975e7e140a14ce3f57f1be1b49f9a49",
+        "size_in_bytes": 146040,
+        "sha256_in_prefix": "92ed29e74b87cc5b562126389d3d3f4de975e7e140a14ce3f57f1be1b49f9a49"
+      },
+      {
+        "_path": "lib/libharfbuzz-gpu.so",
+        "path_type": "softlink",
+        "sha256": "a2f7144954e758524591ec0d599e541a30cfba0eae769042a9e8048af744bb0a",
+        "size_in_bytes": 198464
+      },
+      {
+        "_path": "lib/libharfbuzz-gpu.so.0",
+        "path_type": "softlink",
+        "sha256": "a2f7144954e758524591ec0d599e541a30cfba0eae769042a9e8048af744bb0a",
+        "size_in_bytes": 198464
+      },
+      {
+        "_path": "lib/libharfbuzz-gpu.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "a2f7144954e758524591ec0d599e541a30cfba0eae769042a9e8048af744bb0a",
+        "size_in_bytes": 198464,
+        "sha256_in_prefix": "a2f7144954e758524591ec0d599e541a30cfba0eae769042a9e8048af744bb0a"
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so",
+        "path_type": "softlink",
+        "sha256": "a4a6765a6d9fe8d6437a11fe5560b0585cace9f0b9e28310f737cbcba483dbe0",
+        "size_in_bytes": 17232
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so.0",
+        "path_type": "softlink",
+        "sha256": "a4a6765a6d9fe8d6437a11fe5560b0585cace9f0b9e28310f737cbcba483dbe0",
+        "size_in_bytes": 17232
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "a4a6765a6d9fe8d6437a11fe5560b0585cace9f0b9e28310f737cbcba483dbe0",
+        "size_in_bytes": 17232,
+        "sha256_in_prefix": "a4a6765a6d9fe8d6437a11fe5560b0585cace9f0b9e28310f737cbcba483dbe0"
+      },
+      {
+        "_path": "lib/libharfbuzz-raster.so",
+        "path_type": "softlink",
+        "sha256": "f95517784bf01c6d94a07f9dedbf928ddf67b03484a3df36520d54bb27e1a2fd",
+        "size_in_bytes": 145704
+      },
+      {
+        "_path": "lib/libharfbuzz-raster.so.0",
+        "path_type": "softlink",
+        "sha256": "f95517784bf01c6d94a07f9dedbf928ddf67b03484a3df36520d54bb27e1a2fd",
+        "size_in_bytes": 145704
+      },
+      {
+        "_path": "lib/libharfbuzz-raster.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "f95517784bf01c6d94a07f9dedbf928ddf67b03484a3df36520d54bb27e1a2fd",
+        "size_in_bytes": 145704,
+        "sha256_in_prefix": "f95517784bf01c6d94a07f9dedbf928ddf67b03484a3df36520d54bb27e1a2fd"
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so",
+        "path_type": "softlink",
+        "sha256": "ff5de0423182ff90f9b20a96c2f81e898dee6b3f1ead2132410ba7b200f4aff1",
+        "size_in_bytes": 2406032
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so.0",
+        "path_type": "softlink",
+        "sha256": "ff5de0423182ff90f9b20a96c2f81e898dee6b3f1ead2132410ba7b200f4aff1",
+        "size_in_bytes": 2406032
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "ff5de0423182ff90f9b20a96c2f81e898dee6b3f1ead2132410ba7b200f4aff1",
+        "size_in_bytes": 2406032,
+        "sha256_in_prefix": "ff5de0423182ff90f9b20a96c2f81e898dee6b3f1ead2132410ba7b200f4aff1"
+      },
+      {
+        "_path": "lib/libharfbuzz-vector.so",
+        "path_type": "softlink",
+        "sha256": "52ebcb4fb3045d0096d66dcdac163e6ce61003ace16d7380400085ad60ef380d",
+        "size_in_bytes": 243848
+      },
+      {
+        "_path": "lib/libharfbuzz-vector.so.0",
+        "path_type": "softlink",
+        "sha256": "52ebcb4fb3045d0096d66dcdac163e6ce61003ace16d7380400085ad60ef380d",
+        "size_in_bytes": 243848
+      },
+      {
+        "_path": "lib/libharfbuzz-vector.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "52ebcb4fb3045d0096d66dcdac163e6ce61003ace16d7380400085ad60ef380d",
+        "size_in_bytes": 243848,
+        "sha256_in_prefix": "52ebcb4fb3045d0096d66dcdac163e6ce61003ace16d7380400085ad60ef380d"
+      },
+      {
+        "_path": "lib/libharfbuzz.so",
+        "path_type": "softlink",
+        "sha256": "12181fd1b9d5a13cff448f238e225f555a5b9e335040710b5903105d0261b201",
+        "size_in_bytes": 1971528
+      },
+      {
+        "_path": "lib/libharfbuzz.so.0",
+        "path_type": "softlink",
+        "sha256": "12181fd1b9d5a13cff448f238e225f555a5b9e335040710b5903105d0261b201",
+        "size_in_bytes": 1971528
+      },
+      {
+        "_path": "lib/libharfbuzz.so.0.61520.0",
+        "path_type": "hardlink",
+        "sha256": "12181fd1b9d5a13cff448f238e225f555a5b9e335040710b5903105d0261b201",
+        "size_in_bytes": 1971528,
+        "sha256_in_prefix": "12181fd1b9d5a13cff448f238e225f555a5b9e335040710b5903105d0261b201"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libharfbuzz-15.2.0-h3ca84f1_0",
+    "type": 1
+  }
+}

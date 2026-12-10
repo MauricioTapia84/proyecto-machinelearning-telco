@@ -1,0 +1,79 @@
+{
+  "name": "xorg-libxcursor",
+  "version": "1.2.3",
+  "build": "h7cc23a3_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xorg-libxcursor-1.2.3-h7cc23a3_1.conda",
+  "md5": "6115d96e6728a7518358314701a27f75",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xorg-libxcursor-1.2.3-h7cc23a3_1.conda",
+  "sha256": "5a819cd8d06656559349175be63bab398947e9755fe54692fab1bfab5385211a",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "xorg-libx11 >=1.8.14,<2.0a0",
+    "xorg-libxfixes >=6.0.2,<7.0a0",
+    "xorg-libxrender >=0.9.13,<0.10.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793235593000,
+  "size": 34792,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xorg-libxcursor-1.2.3-h7cc23a3_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xorg-libxcursor-1.2.3-h7cc23a3_1",
+  "files": [
+    "include/X11/Xcursor/Xcursor.h",
+    "lib/libXcursor.so",
+    "lib/libXcursor.so.1",
+    "lib/libXcursor.so.1.0.2",
+    "lib/pkgconfig/xcursor.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/X11/Xcursor/Xcursor.h",
+        "path_type": "hardlink",
+        "sha256": "6b307133f99c0867f657464ea1c4d968b5c110b8df5399ff5bc7f717487876e7",
+        "size_in_bytes": 13200,
+        "sha256_in_prefix": "6b307133f99c0867f657464ea1c4d968b5c110b8df5399ff5bc7f717487876e7"
+      },
+      {
+        "_path": "lib/libXcursor.so",
+        "path_type": "softlink",
+        "sha256": "6ca5c40088e5ff746ffccf1d91d3064ff1204f09f2ad71ee11b9a2209da5673d",
+        "size_in_bytes": 59192
+      },
+      {
+        "_path": "lib/libXcursor.so.1",
+        "path_type": "softlink",
+        "sha256": "6ca5c40088e5ff746ffccf1d91d3064ff1204f09f2ad71ee11b9a2209da5673d",
+        "size_in_bytes": 59192
+      },
+      {
+        "_path": "lib/libXcursor.so.1.0.2",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xorg-libxcursor_1793235474026/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "6ca5c40088e5ff746ffccf1d91d3064ff1204f09f2ad71ee11b9a2209da5673d",
+        "size_in_bytes": 59192,
+        "sha256_in_prefix": "da010cf922ade07742a91798011b47d681a586593b6cbba7857038871a82b9a9"
+      },
+      {
+        "_path": "lib/pkgconfig/xcursor.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xorg-libxcursor_1793235474026/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "bffb4ebc3ce764a6d86593dff32f715b681b555c0f29493e2c4051548e21dbcc",
+        "size_in_bytes": 810,
+        "sha256_in_prefix": "2e320669d0ce83e0ee33928c269635d9743fe99b90a9252d13e4790fd2aa13af"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xorg-libxcursor-1.2.3-h7cc23a3_1",
+    "type": 1
+  }
+}

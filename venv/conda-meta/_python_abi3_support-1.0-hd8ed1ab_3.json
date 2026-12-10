@@ -1,0 +1,34 @@
+{
+  "name": "_python_abi3_support",
+  "version": "1.0",
+  "build": "hd8ed1ab_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "_python_abi3_support-1.0-hd8ed1ab_3.conda",
+  "md5": "3845f3d75991bae0fb90884662f4327c",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda",
+  "sha256": "2a7204314663eeda5dec482a956f0e2eaf289bd5b9953eaaaad0e81aa64638f2",
+  "depends": [
+    "cpython",
+    "python-gil"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "MIT",
+  "package_type": "noarch_generic",
+  "timestamp": 1784221492000,
+  "size": 8144,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/_python_abi3_support-1.0-hd8ed1ab_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/_python_abi3_support-1.0-hd8ed1ab_3",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/_python_abi3_support-1.0-hd8ed1ab_3",
+    "type": 1
+  }
+}

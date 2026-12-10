@@ -1,0 +1,51 @@
+{
+  "name": "libexpat",
+  "version": "2.11.0",
+  "build": "hd2095e1_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libexpat-2.11.0-hd2095e1_0.conda",
+  "md5": "47c5c4a042f288a54654ebe79bafd1b3",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda",
+  "sha256": "f81a13d80aa62aa6cba1ab54cce5262eea4f2a05979a0c35d0fe979f0ea94600",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [
+    "expat 2.11.0.*"
+  ],
+  "license": "MIT",
+  "timestamp": 1795647413000,
+  "size": 83976,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libexpat-2.11.0-hd2095e1_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libexpat-2.11.0-hd2095e1_0",
+  "files": [
+    "lib/libexpat.so.1",
+    "lib/libexpat.so.1.14.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libexpat.so.1",
+        "path_type": "softlink",
+        "sha256": "438a67ea786bd00d7fbf69e6a9cc53a5e4b64670bbfc8e63d8a8a115171e0433",
+        "size_in_bytes": 213152
+      },
+      {
+        "_path": "lib/libexpat.so.1.14.0",
+        "path_type": "hardlink",
+        "sha256": "438a67ea786bd00d7fbf69e6a9cc53a5e4b64670bbfc8e63d8a8a115171e0433",
+        "size_in_bytes": 213152,
+        "sha256_in_prefix": "438a67ea786bd00d7fbf69e6a9cc53a5e4b64670bbfc8e63d8a8a115171e0433"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libexpat-2.11.0-hd2095e1_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "name": "pandocfilters",
+  "version": "1.5.1",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "pandocfilters-1.5.1-pyh5ded981_0.conda",
+  "md5": "1e8073dc7a11d5041a4c2bd60054bebc",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/pandocfilters-1.5.1-pyh5ded981_0.conda",
+  "sha256": "0bcb2b55dd6d6d7c50e3f522dd0139a689a76f857afaee1a1cc7f6fce73dca3e",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1790829434000,
+  "size": 15513,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/pandocfilters-1.5.1-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/pandocfilters-1.5.1-pyh5ded981_0",
+  "files": [
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/RECORD",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/WHEEL",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/pandocfilters-1.5.1.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/pandocfilters.py",
+    "lib/python3.11/site-packages/__pycache__/pandocfilters.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "3c554a5805756ae5df1215b84b6c13fab7cd20b2f407d074be8f3a927292a6d5",
+        "size_in_bytes": 9175,
+        "sha256_in_prefix": "3c554a5805756ae5df1215b84b6c13fab7cd20b2f407d074be8f3a927292a6d5"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "6ad7ad0998a28964d71ef21dfde87cf476dc5c35fc70afb952b075f972f0603f",
+        "size_in_bytes": 840,
+        "sha256_in_prefix": "6ad7ad0998a28964d71ef21dfde87cf476dc5c35fc70afb952b075f972f0603f"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "e1805f098347e3094ba6fde9cead616c4b8895703858969b28b16ead9ede4cbd",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "e1805f098347e3094ba6fde9cead616c4b8895703858969b28b16ead9ede4cbd"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "bdc17a794ce2a69c4184efb68576993fcea8a1cd5c04228248562353a5475c58",
+        "size_in_bytes": 124,
+        "sha256_in_prefix": "bdc17a794ce2a69c4184efb68576993fcea8a1cd5c04228248562353a5475c58"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "56766ce9972a533fcf67330f1abbeb414e153c7e58c27dc54441bc0fafa81492",
+        "size_in_bytes": 1496,
+        "sha256_in_prefix": "56766ce9972a533fcf67330f1abbeb414e153c7e58c27dc54441bc0fafa81492"
+      },
+      {
+        "_path": "site-packages/pandocfilters-1.5.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "87b8354e84563a696aadf8c4117127025462b410050e8abc988fab34e09263ff",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "87b8354e84563a696aadf8c4117127025462b410050e8abc988fab34e09263ff"
+      },
+      {
+        "_path": "site-packages/pandocfilters.py",
+        "path_type": "hardlink",
+        "sha256": "76a0d3fe5224b213f26d80974193675cab97aec081c775fc228f4dcd9bdcf026",
+        "size_in_bytes": 9070,
+        "sha256_in_prefix": "76a0d3fe5224b213f26d80974193675cab97aec081c775fc228f4dcd9bdcf026"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/__pycache__/pandocfilters.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13807
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/pandocfilters-1.5.1-pyh5ded981_0",
+    "type": 1
+  }
+}

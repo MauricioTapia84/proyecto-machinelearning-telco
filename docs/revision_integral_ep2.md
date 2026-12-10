@@ -40,6 +40,19 @@ La documentación de defensa y presentación fue actualizada para reflejar esta 
 
 La matriz vigente del modelo reducido es `[[733, 302], [64, 310]]`. El test tiene 374 casos churn. Estas métricas son descriptivas del split actual y no prueban impacto causal de una campaña.
 
+## Sensibilidad al balanceo 1:1
+
+Se añadió una comparación entre el balanceo por pesos sobre el train completo y un submuestreo real 1:1 sin pesos. El experimento 1:1 conserva 1.486 casos reales de permanencia y 1.486 casos reales de churn, y descarta temporalmente 2.645 permanencias; no usa SMOTE ni crea filas sintéticas.
+
+| Estrategia | Recall CV | Precision CV | F1 CV | ROC-AUC CV | Recall test | Precision test | F1 test | ROC-AUC test |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pesos balanceados, train completo | 80.69% | 49.82% | 61.58% | 84.32% | 82.89% | 50.65% | 62.88% | 85.13% |
+| Muestreo real 1:1 sin pesos | 79.47% | 73.80% | 76.51% | 83.94% | 81.55% | 50.50% | 62.37% | 85.17% |
+
+En test, el muestreo 1:1 genera la matriz `[[736, 299], [69, 305]]`: detecta 305 de 374 abandonos reales. El modelo canónico detecta 310 y omite 64.
+
+Los resultados son cercanos en test, pero el 1:1 reduce Recall CV en 1.22 puntos y elimina una proporción relevante de observaciones reales. Por ello se mantiene `class_weight='balanced'` sin SMOTE como balanceo canónico y el submuestreo 1:1 queda registrado solo como análisis de sensibilidad, no como configuración de producción.
+
 ## Reglas para no romper la coherencia
 
 1. Regenerar primero los CSV transformados con `python scripts\generate_split.py`.

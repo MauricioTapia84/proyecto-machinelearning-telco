@@ -1,0 +1,5 @@
+#ifndef QT_QTQUICKCONTROLS2NATIVE_MODULE_H
+#define QT_QTQUICKCONTROLS2NATIVE_MODULE_H
+#include <QtQuickControls2Native/QtQuickControls2NativeDepends>
+#include <QtQuickControls2Native/qtquickcontrols2nativeversion.h>
+#endif

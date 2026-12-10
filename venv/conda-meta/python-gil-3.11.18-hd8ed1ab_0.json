@@ -1,0 +1,34 @@
+{
+  "name": "python-gil",
+  "version": "3.11.18",
+  "build": "hd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "python-gil-3.11.18-hd8ed1ab_0.conda",
+  "md5": "d0500cde201e09916c37a251ffe22d4c",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/python-gil-3.11.18-hd8ed1ab_0.conda",
+  "sha256": "cfbeb686e372396c689584afe514355bed66cf4ebc5462ab3470f3b207a199e5",
+  "depends": [
+    "cpython 3.11.18.*",
+    "python_abi * *_cp311"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "Python-2.0",
+  "package_type": "noarch_generic",
+  "timestamp": 1793014366000,
+  "size": 49169,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/python-gil-3.11.18-hd8ed1ab_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/python-gil-3.11.18-hd8ed1ab_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/python-gil-3.11.18-hd8ed1ab_0",
+    "type": 1
+  }
+}

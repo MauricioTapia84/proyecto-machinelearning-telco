@@ -1,0 +1,85 @@
+{
+  "name": "xorg-libxi",
+  "version": "1.8.4",
+  "build": "h7cc23a3_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xorg-libxi-1.8.4-h7cc23a3_0.conda",
+  "md5": "4ae02f09591c09bbe61a2b675d799ce5",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xorg-libxi-1.8.4-h7cc23a3_0.conda",
+  "sha256": "bb12543188be23b6e16e478d8b550d4e60bb52dc9c6f0667a5c865ceb3e7a881",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "xorg-libx11 >=1.8.13,<2.0a0",
+    "xorg-libxext >=1.3.7,<2.0a0",
+    "xorg-libxfixes >=6.0.2,<7.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1792543111000,
+  "size": 49659,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xorg-libxi-1.8.4-h7cc23a3_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xorg-libxi-1.8.4-h7cc23a3_0",
+  "files": [
+    "include/X11/extensions/XInput.h",
+    "include/X11/extensions/XInput2.h",
+    "lib/libXi.so",
+    "lib/libXi.so.6",
+    "lib/libXi.so.6.1.0",
+    "lib/pkgconfig/xi.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/X11/extensions/XInput.h",
+        "path_type": "hardlink",
+        "sha256": "af66f74abf4616dbd87da1e280ee87e087d1b14e20ac03edab545ced83145e86",
+        "size_in_bytes": 35918,
+        "sha256_in_prefix": "af66f74abf4616dbd87da1e280ee87e087d1b14e20ac03edab545ced83145e86"
+      },
+      {
+        "_path": "include/X11/extensions/XInput2.h",
+        "path_type": "hardlink",
+        "sha256": "6a59537d463493d6aa191d504af2aed8bf196735b2c4950f9e31446e006ece1d",
+        "size_in_bytes": 21969,
+        "sha256_in_prefix": "6a59537d463493d6aa191d504af2aed8bf196735b2c4950f9e31446e006ece1d"
+      },
+      {
+        "_path": "lib/libXi.so",
+        "path_type": "softlink",
+        "sha256": "aca5071e66e1ad1f87af80e1ea3fdfc830f77eb41101112f7087745db56a8a0d",
+        "size_in_bytes": 85560
+      },
+      {
+        "_path": "lib/libXi.so.6",
+        "path_type": "softlink",
+        "sha256": "aca5071e66e1ad1f87af80e1ea3fdfc830f77eb41101112f7087745db56a8a0d",
+        "size_in_bytes": 85560
+      },
+      {
+        "_path": "lib/libXi.so.6.1.0",
+        "path_type": "hardlink",
+        "sha256": "aca5071e66e1ad1f87af80e1ea3fdfc830f77eb41101112f7087745db56a8a0d",
+        "size_in_bytes": 85560,
+        "sha256_in_prefix": "aca5071e66e1ad1f87af80e1ea3fdfc830f77eb41101112f7087745db56a8a0d"
+      },
+      {
+        "_path": "lib/pkgconfig/xi.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xorg-libxi_1792542978207/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "80d841bab14b1ac450721f7c54488b2e9a3ae17984527fe1e964c47f07daaa78",
+        "size_in_bytes": 506,
+        "sha256_in_prefix": "cdfc87089e81e174d9dd16a7c54388c99e94b991316901074ff998181f74fe44"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xorg-libxi-1.8.4-h7cc23a3_0",
+    "type": 1
+  }
+}

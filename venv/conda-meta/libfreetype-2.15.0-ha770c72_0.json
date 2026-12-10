@@ -1,0 +1,31 @@
+{
+  "name": "libfreetype",
+  "version": "2.15.0",
+  "build": "ha770c72_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libfreetype-2.15.0-ha770c72_0.conda",
+  "md5": "21c9cdb6ae69670a5a5066255af07a65",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda",
+  "sha256": "e57e404fda60d34374eb7c7bce217af9d42c54c4cccfc7b37efceffa15bb8794",
+  "depends": [
+    "libfreetype6 >=2.15.0"
+  ],
+  "constrains": [],
+  "license": "GPL-2.0-only OR FTL",
+  "timestamp": 1796236517000,
+  "size": 8686,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libfreetype-2.15.0-ha770c72_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libfreetype-2.15.0-ha770c72_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libfreetype-2.15.0-ha770c72_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "matplotlib",
+  "version": "3.11.2",
+  "build": "py311h38be061_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "matplotlib-3.11.2-py311h38be061_2.conda",
+  "md5": "eeb610fb941ac9fa4b473e84b3703955",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/matplotlib-3.11.2-py311h38be061_2.conda",
+  "sha256": "c51cdbb854547bddd77ff38c7f09434f0e513289c8ed2f82c2fe4a6cdae398c7",
+  "depends": [
+    "matplotlib-base >=3.11.2,<3.11.3.0a0",
+    "pyside6 >=6.7.2",
+    "python >=3.11,<3.12.0a0",
+    "python_abi 3.11.* *_cp311",
+    "tornado >=5"
+  ],
+  "constrains": [],
+  "license": "PSF-2.0",
+  "timestamp": 1796824503000,
+  "size": 15127,
+  "requested_spec": "matplotlib=3.11.2",
+  "package_tarball_full_path": "/opt/conda/pkgs/matplotlib-3.11.2-py311h38be061_2.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/matplotlib-3.11.2-py311h38be061_2",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/matplotlib-3.11.2-py311h38be061_2",
+    "type": 1
+  },
+  "requested_specs": [
+    "matplotlib=3.11.2"
+  ]
+}

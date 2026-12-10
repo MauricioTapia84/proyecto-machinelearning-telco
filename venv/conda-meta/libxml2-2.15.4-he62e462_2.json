@@ -1,0 +1,59 @@
+{
+  "name": "libxml2",
+  "version": "2.15.4",
+  "build": "he62e462_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libxml2-2.15.4-he62e462_2.conda",
+  "md5": "33b6d99de3851b7546770c55683efb19",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libxml2-2.15.4-he62e462_2.conda",
+  "sha256": "e1984aba9fc49279cc458bb9871f89f2a8dec244bcb2db3e33a71bf079907ec4",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "icu >=79.1,<80.0a0",
+    "libgcc >=15",
+    "libiconv >=1.18,<2.0a0",
+    "liblzma >=5.8.3,<6.0a0",
+    "libxml2-16 2.15.4 h8e18bcb_2",
+    "libzlib >=1.3.2,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795745997000,
+  "size": 46692,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libxml2-2.15.4-he62e462_2.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libxml2-2.15.4-he62e462_2",
+  "files": [
+    "bin/xmlcatalog",
+    "bin/xmllint"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/xmlcatalog",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxml2-split_1795745846350/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "12048c83eefa4c7aadd80656b3e10eb3610113e66865160f795e254a1ec3c7ec",
+        "size_in_bytes": 26056,
+        "sha256_in_prefix": "fe594efe3ec83e03d99c85ffcea5eeb4a09495e2f1f0e348e4625e2ccf230c17"
+      },
+      {
+        "_path": "bin/xmllint",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libxml2-split_1795745846350/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "f09e8812ff3d26af563e4e96897b9239e33a688d7950f55af7b29e317f9a8f2b",
+        "size_in_bytes": 96712,
+        "sha256_in_prefix": "96ad41b022ad52e091eddc4c16c66e8340c9ecea116103b0cc6511076ce1dbf5"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libxml2-2.15.4-he62e462_2",
+    "type": 1
+  }
+}

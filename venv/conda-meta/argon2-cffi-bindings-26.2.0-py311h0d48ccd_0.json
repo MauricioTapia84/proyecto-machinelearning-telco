@@ -1,0 +1,117 @@
+{
+  "name": "argon2-cffi-bindings",
+  "version": "26.2.0",
+  "build": "py311h0d48ccd_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "argon2-cffi-bindings-26.2.0-py311h0d48ccd_0.conda",
+  "md5": "962ebefb9c98c4a28402b878f24a575a",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/argon2-cffi-bindings-26.2.0-py311h0d48ccd_0.conda",
+  "sha256": "7c425fba5c82cbfd1f9c8312f2b1a6fdd8188063494df89bb58263ba3fc46ae9",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "cffi >=1.0.1",
+    "libgcc >=15",
+    "python >=3.11,<3.12.0a0",
+    "python_abi 3.11.* *_cp311"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795293352000,
+  "size": 33925,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/argon2-cffi-bindings-26.2.0-py311h0d48ccd_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/argon2-cffi-bindings-26.2.0-py311h0d48ccd_0",
+  "files": [
+    "lib/python3.11/site-packages/_argon2_cffi_bindings/__init__.py",
+    "lib/python3.11/site-packages/_argon2_cffi_bindings/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/_argon2_cffi_bindings/_ffi.abi3.so",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/licenses/LICENSE"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/_argon2_cffi_bindings/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6fa0daebf442b0c5ca6c0f50cb32a6786aa6f5c6228e6b64009a8d395d95e746",
+        "size_in_bytes": 86,
+        "sha256_in_prefix": "6fa0daebf442b0c5ca6c0f50cb32a6786aa6f5c6228e6b64009a8d395d95e746"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/_argon2_cffi_bindings/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "93a8513afeaa9214263b4ed0b627928efb36103595860cee27b5961e940fcc4d",
+        "size_in_bytes": 275,
+        "sha256_in_prefix": "93a8513afeaa9214263b4ed0b627928efb36103595860cee27b5961e940fcc4d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/_argon2_cffi_bindings/_ffi.abi3.so",
+        "path_type": "hardlink",
+        "sha256": "3db673caaeea56469e37e237e53245f5118e8354c6fde23d45e27b03b1c0b14f",
+        "size_in_bytes": 55544,
+        "sha256_in_prefix": "3db673caaeea56469e37e237e53245f5118e8354c6fde23d45e27b03b1c0b14f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "9bc984ae9b2b02528db1becdcda8f9d4c54d834b9efdb92f5d9cf4047552b37e",
+        "size_in_bytes": 7634,
+        "sha256_in_prefix": "9bc984ae9b2b02528db1becdcda8f9d4c54d834b9efdb92f5d9cf4047552b37e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "c1734ea437215315706e34012014d99a420cf13dbbffade121617de4660b4db4",
+        "size_in_bytes": 922,
+        "sha256_in_prefix": "c1734ea437215315706e34012014d99a420cf13dbbffade121617de4660b4db4"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "f6f40c1652622ad7b5b9e431093014cd9a88cac484c1f868180fd4a2f4174bf2",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "f6f40c1652622ad7b5b9e431093014cd9a88cac484c1f868180fd4a2f4174bf2"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "3292d37dcd21467b9d78e1fc958880a079d8d6185387491e4e9881480d6ce34c",
+        "size_in_bytes": 116,
+        "sha256_in_prefix": "3292d37dcd21467b9d78e1fc958880a079d8d6185387491e4e9881480d6ce34c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/argon2_cffi_bindings-26.2.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "88707653d5414f2242d597302a769565107ac139817b8ca321b3928cc1346c50",
+        "size_in_bytes": 1124,
+        "sha256_in_prefix": "88707653d5414f2242d597302a769565107ac139817b8ca321b3928cc1346c50"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/argon2-cffi-bindings-26.2.0-py311h0d48ccd_0",
+    "type": 1
+  }
+}

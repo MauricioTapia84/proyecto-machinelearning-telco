@@ -1,0 +1,83 @@
+{
+  "name": "xcb-util-keysyms",
+  "version": "0.4.1",
+  "build": "hb83e432_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xcb-util-keysyms-0.4.1-hb83e432_1.conda",
+  "md5": "c48e315bf6b77c0f50c6923378b8184b",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xcb-util-keysyms-0.4.1-hb83e432_1.conda",
+  "sha256": "09e59b552cfd28caa2295b1f02f48ba179252380a3cfa3e1011e0d15bd6722b6",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libxcb >=1.17.0,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796805706000,
+  "size": 15535,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xcb-util-keysyms-0.4.1-hb83e432_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xcb-util-keysyms-0.4.1-hb83e432_1",
+  "files": [
+    "include/xcb/xcb_keysyms.h",
+    "lib/libxcb-keysyms.a",
+    "lib/libxcb-keysyms.so",
+    "lib/libxcb-keysyms.so.1",
+    "lib/libxcb-keysyms.so.1.0.0",
+    "lib/pkgconfig/xcb-keysyms.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/xcb_keysyms.h",
+        "path_type": "hardlink",
+        "sha256": "1424d52012da8ce66d2868307b48815078feb3a152ccffbbf7e855562b85fb8a",
+        "size_in_bytes": 2082,
+        "sha256_in_prefix": "1424d52012da8ce66d2868307b48815078feb3a152ccffbbf7e855562b85fb8a"
+      },
+      {
+        "_path": "lib/libxcb-keysyms.a",
+        "path_type": "hardlink",
+        "sha256": "9c4c03f815e764c5592e64cc32d341e6ba863d2a011956773cf1471914de2691",
+        "size_in_bytes": 15612,
+        "sha256_in_prefix": "9c4c03f815e764c5592e64cc32d341e6ba863d2a011956773cf1471914de2691"
+      },
+      {
+        "_path": "lib/libxcb-keysyms.so",
+        "path_type": "softlink",
+        "sha256": "2a3b6d8b58238b1c27366872591d139885abe545aad13571c925256881769182",
+        "size_in_bytes": 16184
+      },
+      {
+        "_path": "lib/libxcb-keysyms.so.1",
+        "path_type": "softlink",
+        "sha256": "2a3b6d8b58238b1c27366872591d139885abe545aad13571c925256881769182",
+        "size_in_bytes": 16184
+      },
+      {
+        "_path": "lib/libxcb-keysyms.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "2a3b6d8b58238b1c27366872591d139885abe545aad13571c925256881769182",
+        "size_in_bytes": 16184,
+        "sha256_in_prefix": "2a3b6d8b58238b1c27366872591d139885abe545aad13571c925256881769182"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-keysyms.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util-keysyms_1796805637492/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ba841eba445002498b4f860859bb5c646413f110211f6aae70f27feebe4ff8be",
+        "size_in_bytes": 478,
+        "sha256_in_prefix": "2e1bf0d5067ad26ed3c1bf5eb8c368b76932e6c90306f160ef78af4232301064"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xcb-util-keysyms-0.4.1-hb83e432_1",
+    "type": 1
+  }
+}

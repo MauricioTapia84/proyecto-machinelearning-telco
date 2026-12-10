@@ -1,0 +1,70 @@
+{
+  "name": "libllvm23",
+  "version": "23.1.7",
+  "build": "h1f54d52_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libllvm23-23.1.7-h1f54d52_0.conda",
+  "md5": "ff6e97fef39a91f074100a895a312e44",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libllvm23-23.1.7-h1f54d52_0.conda",
+  "sha256": "6c7244d99465f1591697277273c606da8de77fded803fa2619d4c373aa707068",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libstdcxx >=15",
+    "libxml2",
+    "libxml2-16 >=2.15.4",
+    "libzlib >=1.3.2,<2.0a0",
+    "zstd >=1.6.0,<1.7.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "timestamp": 1796195780000,
+  "size": 45089326,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libllvm23-23.1.7-h1f54d52_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libllvm23-23.1.7-h1f54d52_0",
+  "files": [
+    "lib/libLLVM-23.so",
+    "lib/libLLVM.so.23.1",
+    "lib/libLTO.so.23.1",
+    "lib/libRemarks.so.23.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libLLVM-23.so",
+        "path_type": "softlink",
+        "sha256": "af373e18cb2d19d6610f4eef2ed97eb2b0022bd6cdccbf8ffa3a202430f96b5d",
+        "size_in_bytes": 197091120
+      },
+      {
+        "_path": "lib/libLLVM.so.23.1",
+        "path_type": "hardlink",
+        "sha256": "af373e18cb2d19d6610f4eef2ed97eb2b0022bd6cdccbf8ffa3a202430f96b5d",
+        "size_in_bytes": 197091120,
+        "sha256_in_prefix": "af373e18cb2d19d6610f4eef2ed97eb2b0022bd6cdccbf8ffa3a202430f96b5d"
+      },
+      {
+        "_path": "lib/libLTO.so.23.1",
+        "path_type": "hardlink",
+        "sha256": "e6a80027bc5cc8b3cb4c2f7e7602e57591953f8469771a48c987876ef28ea471",
+        "size_in_bytes": 113480,
+        "sha256_in_prefix": "e6a80027bc5cc8b3cb4c2f7e7602e57591953f8469771a48c987876ef28ea471"
+      },
+      {
+        "_path": "lib/libRemarks.so.23.1",
+        "path_type": "hardlink",
+        "sha256": "6103d715c5d83b9b7f4019fba8e4e5131f6055fc9089e41b8c8bcccb23b03626",
+        "size_in_bytes": 14952,
+        "sha256_in_prefix": "6103d715c5d83b9b7f4019fba8e4e5131f6055fc9089e41b8c8bcccb23b03626"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libllvm23-23.1.7-h1f54d52_0",
+    "type": 1
+  }
+}

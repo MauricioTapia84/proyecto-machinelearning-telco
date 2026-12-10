@@ -1,0 +1,8 @@
+#ifndef QT_QTQMLDESIGNSUPPORT_MODULE_H
+#define QT_QTQMLDESIGNSUPPORT_MODULE_H
+#include <QtQmlDesignSupport/QtQmlDesignSupportDepends>
+#include <QtQmlDesignSupport/qabstractobjectregistryref.h>
+#include <QtQmlDesignSupport/qmultiobjectregistryref.h>
+#include <QtQmlDesignSupport/qobjectregistryref.h>
+#include <QtQmlDesignSupport/qtqmldesignsupportversion.h>
+#endif

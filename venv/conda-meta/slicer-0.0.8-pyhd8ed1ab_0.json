@@ -1,0 +1,169 @@
+{
+  "name": "slicer",
+  "version": "0.0.8",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "slicer-0.0.8-pyhd8ed1ab_0.conda",
+  "md5": "f6f75ceccf92ddb21665b03cfbfa7800",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/slicer-0.0.8-pyhd8ed1ab_0.conda",
+  "sha256": "915b33075b7aa0c9f339038e2747394e949c34035f74104530a643f895ace621",
+  "depends": [
+    "python >=3.6"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1710029264000,
+  "size": 19955,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/slicer-0.0.8-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/slicer-0.0.8-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/LICENSE",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/METADATA",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/RECORD",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/WHEEL",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/slicer-0.0.8.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/slicer/__init__.py",
+    "lib/python3.11/site-packages/slicer/slicer.py",
+    "lib/python3.11/site-packages/slicer/slicer_internal.py",
+    "lib/python3.11/site-packages/slicer/test_slicer.py",
+    "lib/python3.11/site-packages/slicer/utils_testing.py",
+    "lib/python3.11/site-packages/slicer/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/slicer/__pycache__/slicer.cpython-311.pyc",
+    "lib/python3.11/site-packages/slicer/__pycache__/slicer_internal.cpython-311.pyc",
+    "lib/python3.11/site-packages/slicer/__pycache__/test_slicer.cpython-311.pyc",
+    "lib/python3.11/site-packages/slicer/__pycache__/utils_testing.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "dbc9b3974585925d193a320c798c9e8a70f9d6808cffd784c7e2c5dcf8f5bf72",
+        "size_in_bytes": 1106,
+        "sha256_in_prefix": "dbc9b3974585925d193a320c798c9e8a70f9d6808cffd784c7e2c5dcf8f5bf72"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "bfd8f656f5506f54774311e936f97cf3f9d91502aee9e6b90bc6e9657668d0bf",
+        "size_in_bytes": 3837,
+        "sha256_in_prefix": "bfd8f656f5506f54774311e936f97cf3f9d91502aee9e6b90bc6e9657668d0bf"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "daf5401c551d932ad63dab2741c300f9d99f3128780f5cc0af04a5e510453dc4",
+        "size_in_bytes": 1295,
+        "sha256_in_prefix": "daf5401c551d932ad63dab2741c300f9d99f3128780f5cc0af04a5e510453dc4"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "a2241587fe4f9d033413780f762cf4f5608d9b08870cc6867abfde96a0777283",
+        "size_in_bytes": 92,
+        "sha256_in_prefix": "a2241587fe4f9d033413780f762cf4f5608d9b08870cc6867abfde96a0777283"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b62e634b093ec69dc9c41a00716eda673c4bf769596953599b95e1db3413f079",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "b62e634b093ec69dc9c41a00716eda673c4bf769596953599b95e1db3413f079"
+      },
+      {
+        "_path": "site-packages/slicer-0.0.8.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "b672d1e7d21f6e1eeaec1fc36b090790fb0b70dd94190ba5ec1b2c414311fb94",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "b672d1e7d21f6e1eeaec1fc36b090790fb0b70dd94190ba5ec1b2c414311fb94"
+      },
+      {
+        "_path": "site-packages/slicer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "28093f927a433df20e7e88e21c6bcf6c5a50e4869c3e8bcf1596bb9edc9b095a",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "28093f927a433df20e7e88e21c6bcf6c5a50e4869c3e8bcf1596bb9edc9b095a"
+      },
+      {
+        "_path": "site-packages/slicer/slicer.py",
+        "path_type": "hardlink",
+        "sha256": "7648c6d10b2a52809b15f701d48d9da90ffba19a13daceaf7df5a834be4a3008",
+        "size_in_bytes": 8959,
+        "sha256_in_prefix": "7648c6d10b2a52809b15f701d48d9da90ffba19a13daceaf7df5a834be4a3008"
+      },
+      {
+        "_path": "site-packages/slicer/slicer_internal.py",
+        "path_type": "hardlink",
+        "sha256": "4e4a551813ebbab8fc2f598837871a066cb29ad6044f302d139967856762baa4",
+        "size_in_bytes": 21803,
+        "sha256_in_prefix": "4e4a551813ebbab8fc2f598837871a066cb29ad6044f302d139967856762baa4"
+      },
+      {
+        "_path": "site-packages/slicer/test_slicer.py",
+        "path_type": "hardlink",
+        "sha256": "36fd8cbe11e6183d9c7eb3cf67acc3f78a244537d2ff32fc36e7606afd70aec6",
+        "size_in_bytes": 14305,
+        "sha256_in_prefix": "36fd8cbe11e6183d9c7eb3cf67acc3f78a244537d2ff32fc36e7606afd70aec6"
+      },
+      {
+        "_path": "site-packages/slicer/utils_testing.py",
+        "path_type": "hardlink",
+        "sha256": "3e1e03abc1efd0f13eeb05f0cb581f4665d57f9ac3788ddda389e3dd9236163e",
+        "size_in_bytes": 1694,
+        "sha256_in_prefix": "3e1e03abc1efd0f13eeb05f0cb581f4665d57f9ac3788ddda389e3dd9236163e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/slicer/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 325
+      },
+      {
+        "_path": "lib/python3.11/site-packages/slicer/__pycache__/slicer.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11838
+      },
+      {
+        "_path": "lib/python3.11/site-packages/slicer/__pycache__/slicer_internal.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33173
+      },
+      {
+        "_path": "lib/python3.11/site-packages/slicer/__pycache__/test_slicer.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26905
+      },
+      {
+        "_path": "lib/python3.11/site-packages/slicer/__pycache__/utils_testing.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4006
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/slicer-0.0.8-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

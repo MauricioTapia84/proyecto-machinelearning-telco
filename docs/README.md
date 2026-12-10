@@ -31,3 +31,9 @@ El flujo canónico parte de `data/processed/`, usa solo train para selección y 
 La decisión de transformación depende de la distribución: Yeo-Johnson para `TotalCharges`, `StandardScaler` para numéricas que necesitan escala comparable y One-Hot Encoding para categorías nominales. La selección deja 10 columnas transformadas mediante filtro de correlación y `SequentialFeatureSelector`. `LogisticRegression` balanceada es el estimador canónico de screening; `LinearRegression` solo permanece como opción explícita de compatibilidad.
 
 La conclusión vigente es que el SVM lineal balanceado conserva Recall, Precision, F1 y Accuracy del modelo completo en el test actual, con una pérdida de 0,0028 en ROC-AUC. Esto respalda simplificar la representación, pero no prueba causalidad, rentabilidad ni validez fuera de la cohorte observada.
+
+## Sensibilidad de balanceo 1:1
+
+Se evaluó además un submuestreo real 1:1 sin SMOTE ni duplicación: 1.486 abandonos y 1.486 permanencias del train. Frente al train completo con `class_weight='balanced'`, el 1:1 obtuvo Recall CV 79.47% frente a 80.69% y se mantuvo muy cercano en test: Recall 81.55% frente a 82.89%, Precision 50.50% frente a 50.65%, F1 62.37% frente a 62.88% y ROC-AUC 85.17% frente a 85.13%.
+
+El muestreo 1:1 descartó 2.645 casos reales de permanencia y mostró una matriz test `[[736, 299], [69, 305]]`. No se adopta como estrategia canónica porque pierde Recall CV y reduce la cantidad de información disponible sin una mejora clara en test.

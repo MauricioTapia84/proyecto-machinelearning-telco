@@ -1,0 +1,82 @@
+{
+  "name": "yaml",
+  "version": "0.2.7",
+  "build": "hebe6cf0_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "yaml-0.2.7-hebe6cf0_0.conda",
+  "md5": "5023d532a3077306e516472a5906bf33",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/yaml-0.2.7-hebe6cf0_0.conda",
+  "sha256": "ddd9a2d5f0f792d3c030125a37ba5ce6e118277136b26f0f3a544956a069637a",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795512007000,
+  "size": 85688,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/yaml-0.2.7-hebe6cf0_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/yaml-0.2.7-hebe6cf0_0",
+  "files": [
+    "include/yaml.h",
+    "lib/libyaml-0.so.2",
+    "lib/libyaml-0.so.2.0.11",
+    "lib/libyaml.a",
+    "lib/libyaml.so",
+    "lib/pkgconfig/yaml-0.1.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/yaml.h",
+        "path_type": "hardlink",
+        "sha256": "d5393735cb0a7f3affe718f68906f382fa98697d902f19f28b36041f96715129",
+        "size_in_bytes": 55171,
+        "sha256_in_prefix": "d5393735cb0a7f3affe718f68906f382fa98697d902f19f28b36041f96715129"
+      },
+      {
+        "_path": "lib/libyaml-0.so.2",
+        "path_type": "softlink",
+        "sha256": "ad3468acd3742fb9746d9608b4b3a08923a59179eacfb0d3258d98d7fc7cadd4",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/libyaml-0.so.2.0.11",
+        "path_type": "hardlink",
+        "sha256": "ad3468acd3742fb9746d9608b4b3a08923a59179eacfb0d3258d98d7fc7cadd4",
+        "size_in_bytes": 132592,
+        "sha256_in_prefix": "ad3468acd3742fb9746d9608b4b3a08923a59179eacfb0d3258d98d7fc7cadd4"
+      },
+      {
+        "_path": "lib/libyaml.a",
+        "path_type": "hardlink",
+        "sha256": "e8ec759439a35f86ca8f270ff71db741c4181c4c844534d709827ff992dbaef2",
+        "size_in_bytes": 184038,
+        "sha256_in_prefix": "e8ec759439a35f86ca8f270ff71db741c4181c4c844534d709827ff992dbaef2"
+      },
+      {
+        "_path": "lib/libyaml.so",
+        "path_type": "softlink",
+        "sha256": "ad3468acd3742fb9746d9608b4b3a08923a59179eacfb0d3258d98d7fc7cadd4",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/pkgconfig/yaml-0.1.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_yaml_hebe6cf0_1795512007/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6ceb08e7f69a064c436ad3647b39f4099afb0412298e15c6acb611180e570d4a",
+        "size_in_bytes": 463,
+        "sha256_in_prefix": "f004196e30920c9615e5e4c549b73ab49afedcd0912b2c361152d42cf43226c5"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/yaml-0.2.7-hebe6cf0_0",
+    "type": 1
+  }
+}

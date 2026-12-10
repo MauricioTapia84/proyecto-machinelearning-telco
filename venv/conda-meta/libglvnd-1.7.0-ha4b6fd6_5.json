@@ -1,0 +1,48 @@
+{
+  "name": "libglvnd",
+  "version": "1.7.0",
+  "build": "ha4b6fd6_5",
+  "build_number": 5,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libglvnd-1.7.0-ha4b6fd6_5.conda",
+  "md5": "cfcf11edcfd4acf0094771a9c3b8587f",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libglvnd-1.7.0-ha4b6fd6_5.conda",
+  "sha256": "6eb77601a44b78c4631d886d54ef54f321c2bdc69fdefc4065a1e0491f030c76",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0"
+  ],
+  "constrains": [],
+  "license": "LicenseRef-libglvnd",
+  "timestamp": 1787310026000,
+  "size": 133827,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libglvnd-1.7.0-ha4b6fd6_5.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libglvnd-1.7.0-ha4b6fd6_5",
+  "files": [
+    "lib/libGLdispatch.so.0",
+    "lib/libGLdispatch.so.0.0.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libGLdispatch.so.0",
+        "path_type": "softlink",
+        "sha256": "fb9e08d6d6898b203ad5ea6cfb70ea7fee87495c2671d0fb6292fd116e27a6e7",
+        "size_in_bytes": 1030840
+      },
+      {
+        "_path": "lib/libGLdispatch.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "fb9e08d6d6898b203ad5ea6cfb70ea7fee87495c2671d0fb6292fd116e27a6e7",
+        "size_in_bytes": 1030840,
+        "sha256_in_prefix": "fb9e08d6d6898b203ad5ea6cfb70ea7fee87495c2671d0fb6292fd116e27a6e7"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libglvnd-1.7.0-ha4b6fd6_5",
+    "type": 1
+  }
+}

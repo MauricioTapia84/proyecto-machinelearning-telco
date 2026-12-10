@@ -16,6 +16,19 @@ Resultado vigente sobre test reservado:
 
 El test vigente tiene 1.409 filas y 374 abandonos reales. La matriz de confusión es `[[733, 302], [64, 310]]`: el modelo detectó 310 abandonos y omitió 64. Los 302 falsos positivos representan el costo operativo de priorizar Recall.
 
+### Evaluación comparativa del muestreo real 1:1
+
+Como análisis adicional de sensibilidad, se evaluó un submuestreo reproducible sin SMOTE ni duplicación: se conservaron los 1.486 casos reales de churn del train y se seleccionaron aleatoriamente 1.486 casos reales de permanencia, descartando temporalmente 2.645 permanencias. El experimento conserva un 1:1 entre clases y usa semilla fija.
+
+| Estrategia | Recall CV | Precision CV | F1 CV | ROC-AUC CV | Recall test | Precision test | F1 test | ROC-AUC test |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pesos balanceados, train completo | 80.69% | 49.82% | 61.58% | 84.32% | 82.89% | 50.65% | 62.88% | 85.13% |
+| Muestreo real 1:1 sin pesos | 79.47% | 73.80% | 76.51% | 83.94% | 81.55% | 50.50% | 62.37% | 85.17% |
+
+En test con umbral por defecto, el muestreo 1:1 obtuvo 305 verdaderos positivos, 299 falsos positivos, 69 falsos negativos y 736 verdaderos negativos. Frente al modelo canónico reducido, perdió 5 verdaderos positivos y omitió 3 abandonos adicionales.
+
+**Conclusión:** el muestreo 1:1 entrega resultados muy cercanos en test y una precision/F1 mayores dentro de su propia muestra balanceada por CV, pero reduce el Recall CV 1.22 puntos y descarta cerca del 47% de los casos de permanencia del train. Además, una sola submuestra aleatoria puede aumentar la sensibilidad a la semilla. Por estas razones no sustituye a `class_weight='balanced'` ni al artefacto canónico vigente.
+
 ## 2. Datos y calidad
 
 Se utiliza el dataset público Telco Customer Churn, con 7.043 registros, 19 predictores originales y `Churn` como objetivo binario. Hay 1.869 abandonos (26,54%). `TotalCharges` llegó como texto y contiene 11 espacios en blanco, asociados a `tenure = 0`. Se excluye `customerID` por ser un identificador. Se encontraron 22 perfiles repetidos ignorando el identificador; la deduplicación se aplica solo en train y no implica que los registros sean necesariamente la misma persona.

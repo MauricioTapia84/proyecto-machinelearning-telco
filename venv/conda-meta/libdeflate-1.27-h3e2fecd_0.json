@@ -1,0 +1,115 @@
+{
+  "name": "libdeflate",
+  "version": "1.27",
+  "build": "h3e2fecd_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libdeflate-1.27-h3e2fecd_0.conda",
+  "md5": "83129eef09ec1245f19c0a209e3b8709",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libdeflate-1.27-h3e2fecd_0.conda",
+  "sha256": "2763640874e9a6b17ab691c079aef9a1e2ad12a22b3239b8e9c16f84675d5575",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796123826000,
+  "size": 80774,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libdeflate-1.27-h3e2fecd_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libdeflate-1.27-h3e2fecd_0",
+  "files": [
+    "bin/libdeflate-gunzip",
+    "bin/libdeflate-gzip",
+    "include/libdeflate.h",
+    "lib/cmake/libdeflate/libdeflate-config-version.cmake",
+    "lib/cmake/libdeflate/libdeflate-config.cmake",
+    "lib/cmake/libdeflate/libdeflate-targets-release.cmake",
+    "lib/cmake/libdeflate/libdeflate-targets.cmake",
+    "lib/libdeflate.so",
+    "lib/libdeflate.so.0",
+    "lib/pkgconfig/libdeflate.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/libdeflate-gunzip",
+        "path_type": "hardlink",
+        "sha256": "58159139013ed743b4a1aee49816e8be86428075adb43054bbb4ea1dc20f6847",
+        "size_in_bytes": 30840,
+        "sha256_in_prefix": "58159139013ed743b4a1aee49816e8be86428075adb43054bbb4ea1dc20f6847"
+      },
+      {
+        "_path": "bin/libdeflate-gzip",
+        "path_type": "hardlink",
+        "sha256": "58159139013ed743b4a1aee49816e8be86428075adb43054bbb4ea1dc20f6847",
+        "size_in_bytes": 30840,
+        "sha256_in_prefix": "58159139013ed743b4a1aee49816e8be86428075adb43054bbb4ea1dc20f6847"
+      },
+      {
+        "_path": "include/libdeflate.h",
+        "path_type": "hardlink",
+        "sha256": "6111d9665ebd06cbb97a027d66b511cd790c702cde991a58ee4e5433c10259f5",
+        "size_in_bytes": 17883,
+        "sha256_in_prefix": "6111d9665ebd06cbb97a027d66b511cd790c702cde991a58ee4e5433c10259f5"
+      },
+      {
+        "_path": "lib/cmake/libdeflate/libdeflate-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "5dc53a8b0a9e4366530f00f939a95cdf1ee884b2106385f6ad771024ed07f261",
+        "size_in_bytes": 1860,
+        "sha256_in_prefix": "5dc53a8b0a9e4366530f00f939a95cdf1ee884b2106385f6ad771024ed07f261"
+      },
+      {
+        "_path": "lib/cmake/libdeflate/libdeflate-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "89d776266a833dc238b2b5455f2d4774dff1cf792e3d479bd4c2b2122ff8797f",
+        "size_in_bytes": 947,
+        "sha256_in_prefix": "89d776266a833dc238b2b5455f2d4774dff1cf792e3d479bd4c2b2122ff8797f"
+      },
+      {
+        "_path": "lib/cmake/libdeflate/libdeflate-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "ff1236ec47137965c796c6094b155964a45258fc1ab9fa3431ed1fff7056cac6",
+        "size_in_bytes": 920,
+        "sha256_in_prefix": "ff1236ec47137965c796c6094b155964a45258fc1ab9fa3431ed1fff7056cac6"
+      },
+      {
+        "_path": "lib/cmake/libdeflate/libdeflate-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "cc22770b629e5281396f8eba13be98838df0530e73b3c4f797201bafa598a1d2",
+        "size_in_bytes": 4229,
+        "sha256_in_prefix": "cc22770b629e5281396f8eba13be98838df0530e73b3c4f797201bafa598a1d2"
+      },
+      {
+        "_path": "lib/libdeflate.so",
+        "path_type": "softlink",
+        "sha256": "7aee4f65a4a0fe0b735dee2485e81c4705fd4baaa4ef3e0d9cf49033961a0642",
+        "size_in_bytes": 114872
+      },
+      {
+        "_path": "lib/libdeflate.so.0",
+        "path_type": "hardlink",
+        "sha256": "7aee4f65a4a0fe0b735dee2485e81c4705fd4baaa4ef3e0d9cf49033961a0642",
+        "size_in_bytes": 114872,
+        "sha256_in_prefix": "7aee4f65a4a0fe0b735dee2485e81c4705fd4baaa4ef3e0d9cf49033961a0642"
+      },
+      {
+        "_path": "lib/pkgconfig/libdeflate.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libdeflate_1796123729222/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6234119f066ae0f93849467efae2eb36e7dc7cae4aa97369fd4fb44a66c29ad7",
+        "size_in_bytes": 1011,
+        "sha256_in_prefix": "16c95652734dd7a06cc6c7186904be8c1ad01dacdb8f0514989b9f29888c20fb"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libdeflate-1.27-h3e2fecd_0",
+    "type": 1
+  }
+}

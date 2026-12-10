@@ -1,5 +1,12 @@
 # Changelog
 
+## 10 de diciembre de 2026
+
+- Se documentó la comparación entre el balanceo por pesos del train completo y un muestreo real 1:1 sin SMOTE ni duplicación.
+- El muestreo 1:1 conserva 1.486 permanencias y 1.486 abandonos del train, descarta 2.645 permanencias y alcanza 81.55% de Recall, 50.50% de Precision, 62.37% de F1 y 85.17% de ROC-AUC en test.
+- Se confirmó que el muestreo no supera de forma estable al flujo canónico: el Recall CV baja de 80.69% a 79.47% y el Recall test baja de 82.89% a 81.55%.
+- Se mantiene `class_weight='balanced'` sin SMOTE como configuración vigente y se registra el muestreo 1:1 como análisis de sensibilidad.
+
 ## Commits
 
 ### 15 de octubre de 2026

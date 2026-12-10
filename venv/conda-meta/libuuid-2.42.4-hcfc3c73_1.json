@@ -1,0 +1,76 @@
+{
+  "name": "libuuid",
+  "version": "2.42.4",
+  "build": "hcfc3c73_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libuuid-2.42.4-hcfc3c73_1.conda",
+  "md5": "d852293faea3c04a6e896b908b43aded",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda",
+  "sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793891599000,
+  "size": 36134,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libuuid-2.42.4-hcfc3c73_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libuuid-2.42.4-hcfc3c73_1",
+  "files": [
+    "include/uuid/uuid.h",
+    "lib/libuuid.so",
+    "lib/libuuid.so.1",
+    "lib/libuuid.so.1.3.0",
+    "lib/pkgconfig/uuid.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/uuid/uuid.h",
+        "path_type": "hardlink",
+        "sha256": "0f29b583df138cd9a123aa03498c8a049b71a1afcc0ff90a6dbaac44514385a4",
+        "size_in_bytes": 4331,
+        "sha256_in_prefix": "0f29b583df138cd9a123aa03498c8a049b71a1afcc0ff90a6dbaac44514385a4"
+      },
+      {
+        "_path": "lib/libuuid.so",
+        "path_type": "softlink",
+        "sha256": "750e88f751d08fef76df3cabb920bcc3b320171aaf6b037cd27ee0f35fdb43e8",
+        "size_in_bytes": 16
+      },
+      {
+        "_path": "lib/libuuid.so.1",
+        "path_type": "softlink",
+        "sha256": "750e88f751d08fef76df3cabb920bcc3b320171aaf6b037cd27ee0f35fdb43e8",
+        "size_in_bytes": 16
+      },
+      {
+        "_path": "lib/libuuid.so.1.3.0",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libuuid_1793891599/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "750e88f751d08fef76df3cabb920bcc3b320171aaf6b037cd27ee0f35fdb43e8",
+        "size_in_bytes": 40712,
+        "sha256_in_prefix": "218dbfa5983c62eb1f6e8c46d695114453559954a20db933e1b45241f9278361"
+      },
+      {
+        "_path": "lib/pkgconfig/uuid.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_libuuid_1793891599/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "87ed512df386a20c03d729ba03069cce0f084aa909158b0f39d60039920ac98a",
+        "size_in_bytes": 1223,
+        "sha256_in_prefix": "1fa64ef40ceb88f124c9a8ffbbca9d9180c70c25bcf3d0607df8cabc1af2d244"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libuuid-2.42.4-hcfc3c73_1",
+    "type": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "liblzma",
+  "version": "5.8.5",
+  "build": "h7cc23a3_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "liblzma-5.8.5-h7cc23a3_0.conda",
+  "md5": "80a9f8c93cdc9aa695506875239d04b7",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0.conda",
+  "sha256": "1c8eed71afb44eb91bb021853327bf9ae32d42087cb099a2af129000b1cebabb",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15"
+  ],
+  "constrains": [
+    "xz 5.8.5.*"
+  ],
+  "license": "0BSD",
+  "timestamp": 1796411095000,
+  "size": 115804,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/liblzma-5.8.5-h7cc23a3_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/liblzma-5.8.5-h7cc23a3_0",
+  "files": [
+    "lib/liblzma.so.5",
+    "lib/liblzma.so.5.8.5"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/liblzma.so.5",
+        "path_type": "hardlink",
+        "sha256": "f5dd1bddad0b28144455a2f346aff512df47538940481fb4dc6af396fc12355d",
+        "size_in_bytes": 227408,
+        "sha256_in_prefix": "f5dd1bddad0b28144455a2f346aff512df47538940481fb4dc6af396fc12355d"
+      },
+      {
+        "_path": "lib/liblzma.so.5.8.5",
+        "path_type": "hardlink",
+        "sha256": "f5dd1bddad0b28144455a2f346aff512df47538940481fb4dc6af396fc12355d",
+        "size_in_bytes": 227408,
+        "sha256_in_prefix": "f5dd1bddad0b28144455a2f346aff512df47538940481fb4dc6af396fc12355d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/liblzma-5.8.5-h7cc23a3_0",
+    "type": 1
+  }
+}

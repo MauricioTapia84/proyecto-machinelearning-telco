@@ -1,0 +1,582 @@
+{
+  "name": "mako",
+  "version": "1.4.3",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "mako-1.4.3-pyh5ded981_0.conda",
+  "md5": "0d84bee9b44deacb36e520634446146b",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/mako-1.4.3-pyh5ded981_0.conda",
+  "sha256": "f89fc2b924dd682b071921dbf6475ed2e39ddfda9bae84054b0634fe98b133ef",
+  "depends": [
+    "python >=3.11",
+    "importlib-metadata",
+    "markupsafe >=0.9.2",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1790227566000,
+  "size": 73564,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/mako-1.4.3-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/mako-1.4.3-pyh5ded981_0",
+  "files": [
+    "bin/mako-render",
+    "lib/python3.11/site-packages/mako/__init__.py",
+    "lib/python3.11/site-packages/mako/_ast_util.py",
+    "lib/python3.11/site-packages/mako/ast.py",
+    "lib/python3.11/site-packages/mako/cache.py",
+    "lib/python3.11/site-packages/mako/cmd.py",
+    "lib/python3.11/site-packages/mako/codegen.py",
+    "lib/python3.11/site-packages/mako/compat.py",
+    "lib/python3.11/site-packages/mako/exceptions.py",
+    "lib/python3.11/site-packages/mako/ext/__init__.py",
+    "lib/python3.11/site-packages/mako/ext/autohandler.py",
+    "lib/python3.11/site-packages/mako/ext/babelplugin.py",
+    "lib/python3.11/site-packages/mako/ext/beaker_cache.py",
+    "lib/python3.11/site-packages/mako/ext/extract.py",
+    "lib/python3.11/site-packages/mako/ext/linguaplugin.py",
+    "lib/python3.11/site-packages/mako/ext/preprocessors.py",
+    "lib/python3.11/site-packages/mako/ext/pygmentplugin.py",
+    "lib/python3.11/site-packages/mako/ext/turbogears.py",
+    "lib/python3.11/site-packages/mako/filters.py",
+    "lib/python3.11/site-packages/mako/lexer.py",
+    "lib/python3.11/site-packages/mako/lookup.py",
+    "lib/python3.11/site-packages/mako/parsetree.py",
+    "lib/python3.11/site-packages/mako/pygen.py",
+    "lib/python3.11/site-packages/mako/pyparser.py",
+    "lib/python3.11/site-packages/mako/runtime.py",
+    "lib/python3.11/site-packages/mako/template.py",
+    "lib/python3.11/site-packages/mako/testing/__init__.py",
+    "lib/python3.11/site-packages/mako/testing/_config.py",
+    "lib/python3.11/site-packages/mako/testing/assertions.py",
+    "lib/python3.11/site-packages/mako/testing/config.py",
+    "lib/python3.11/site-packages/mako/testing/exclusions.py",
+    "lib/python3.11/site-packages/mako/testing/fixtures.py",
+    "lib/python3.11/site-packages/mako/testing/helpers.py",
+    "lib/python3.11/site-packages/mako/util.py",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/METADATA",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/RECORD",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/WHEEL",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/entry_points.txt",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/mako-1.4.3.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/mako/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/_ast_util.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/ast.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/cache.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/cmd.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/codegen.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/compat.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/exceptions.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/autohandler.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/babelplugin.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/beaker_cache.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/extract.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/linguaplugin.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/preprocessors.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/pygmentplugin.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/ext/__pycache__/turbogears.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/filters.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/lexer.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/lookup.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/parsetree.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/pygen.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/pyparser.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/runtime.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/template.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/_config.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/assertions.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/config.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/exclusions.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/fixtures.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/testing/__pycache__/helpers.cpython-311.pyc",
+    "lib/python3.11/site-packages/mako/__pycache__/util.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "python-scripts/mako-render",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_mako_1790227566/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "15d2d7c54020c540d72f0069f19f6dc1f1faa44e99909ebb696ae255572f3fec",
+        "size_in_bytes": 444,
+        "sha256_in_prefix": "fa9aa1a8b7b4a3ecb20034a6c8234199e9b0e4e78a964a28589d5e14bb99dfea"
+      },
+      {
+        "_path": "site-packages/mako/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fdc7cb5837ace4f5db3649c25009a05d807c7a9bc947ced8a60886ee378528aa",
+        "size_in_bytes": 242,
+        "sha256_in_prefix": "fdc7cb5837ace4f5db3649c25009a05d807c7a9bc947ced8a60886ee378528aa"
+      },
+      {
+        "_path": "site-packages/mako/_ast_util.py",
+        "path_type": "hardlink",
+        "sha256": "494c5c7ba0f196cc8ede536261e094e935ea8f4ced9b4415093e40a07f207bc7",
+        "size_in_bytes": 19847,
+        "sha256_in_prefix": "494c5c7ba0f196cc8ede536261e094e935ea8f4ced9b4415093e40a07f207bc7"
+      },
+      {
+        "_path": "site-packages/mako/ast.py",
+        "path_type": "hardlink",
+        "sha256": "f0248c12c8827349ea6d1b7d88dcf325743c589d04d50fcde63e982a5e44395b",
+        "size_in_bytes": 7408,
+        "sha256_in_prefix": "f0248c12c8827349ea6d1b7d88dcf325743c589d04d50fcde63e982a5e44395b"
+      },
+      {
+        "_path": "site-packages/mako/cache.py",
+        "path_type": "hardlink",
+        "sha256": "0e7a30b905b44dc9c06b9bb9b4d37b0ffaaf5a3a9f3ca72c4c80a202a7038e83",
+        "size_in_bytes": 7678,
+        "sha256_in_prefix": "0e7a30b905b44dc9c06b9bb9b4d37b0ffaaf5a3a9f3ca72c4c80a202a7038e83"
+      },
+      {
+        "_path": "site-packages/mako/cmd.py",
+        "path_type": "hardlink",
+        "sha256": "31fa4c68eee96d5158633cd268e97bbdbdea73208876a05b44b9a1478bf91d18",
+        "size_in_bytes": 2813,
+        "sha256_in_prefix": "31fa4c68eee96d5158633cd268e97bbdbdea73208876a05b44b9a1478bf91d18"
+      },
+      {
+        "_path": "site-packages/mako/codegen.py",
+        "path_type": "hardlink",
+        "sha256": "f271c29d3ec96cbaa76724beb38cea2e6dded99e428ce9a2163493c2024a7ae1",
+        "size_in_bytes": 47733,
+        "sha256_in_prefix": "f271c29d3ec96cbaa76724beb38cea2e6dded99e428ce9a2163493c2024a7ae1"
+      },
+      {
+        "_path": "site-packages/mako/compat.py",
+        "path_type": "hardlink",
+        "sha256": "134e6d20e349a7c9955c1ae709c1be777d9e0e1728ec5a931fd4fee07e6f6f0f",
+        "size_in_bytes": 1820,
+        "sha256_in_prefix": "134e6d20e349a7c9955c1ae709c1be777d9e0e1728ec5a931fd4fee07e6f6f0f"
+      },
+      {
+        "_path": "site-packages/mako/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "85a18498d52e8047871b80443ddc0446c3aff96144e197142bf66507e8942ffe",
+        "size_in_bytes": 12511,
+        "sha256_in_prefix": "85a18498d52e8047871b80443ddc0446c3aff96144e197142bf66507e8942ffe"
+      },
+      {
+        "_path": "site-packages/mako/ext/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/mako/ext/autohandler.py",
+        "path_type": "hardlink",
+        "sha256": "fb73f1eb1650bf5b388bba00fd755cf5ced725a86f84922c390f3ed0abb6f28b",
+        "size_in_bytes": 1885,
+        "sha256_in_prefix": "fb73f1eb1650bf5b388bba00fd755cf5ced725a86f84922c390f3ed0abb6f28b"
+      },
+      {
+        "_path": "site-packages/mako/ext/babelplugin.py",
+        "path_type": "hardlink",
+        "sha256": "104d05bbfdd47623e97be8de361ee6dd329a17b8e5af79e551ff9d7b2ede171a",
+        "size_in_bytes": 2092,
+        "sha256_in_prefix": "104d05bbfdd47623e97be8de361ee6dd329a17b8e5af79e551ff9d7b2ede171a"
+      },
+      {
+        "_path": "site-packages/mako/ext/beaker_cache.py",
+        "path_type": "hardlink",
+        "sha256": "4ca18af1570ca3eb29c257039f004dfc6ea6856a93b12c0e9916e18c3315d93e",
+        "size_in_bytes": 2577,
+        "sha256_in_prefix": "4ca18af1570ca3eb29c257039f004dfc6ea6856a93b12c0e9916e18c3315d93e"
+      },
+      {
+        "_path": "site-packages/mako/ext/extract.py",
+        "path_type": "hardlink",
+        "sha256": "b42db339e98cc39e43d45a09c7b3a941b4e8ea3f1754f3e35f44892cf077f05f",
+        "size_in_bytes": 4659,
+        "sha256_in_prefix": "b42db339e98cc39e43d45a09c7b3a941b4e8ea3f1754f3e35f44892cf077f05f"
+      },
+      {
+        "_path": "site-packages/mako/ext/linguaplugin.py",
+        "path_type": "hardlink",
+        "sha256": "58096c98a033702602d06e07267d73069c51c77d2c1315d4713dd84d7f4754dd",
+        "size_in_bytes": 1935,
+        "sha256_in_prefix": "58096c98a033702602d06e07267d73069c51c77d2c1315d4713dd84d7f4754dd"
+      },
+      {
+        "_path": "site-packages/mako/ext/preprocessors.py",
+        "path_type": "hardlink",
+        "sha256": "6085d5d55a912ac2524f24282fddc722ac79bd125503d0ce47adfc2676cf3ff8",
+        "size_in_bytes": 576,
+        "sha256_in_prefix": "6085d5d55a912ac2524f24282fddc722ac79bd125503d0ce47adfc2676cf3ff8"
+      },
+      {
+        "_path": "site-packages/mako/ext/pygmentplugin.py",
+        "path_type": "hardlink",
+        "sha256": "6debc5e8ff46b7aa8ec87253e84c6d1a05054b0d07fa42abf37a992fd076afca",
+        "size_in_bytes": 4753,
+        "sha256_in_prefix": "6debc5e8ff46b7aa8ec87253e84c6d1a05054b0d07fa42abf37a992fd076afca"
+      },
+      {
+        "_path": "site-packages/mako/ext/turbogears.py",
+        "path_type": "hardlink",
+        "sha256": "aec91370e5d31bf3a552375c45ca4853951110740686c32016bc6e2a6b5c74f3",
+        "size_in_bytes": 2140,
+        "sha256_in_prefix": "aec91370e5d31bf3a552375c45ca4853951110740686c32016bc6e2a6b5c74f3"
+      },
+      {
+        "_path": "site-packages/mako/filters.py",
+        "path_type": "hardlink",
+        "sha256": "130e1fd9427461e525ee816c7d0a50b6d86c18f14bbc62629fff55880f0e5843",
+        "size_in_bytes": 4658,
+        "sha256_in_prefix": "130e1fd9427461e525ee816c7d0a50b6d86c18f14bbc62629fff55880f0e5843"
+      },
+      {
+        "_path": "site-packages/mako/lexer.py",
+        "path_type": "hardlink",
+        "sha256": "abb60094a1471624a1738fb6c888e64b7b1ce885eb590949aa97d1dfd2adf808",
+        "size_in_bytes": 16809,
+        "sha256_in_prefix": "abb60094a1471624a1738fb6c888e64b7b1ce885eb590949aa97d1dfd2adf808"
+      },
+      {
+        "_path": "site-packages/mako/lookup.py",
+        "path_type": "hardlink",
+        "sha256": "ce623f36bb75acb6800cc9b3db4c62a6f0a0b3f6d849dac35c02d6eee96b85e9",
+        "size_in_bytes": 12445,
+        "sha256_in_prefix": "ce623f36bb75acb6800cc9b3db4c62a6f0a0b3f6d849dac35c02d6eee96b85e9"
+      },
+      {
+        "_path": "site-packages/mako/parsetree.py",
+        "path_type": "hardlink",
+        "sha256": "c8518e095b1bd74c62192889d942a7f08ed7b524b9a89fc0dd67651278feff57",
+        "size_in_bytes": 19018,
+        "sha256_in_prefix": "c8518e095b1bd74c62192889d942a7f08ed7b524b9a89fc0dd67651278feff57"
+      },
+      {
+        "_path": "site-packages/mako/pygen.py",
+        "path_type": "hardlink",
+        "sha256": "c80dd53c0e5015cfc1a61c8d050dec71a06c054077a3dbbc8a9cfe7e041d3106",
+        "size_in_bytes": 10414,
+        "sha256_in_prefix": "c80dd53c0e5015cfc1a61c8d050dec71a06c054077a3dbbc8a9cfe7e041d3106"
+      },
+      {
+        "_path": "site-packages/mako/pyparser.py",
+        "path_type": "hardlink",
+        "sha256": "6c0319ab7a64674b58c3be700396c4ad5f0a9df91f6e679b0264a0642df3db66",
+        "size_in_bytes": 8418,
+        "sha256_in_prefix": "6c0319ab7a64674b58c3be700396c4ad5f0a9df91f6e679b0264a0642df3db66"
+      },
+      {
+        "_path": "site-packages/mako/runtime.py",
+        "path_type": "hardlink",
+        "sha256": "f70786b1e414652845d04b6780e7b4fada2c16bac83c4f0a87ac9d7096bc9c46",
+        "size_in_bytes": 27791,
+        "sha256_in_prefix": "f70786b1e414652845d04b6780e7b4fada2c16bac83c4f0a87ac9d7096bc9c46"
+      },
+      {
+        "_path": "site-packages/mako/template.py",
+        "path_type": "hardlink",
+        "sha256": "bb81d4621716ab7bd2d12bce0cb64e3dd3092d1fa5c0712ab0b2b8f27db8951c",
+        "size_in_bytes": 29234,
+        "sha256_in_prefix": "bb81d4621716ab7bd2d12bce0cb64e3dd3092d1fa5c0712ab0b2b8f27db8951c"
+      },
+      {
+        "_path": "site-packages/mako/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/mako/testing/_config.py",
+        "path_type": "hardlink",
+        "sha256": "93eaa99ec9db5d4a0dfb290c379051a60f388b5c74a7a52c01d74a427ac8cad5",
+        "size_in_bytes": 3566,
+        "sha256_in_prefix": "93eaa99ec9db5d4a0dfb290c379051a60f388b5c74a7a52c01d74a427ac8cad5"
+      },
+      {
+        "_path": "site-packages/mako/testing/assertions.py",
+        "path_type": "hardlink",
+        "sha256": "a5f6c697ce10956ed0586837fe5a37c0ff179c1015a3d023ccda766a39a7ec50",
+        "size_in_bytes": 5161,
+        "sha256_in_prefix": "a5f6c697ce10956ed0586837fe5a37c0ff179c1015a3d023ccda766a39a7ec50"
+      },
+      {
+        "_path": "site-packages/mako/testing/config.py",
+        "path_type": "hardlink",
+        "sha256": "c2661565fcc6bce2b7989519a739a03bcfa2220bda087e355a88b8c83a71aba1",
+        "size_in_bytes": 323,
+        "sha256_in_prefix": "c2661565fcc6bce2b7989519a739a03bcfa2220bda087e355a88b8c83a71aba1"
+      },
+      {
+        "_path": "site-packages/mako/testing/exclusions.py",
+        "path_type": "hardlink",
+        "sha256": "0069858251838d3f14cb6a3a089e9408e81d8b931a7f3c89e713b882c0d390bc",
+        "size_in_bytes": 1552,
+        "sha256_in_prefix": "0069858251838d3f14cb6a3a089e9408e81d8b931a7f3c89e713b882c0d390bc"
+      },
+      {
+        "_path": "site-packages/mako/testing/fixtures.py",
+        "path_type": "hardlink",
+        "sha256": "9c4a7bc13bac7fb1349f743e047256dacfedd6fc74281f69a1a750d419882731",
+        "size_in_bytes": 3044,
+        "sha256_in_prefix": "9c4a7bc13bac7fb1349f743e047256dacfedd6fc74281f69a1a750d419882731"
+      },
+      {
+        "_path": "site-packages/mako/testing/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "8bee87f6c8a53a027202634de8ac81e65b623e87990283fce76aa8b4f9fc266b",
+        "size_in_bytes": 1601,
+        "sha256_in_prefix": "8bee87f6c8a53a027202634de8ac81e65b623e87990283fce76aa8b4f9fc266b"
+      },
+      {
+        "_path": "site-packages/mako/util.py",
+        "path_type": "hardlink",
+        "sha256": "3b9e00050ed1898ed77de1ae3f24a50b7339f2a358788750a32d1495cfc5d1ab",
+        "size_in_bytes": 8230,
+        "sha256_in_prefix": "3b9e00050ed1898ed77de1ae3f24a50b7339f2a358788750a32d1495cfc5d1ab"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "39ea65f21e706265428ea6f2925520f419a10f0113a59318192ed38175d8838b",
+        "size_in_bytes": 2942,
+        "sha256_in_prefix": "39ea65f21e706265428ea6f2925520f419a10f0113a59318192ed38175d8838b"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d5dce9b8b495f896cbbea90da6ab1b522d94f22bbb06c3c14c88c6f9fc4bdb32",
+        "size_in_bytes": 4931,
+        "sha256_in_prefix": "d5dce9b8b495f896cbbea90da6ab1b522d94f22bbb06c3c14c88c6f9fc4bdb32"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "3ec0c8f7cdb499bdac4b9eea2217599f7b466b16ab9aa171b802a73ddcf38b09",
+        "size_in_bytes": 115,
+        "sha256_in_prefix": "3ec0c8f7cdb499bdac4b9eea2217599f7b466b16ab9aa171b802a73ddcf38b09"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "62a02fd834715ae7a1c480d32953fe3b4958d792b653fd2a18ceb8f96c578a4c",
+        "size_in_bytes": 495,
+        "sha256_in_prefix": "62a02fd834715ae7a1c480d32953fe3b4958d792b653fd2a18ceb8f96c578a4c"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "8c1d171bc5d341ad9cd33d5e2c39b96a82c7bd49b3ae89a470c37e5822232054",
+        "size_in_bytes": 1098,
+        "sha256_in_prefix": "8c1d171bc5d341ad9cd33d5e2c39b96a82c7bd49b3ae89a470c37e5822232054"
+      },
+      {
+        "_path": "site-packages/mako-1.4.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "2c8b5d1fc7033deb6952ef2b532046dc339b4ba87d19ca6bf63fd62e3d92f91d",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "2c8b5d1fc7033deb6952ef2b532046dc339b4ba87d19ca6bf63fd62e3d92f91d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 176
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/_ast_util.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39786
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/ast.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8821
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/cache.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8861
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/cmd.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4167
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/codegen.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 63369
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/compat.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3117
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/exceptions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16186
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 158
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/autohandler.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2417
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/babelplugin.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2912
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/beaker_cache.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4013
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/extract.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5639
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/linguaplugin.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2874
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/preprocessors.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 673
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/pygmentplugin.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6763
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/ext/__pycache__/turbogears.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2673
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/filters.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7349
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/lexer.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21344
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/lookup.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14362
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/parsetree.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32725
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/pygen.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11865
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/pyparser.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13488
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/runtime.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 41586
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/template.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34604
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 162
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/_config.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7138
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/assertions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6597
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/config.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 908
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/exclusions.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2635
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/fixtures.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5229
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/testing/__pycache__/helpers.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4311
+      },
+      {
+        "_path": "lib/python3.11/site-packages/mako/__pycache__/util.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15431
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/mako-1.4.3-pyh5ded981_0",
+    "type": 1
+  }
+}

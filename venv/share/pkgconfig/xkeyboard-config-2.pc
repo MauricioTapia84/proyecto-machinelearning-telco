@@ -1,0 +1,8 @@
+
+datadir=/workspaces/proyecto-machinelearning-telco/venv/share
+xkb_root=/workspaces/proyecto-machinelearning-telco/venv/share/xkeyboard-config-2
+xkb_base=/workspaces/proyecto-machinelearning-telco/venv/share/X11/xkb
+
+Name: XKeyboardConfig
+Description: X Keyboard configuration data
+Version: 2.48

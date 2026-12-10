@@ -1,0 +1,165 @@
+{
+  "name": "colorlog",
+  "version": "6.12.0",
+  "build": "pyhfa0c392_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "colorlog-6.12.0-pyhfa0c392_0.conda",
+  "md5": "6e6d2dc146007c0b1562b9a1c8f3a7aa",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/colorlog-6.12.0-pyhfa0c392_0.conda",
+  "sha256": "2a64c3fe877bb14aa9e5b6c409c5c119947aa15d5cdcec2211c80e1ee51789b6",
+  "depends": [
+    "python >=3.11",
+    "__unix",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1790490640000,
+  "size": 18216,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/colorlog-6.12.0-pyhfa0c392_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/colorlog-6.12.0-pyhfa0c392_0",
+  "files": [
+    "lib/python3.11/site-packages/colorlog/__init__.py",
+    "lib/python3.11/site-packages/colorlog/escape_codes.py",
+    "lib/python3.11/site-packages/colorlog/formatter.py",
+    "lib/python3.11/site-packages/colorlog/py.typed",
+    "lib/python3.11/site-packages/colorlog/wrappers.py",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/colorlog-6.12.0.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/colorlog/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/colorlog/__pycache__/escape_codes.cpython-311.pyc",
+    "lib/python3.11/site-packages/colorlog/__pycache__/formatter.cpython-311.pyc",
+    "lib/python3.11/site-packages/colorlog/__pycache__/wrappers.cpython-311.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/colorlog/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c33c5a874bced87a4985e1b4817638accc7f332158c9f1ec47cad3b9c8393d22",
+        "size_in_bytes": 1180,
+        "sha256_in_prefix": "c33c5a874bced87a4985e1b4817638accc7f332158c9f1ec47cad3b9c8393d22"
+      },
+      {
+        "_path": "site-packages/colorlog/escape_codes.py",
+        "path_type": "hardlink",
+        "sha256": "945a5c589a82a3777c91c559a49164b8aad86f0b7076a74278d147f509ca0356",
+        "size_in_bytes": 2438,
+        "sha256_in_prefix": "945a5c589a82a3777c91c559a49164b8aad86f0b7076a74278d147f509ca0356"
+      },
+      {
+        "_path": "site-packages/colorlog/formatter.py",
+        "path_type": "hardlink",
+        "sha256": "dc78d8165e455e904868d15e47c4a6f18f557082bc6b2bc244c963c77e937784",
+        "size_in_bytes": 9130,
+        "sha256_in_prefix": "dc78d8165e455e904868d15e47c4a6f18f557082bc6b2bc244c963c77e937784"
+      },
+      {
+        "_path": "site-packages/colorlog/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/colorlog/wrappers.py",
+        "path_type": "hardlink",
+        "sha256": "a27450231081c3c575bc0ef3cff91abe0e0c936e61f051fabebf12430e07ebf6",
+        "size_in_bytes": 2399,
+        "sha256_in_prefix": "a27450231081c3c575bc0ef3cff91abe0e0c936e61f051fabebf12430e07ebf6"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "47710c536b6c8a8eb074a08923a881e2ba76437ff633151675466c315c5c07b6",
+        "size_in_bytes": 11831,
+        "sha256_in_prefix": "47710c536b6c8a8eb074a08923a881e2ba76437ff633151675466c315c5c07b6"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "10386d120b5174aee6d70eaace7864c8269db2a895042375b5388bd17c041baa",
+        "size_in_bytes": 1278,
+        "sha256_in_prefix": "10386d120b5174aee6d70eaace7864c8269db2a895042375b5388bd17c041baa"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "6125e951d8418a9cc21761dbddb39a4bda06d8553fdd41a6e90b11890147aff4",
+        "size_in_bytes": 119,
+        "sha256_in_prefix": "6125e951d8418a9cc21761dbddb39a4bda06d8553fdd41a6e90b11890147aff4"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "b1d9082bc483623fd59fc7279b457f0e40d942a76426cde257239e04dfe4125a",
+        "size_in_bytes": 1107,
+        "sha256_in_prefix": "b1d9082bc483623fd59fc7279b457f0e40d942a76426cde257239e04dfe4125a"
+      },
+      {
+        "_path": "site-packages/colorlog-6.12.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "0b336cece2f02f15216d0cc2093da8adeddbfd9cc05eeb30d2d5885fbf625a8c",
+        "size_in_bytes": 9,
+        "sha256_in_prefix": "0b336cece2f02f15216d0cc2093da8adeddbfd9cc05eeb30d2d5885fbf625a8c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/colorlog/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1541
+      },
+      {
+        "_path": "lib/python3.11/site-packages/colorlog/__pycache__/escape_codes.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3994
+      },
+      {
+        "_path": "lib/python3.11/site-packages/colorlog/__pycache__/formatter.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12755
+      },
+      {
+        "_path": "lib/python3.11/site-packages/colorlog/__pycache__/wrappers.cpython-311.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3993
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/colorlog-6.12.0-pyhfa0c392_0",
+    "type": 1
+  }
+}

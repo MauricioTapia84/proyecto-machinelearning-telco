@@ -1,0 +1,366 @@
+{
+  "name": "libpq",
+  "version": "19.0",
+  "build": "hf93e2bc_5",
+  "build_number": 5,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libpq-19.0-hf93e2bc_5.conda",
+  "md5": "fbe6bb65b6c1530e796f9afc2da407ee",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libpq-19.0-hf93e2bc_5.conda",
+  "sha256": "cb8620055e343bae285b9ba520a013654804f2a8857031039c9b6a5f91ef2576",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "krb5 >=1.22.3,<1.23.0a0",
+    "libgcc >=15",
+    "libstdcxx >=15",
+    "openldap >=2.7.2,<2.8.0a0",
+    "openssl >=3.5.10,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "PostgreSQL",
+  "timestamp": 1796657060000,
+  "size": 292354,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/libpq-19.0-hf93e2bc_5.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/libpq-19.0-hf93e2bc_5",
+  "files": [
+    "bin/pg_config",
+    "include/ecpg_config.h",
+    "include/ecpg_informix.h",
+    "include/ecpgerrno.h",
+    "include/ecpglib.h",
+    "include/ecpgtype.h",
+    "include/informix/esql/datetime.h",
+    "include/informix/esql/decimal.h",
+    "include/informix/esql/sqltypes.h",
+    "include/internal/c.h",
+    "include/internal/fe-auth-sasl.h",
+    "include/internal/libpq-int.h",
+    "include/internal/libpq/pqcomm.h",
+    "include/internal/libpq/protocol.h",
+    "include/internal/port.h",
+    "include/internal/postgres_fe.h",
+    "include/internal/pqexpbuffer.h",
+    "include/libpq-events.h",
+    "include/libpq-fe.h",
+    "include/libpq/libpq-fs.h",
+    "include/pg_config.h",
+    "include/pg_config_manual.h",
+    "include/pg_config_os.h",
+    "include/pgtypes.h",
+    "include/pgtypes_date.h",
+    "include/pgtypes_error.h",
+    "include/pgtypes_interval.h",
+    "include/pgtypes_numeric.h",
+    "include/pgtypes_timestamp.h",
+    "include/postgres_ext.h",
+    "include/sql3types.h",
+    "include/sqlca.h",
+    "include/sqlda-compat.h",
+    "include/sqlda-native.h",
+    "include/sqlda.h",
+    "lib/libpq.a",
+    "lib/libpq.so",
+    "lib/libpq.so.5",
+    "lib/libpq.so.5.19",
+    "lib/pkgconfig/libpq.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/pg_config",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/postgresql-split_1796656639152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "c99737d29ce10082910155ddf7e59bdd8e9198df6a5ba24a23e5793d5310b9da",
+        "size_in_bytes": 56392,
+        "sha256_in_prefix": "df118a9921a1acee17a4cd41dc756bcd74581abb2fcebbbe2f7584cff7ffd888"
+      },
+      {
+        "_path": "include/ecpg_config.h",
+        "path_type": "hardlink",
+        "sha256": "1b651e6cfc009df55c0ebecb659d8b082630e3458e05bcb8b60b7430b96d40c3",
+        "size_in_bytes": 347,
+        "sha256_in_prefix": "1b651e6cfc009df55c0ebecb659d8b082630e3458e05bcb8b60b7430b96d40c3"
+      },
+      {
+        "_path": "include/ecpg_informix.h",
+        "path_type": "hardlink",
+        "sha256": "3a17ec7cf578286b715939e337ed2a4d2bb3620e74a04f96ff5b22b87319fcad",
+        "size_in_bytes": 3160,
+        "sha256_in_prefix": "3a17ec7cf578286b715939e337ed2a4d2bb3620e74a04f96ff5b22b87319fcad"
+      },
+      {
+        "_path": "include/ecpgerrno.h",
+        "path_type": "hardlink",
+        "sha256": "a741a402fcbc774c7e51f311f8f14c02e0fc11e25ff669557712009c73f5daf6",
+        "size_in_bytes": 2583,
+        "sha256_in_prefix": "a741a402fcbc774c7e51f311f8f14c02e0fc11e25ff669557712009c73f5daf6"
+      },
+      {
+        "_path": "include/ecpglib.h",
+        "path_type": "hardlink",
+        "sha256": "76ca32a35ee4b7d50a2430633d448d6dceb1f4d144c11f55371255c4f2b95cd8",
+        "size_in_bytes": 2736,
+        "sha256_in_prefix": "76ca32a35ee4b7d50a2430633d448d6dceb1f4d144c11f55371255c4f2b95cd8"
+      },
+      {
+        "_path": "include/ecpgtype.h",
+        "path_type": "hardlink",
+        "sha256": "678be7119434ee337f3828a30066292bc2d7c6c44e719dbfbad5c4713d459e71",
+        "size_in_bytes": 2709,
+        "sha256_in_prefix": "678be7119434ee337f3828a30066292bc2d7c6c44e719dbfbad5c4713d459e71"
+      },
+      {
+        "_path": "include/informix/esql/datetime.h",
+        "path_type": "hardlink",
+        "sha256": "724601bb053d6837d2c76dcbedc866ab575921c7e5b45ada99c3701ea1763cfa",
+        "size_in_bytes": 332,
+        "sha256_in_prefix": "724601bb053d6837d2c76dcbedc866ab575921c7e5b45ada99c3701ea1763cfa"
+      },
+      {
+        "_path": "include/informix/esql/decimal.h",
+        "path_type": "hardlink",
+        "sha256": "f00a45348261de63bc37020fb70405838b2f5d147ed34d8a3309d5d2aca8a00a",
+        "size_in_bytes": 288,
+        "sha256_in_prefix": "f00a45348261de63bc37020fb70405838b2f5d147ed34d8a3309d5d2aca8a00a"
+      },
+      {
+        "_path": "include/informix/esql/sqltypes.h",
+        "path_type": "hardlink",
+        "sha256": "a74143ebd9df4386d639ba56d63133b3bed728b4c252daa5325d52cea7bc8e6f",
+        "size_in_bytes": 1518,
+        "sha256_in_prefix": "a74143ebd9df4386d639ba56d63133b3bed728b4c252daa5325d52cea7bc8e6f"
+      },
+      {
+        "_path": "include/internal/c.h",
+        "path_type": "hardlink",
+        "sha256": "3be5fe8f10a60a5bb44aef8d75bf44453ac1c4619ae0921388e48f44d8f89c24",
+        "size_in_bytes": 51403,
+        "sha256_in_prefix": "3be5fe8f10a60a5bb44aef8d75bf44453ac1c4619ae0921388e48f44d8f89c24"
+      },
+      {
+        "_path": "include/internal/fe-auth-sasl.h",
+        "path_type": "hardlink",
+        "sha256": "b3cb725862fb3609b009918cfd881dafd8f27622aceea1dd1e853d607894ed9d",
+        "size_in_bytes": 4974,
+        "sha256_in_prefix": "b3cb725862fb3609b009918cfd881dafd8f27622aceea1dd1e853d607894ed9d"
+      },
+      {
+        "_path": "include/internal/libpq-int.h",
+        "path_type": "hardlink",
+        "sha256": "018164cf44f6c8229be6eb9cbbcc6636018f55e87a0a4782fd9f1b54adc62e06",
+        "size_in_bytes": 36772,
+        "sha256_in_prefix": "018164cf44f6c8229be6eb9cbbcc6636018f55e87a0a4782fd9f1b54adc62e06"
+      },
+      {
+        "_path": "include/internal/libpq/pqcomm.h",
+        "path_type": "hardlink",
+        "sha256": "fba16de707e577e8c70f9000a27a5cfc116cf3b98f073cebcd6840dddcd2b998",
+        "size_in_bytes": 6324,
+        "sha256_in_prefix": "fba16de707e577e8c70f9000a27a5cfc116cf3b98f073cebcd6840dddcd2b998"
+      },
+      {
+        "_path": "include/internal/libpq/protocol.h",
+        "path_type": "hardlink",
+        "sha256": "b12d69bfd499de0f8b79050d5c416b3706b019a545f54eaa6f4c65ab580cc903",
+        "size_in_bytes": 3695,
+        "sha256_in_prefix": "b12d69bfd499de0f8b79050d5c416b3706b019a545f54eaa6f4c65ab580cc903"
+      },
+      {
+        "_path": "include/internal/port.h",
+        "path_type": "hardlink",
+        "sha256": "cdc941d22d6d554f27e73289694e400a4a937a4d0af8a945fa6da974561da164",
+        "size_in_bytes": 18476,
+        "sha256_in_prefix": "cdc941d22d6d554f27e73289694e400a4a937a4d0af8a945fa6da974561da164"
+      },
+      {
+        "_path": "include/internal/postgres_fe.h",
+        "path_type": "hardlink",
+        "sha256": "8d8c6d23e2cf7ec969b2bf40314497e2aaef3ca0b8aee903135f47a4d73480a3",
+        "size_in_bytes": 864,
+        "sha256_in_prefix": "8d8c6d23e2cf7ec969b2bf40314497e2aaef3ca0b8aee903135f47a4d73480a3"
+      },
+      {
+        "_path": "include/internal/pqexpbuffer.h",
+        "path_type": "hardlink",
+        "sha256": "5f4624d3b0f3cbdaa9ce4709bac2eea29a2899634bf7ef67a940ce3eda76835c",
+        "size_in_bytes": 6787,
+        "sha256_in_prefix": "5f4624d3b0f3cbdaa9ce4709bac2eea29a2899634bf7ef67a940ce3eda76835c"
+      },
+      {
+        "_path": "include/libpq-events.h",
+        "path_type": "hardlink",
+        "sha256": "775197e2bfd943c4c120217e70d93ddd3e64835af17c4eaa56553435b9b7872e",
+        "size_in_bytes": 2214,
+        "sha256_in_prefix": "775197e2bfd943c4c120217e70d93ddd3e64835af17c4eaa56553435b9b7872e"
+      },
+      {
+        "_path": "include/libpq-fe.h",
+        "path_type": "hardlink",
+        "sha256": "28761fd46ceb0cbb21371638750f5ac04d426a44ce2bac2e1d36379c27ec28ed",
+        "size_in_bytes": 32564,
+        "sha256_in_prefix": "28761fd46ceb0cbb21371638750f5ac04d426a44ce2bac2e1d36379c27ec28ed"
+      },
+      {
+        "_path": "include/libpq/libpq-fs.h",
+        "path_type": "hardlink",
+        "sha256": "bca5947231a37a64ec83a84e3a712c5ffbc12c982cd675721e869ddeb9f8ce0e",
+        "size_in_bytes": 637,
+        "sha256_in_prefix": "bca5947231a37a64ec83a84e3a712c5ffbc12c982cd675721e869ddeb9f8ce0e"
+      },
+      {
+        "_path": "include/pg_config.h",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/postgresql-split_1796656639152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "11f2bcbfab0d1df2d71d750a65cffb28c98dcb4fee84d10d919af0942a61f146",
+        "size_in_bytes": 31427,
+        "sha256_in_prefix": "8977efbabb1bd4784fa930f703d1e4491ea0ca7e88833d3e1eac591ea285cdd3"
+      },
+      {
+        "_path": "include/pg_config_manual.h",
+        "path_type": "hardlink",
+        "sha256": "e7d51b0a07dd33e884e05820f88e412c374a1580f3ec14b73b906773c463f1eb",
+        "size_in_bytes": 13719,
+        "sha256_in_prefix": "e7d51b0a07dd33e884e05820f88e412c374a1580f3ec14b73b906773c463f1eb"
+      },
+      {
+        "_path": "include/pg_config_os.h",
+        "path_type": "hardlink",
+        "sha256": "4610ea9071962752c0b1a518a003d9767bc9c442fdef7d8fe9fb1d9d04baccc0",
+        "size_in_bytes": 1060,
+        "sha256_in_prefix": "4610ea9071962752c0b1a518a003d9767bc9c442fdef7d8fe9fb1d9d04baccc0"
+      },
+      {
+        "_path": "include/pgtypes.h",
+        "path_type": "hardlink",
+        "sha256": "6e8f9412359e3f49756e495ed995c789e1c30b73267010a41f8a0eeec2970dd5",
+        "size_in_bytes": 222,
+        "sha256_in_prefix": "6e8f9412359e3f49756e495ed995c789e1c30b73267010a41f8a0eeec2970dd5"
+      },
+      {
+        "_path": "include/pgtypes_date.h",
+        "path_type": "hardlink",
+        "sha256": "c5b85fd50356d1cef5e24eaba0350fac832d7fb1c46996dc3056044c142d1a18",
+        "size_in_bytes": 869,
+        "sha256_in_prefix": "c5b85fd50356d1cef5e24eaba0350fac832d7fb1c46996dc3056044c142d1a18"
+      },
+      {
+        "_path": "include/pgtypes_error.h",
+        "path_type": "hardlink",
+        "sha256": "5767e8cb96686cc4bf83d2ba2d15339ea97961e57ccd274f92157c4598125da5",
+        "size_in_bytes": 530,
+        "sha256_in_prefix": "5767e8cb96686cc4bf83d2ba2d15339ea97961e57ccd274f92157c4598125da5"
+      },
+      {
+        "_path": "include/pgtypes_interval.h",
+        "path_type": "hardlink",
+        "sha256": "9627431dfc38e392c2f5e73098a39a9bda32b63dfe8cb9fa9f1be3f1a819956d",
+        "size_in_bytes": 829,
+        "sha256_in_prefix": "9627431dfc38e392c2f5e73098a39a9bda32b63dfe8cb9fa9f1be3f1a819956d"
+      },
+      {
+        "_path": "include/pgtypes_numeric.h",
+        "path_type": "hardlink",
+        "sha256": "22584bff353e40cbb1567d5b5fb2957db4cbd23da6e932937238a5d9f11127ab",
+        "size_in_bytes": 2398,
+        "sha256_in_prefix": "22584bff353e40cbb1567d5b5fb2957db4cbd23da6e932937238a5d9f11127ab"
+      },
+      {
+        "_path": "include/pgtypes_timestamp.h",
+        "path_type": "hardlink",
+        "sha256": "cb0a263d94c6e4edb969ad5594867dcc5875d536dc300aa01209e8792c13f784",
+        "size_in_bytes": 1006,
+        "sha256_in_prefix": "cb0a263d94c6e4edb969ad5594867dcc5875d536dc300aa01209e8792c13f784"
+      },
+      {
+        "_path": "include/postgres_ext.h",
+        "path_type": "hardlink",
+        "sha256": "7f2d7945243abf649e0c574457db63abd3b704603db245e15f2268e823154322",
+        "size_in_bytes": 2254,
+        "sha256_in_prefix": "7f2d7945243abf649e0c574457db63abd3b704603db245e15f2268e823154322"
+      },
+      {
+        "_path": "include/sql3types.h",
+        "path_type": "hardlink",
+        "sha256": "967d8823f54ad0aaefb2196775905c284956604090dcaa64c62c06e987ef85e2",
+        "size_in_bytes": 838,
+        "sha256_in_prefix": "967d8823f54ad0aaefb2196775905c284956604090dcaa64c62c06e987ef85e2"
+      },
+      {
+        "_path": "include/sqlca.h",
+        "path_type": "hardlink",
+        "sha256": "93ebcc149edd6355bc9b0d0d44921d397e3e18db5faf8c4da467ba41e4117e87",
+        "size_in_bytes": 1283,
+        "sha256_in_prefix": "93ebcc149edd6355bc9b0d0d44921d397e3e18db5faf8c4da467ba41e4117e87"
+      },
+      {
+        "_path": "include/sqlda-compat.h",
+        "path_type": "hardlink",
+        "sha256": "54337a8bc5f812a51d7ea873ae825574d444924522859e7be8347247727aae1b",
+        "size_in_bytes": 1575,
+        "sha256_in_prefix": "54337a8bc5f812a51d7ea873ae825574d444924522859e7be8347247727aae1b"
+      },
+      {
+        "_path": "include/sqlda-native.h",
+        "path_type": "hardlink",
+        "sha256": "b6493d91714c695b0e29ba0feaf9e41636fb00f4fca69b55ae3bc5d5c9856c10",
+        "size_in_bytes": 825,
+        "sha256_in_prefix": "b6493d91714c695b0e29ba0feaf9e41636fb00f4fca69b55ae3bc5d5c9856c10"
+      },
+      {
+        "_path": "include/sqlda.h",
+        "path_type": "hardlink",
+        "sha256": "678c4addcf79575a51f08ee223abe482519a4817c7544ff73971ccbcdb568337",
+        "size_in_bytes": 321,
+        "sha256_in_prefix": "678c4addcf79575a51f08ee223abe482519a4817c7544ff73971ccbcdb568337"
+      },
+      {
+        "_path": "lib/libpq.a",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/postgresql-split_1796656639152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "5832744c726ad7f36ecb7dc0986036694b1c053c40c5660c93b73baa49d63e93",
+        "size_in_bytes": 444930,
+        "sha256_in_prefix": "6220e961e3e1f1a6c799ba66c334a47b90726fe0997702cc0d24fbd0c4934a20"
+      },
+      {
+        "_path": "lib/libpq.so",
+        "path_type": "softlink",
+        "sha256": "eb513935fcddc6daed36d63af69f8ee72cd50b4a84f0137ecbfb5cc83a8b8426",
+        "size_in_bytes": 429160
+      },
+      {
+        "_path": "lib/libpq.so.5",
+        "path_type": "softlink",
+        "sha256": "eb513935fcddc6daed36d63af69f8ee72cd50b4a84f0137ecbfb5cc83a8b8426",
+        "size_in_bytes": 429160
+      },
+      {
+        "_path": "lib/libpq.so.5.19",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/postgresql-split_1796656639152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "eb513935fcddc6daed36d63af69f8ee72cd50b4a84f0137ecbfb5cc83a8b8426",
+        "size_in_bytes": 429160,
+        "sha256_in_prefix": "65f8a73caefcc152b8ee295925769df94c06d896c03f74606022569e1fc4d725"
+      },
+      {
+        "_path": "lib/pkgconfig/libpq.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/postgresql-split_1796656639152/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3d5ff85ce9d2daccbd263305e4d7a2ddb307f681cf11c2546f9b144b51c81d5f",
+        "size_in_bytes": 864,
+        "sha256_in_prefix": "f8ddb7a5a5d6b2fbace7a2538ce83733c31b97197d0455b973db1f9cd3b346de"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/libpq-19.0-hf93e2bc_5",
+    "type": 1
+  }
+}

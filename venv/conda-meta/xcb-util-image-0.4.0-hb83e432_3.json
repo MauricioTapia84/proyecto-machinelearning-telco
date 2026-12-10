@@ -1,0 +1,100 @@
+{
+  "name": "xcb-util-image",
+  "version": "0.4.0",
+  "build": "hb83e432_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "xcb-util-image-0.4.0-hb83e432_3.conda",
+  "md5": "4c53473e3b3f8811f91bf08629c87922",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/xcb-util-image-0.4.0-hb83e432_3.conda",
+  "sha256": "ca6ef0d589c8508356bb19836c3b09fa1fd8a28073be22454e8b3707208a7ffc",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15",
+    "libxcb >=1.17.0,<2.0a0",
+    "xcb-util >=0.4.1,<0.5.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1795051475000,
+  "size": 25742,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/xcb-util-image-0.4.0-hb83e432_3.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/xcb-util-image-0.4.0-hb83e432_3",
+  "files": [
+    "include/xcb/xcb_bitops.h",
+    "include/xcb/xcb_image.h",
+    "include/xcb/xcb_pixel.h",
+    "lib/libxcb-image.a",
+    "lib/libxcb-image.so",
+    "lib/libxcb-image.so.0",
+    "lib/libxcb-image.so.0.0.0",
+    "lib/pkgconfig/xcb-image.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xcb/xcb_bitops.h",
+        "path_type": "hardlink",
+        "sha256": "705451f0fe892e5f4ca61638c6a0c9968875cffd9a27b0ff7cd69679dca6103f",
+        "size_in_bytes": 5870,
+        "sha256_in_prefix": "705451f0fe892e5f4ca61638c6a0c9968875cffd9a27b0ff7cd69679dca6103f"
+      },
+      {
+        "_path": "include/xcb/xcb_image.h",
+        "path_type": "hardlink",
+        "sha256": "bdc8ba7a56e58c9acd5cd676b8f354d4690b1210cb4e114d4dbd494d8c8146e0",
+        "size_in_bytes": 23339,
+        "sha256_in_prefix": "bdc8ba7a56e58c9acd5cd676b8f354d4690b1210cb4e114d4dbd494d8c8146e0"
+      },
+      {
+        "_path": "include/xcb/xcb_pixel.h",
+        "path_type": "hardlink",
+        "sha256": "4db9d3cf553eb587150954a87b06aa7d5ce3140a90918983e545abe73e5a5a9d",
+        "size_in_bytes": 5151,
+        "sha256_in_prefix": "4db9d3cf553eb587150954a87b06aa7d5ce3140a90918983e545abe73e5a5a9d"
+      },
+      {
+        "_path": "lib/libxcb-image.a",
+        "path_type": "hardlink",
+        "sha256": "bd3dcbd7b2b3e95bb65cd59634f3f17c7d505f61db7da61c01898f3676b5c49a",
+        "size_in_bytes": 15682,
+        "sha256_in_prefix": "bd3dcbd7b2b3e95bb65cd59634f3f17c7d505f61db7da61c01898f3676b5c49a"
+      },
+      {
+        "_path": "lib/libxcb-image.so",
+        "path_type": "softlink",
+        "sha256": "deaeef246c168ffbe1949caeb1cc4e5c91f5bfe97b05360582308592803a617a",
+        "size_in_bytes": 24960
+      },
+      {
+        "_path": "lib/libxcb-image.so.0",
+        "path_type": "softlink",
+        "sha256": "deaeef246c168ffbe1949caeb1cc4e5c91f5bfe97b05360582308592803a617a",
+        "size_in_bytes": 24960
+      },
+      {
+        "_path": "lib/libxcb-image.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "deaeef246c168ffbe1949caeb1cc4e5c91f5bfe97b05360582308592803a617a",
+        "size_in_bytes": 24960,
+        "sha256_in_prefix": "deaeef246c168ffbe1949caeb1cc4e5c91f5bfe97b05360582308592803a617a"
+      },
+      {
+        "_path": "lib/pkgconfig/xcb-image.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/xcb-util-image_1795051384968/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ba0870ed66b968a0885b7996e40df2f9b05b343cbd6ef54d0cf2c3a3182f1688",
+        "size_in_bytes": 500,
+        "sha256_in_prefix": "bc34647c500f55b85f45afe64c9a4d4e42c3abb9f0a92fbb975583b959d71b87"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/xcb-util-image-0.4.0-hb83e432_3",
+    "type": 1
+  }
+}
